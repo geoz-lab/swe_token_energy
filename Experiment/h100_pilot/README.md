@@ -1,0 +1,68 @@
+# H100 pilot for electricity per accepted software task
+
+**Primary question.** Does a conversion that distinguishes fresh input, reused input, and generated tokens reduce electricity prediction error on unseen repositories? How much electricity does the pinned agent policy use per successful execution when its failures are counted?
+
+The study uses one H100 SXM5, one BF16 Qwen3-Coder-30B-A3B-Instruct checkpoint and vLLM 0.23.0. [The version file](versions.env) pins the model commit and the official Linux amd64 container digest. The repository-task arm uses mini-SWE-agent 2.4.2, a single serial request stream and the release's SWE-bench prompt. The bridge reproduces the archived **request shape**. Its model snapshot and runtime are recorded as part of this new pilot.
+
+## 1. Check measurements and serving
+
+| Stage | Work and measurements | Gate |
+|---|---|---|
+| GPU telemetry | Five paired one-minute idle and active CUDA memory-workload windows, with order alternating. Record NVML cumulative energy, both timestamps, meter-read latency, GPU UUID and driver. | Complete all ten windows, with active power above its paired idle in all five blocks and median active GPU power at least 10% greater than median idle. |
+| Archived-shape bridge | After a warm-up, send 32 serial requests with 8,192 input IDs, 1,024 generated IDs and a common 5,440-token prefix. Measure GPU energy and tokens over the same window and record median TTFT. | All 32 requests have the specified lengths and native usage. Report J per nominal token and TTFT alongside the archived 0.198 J/token and 0.105 s. Investigate a J/token discrepancy above 25% and retain the recorded result. |
+| Controlled replay | Randomize 12 conditions per block for three blocks. Cross 2,048 and 8,192 input tokens, 64, 256 and 1,024 output tokens, and cold and warm prefix cache. Use a unique salt for each condition and exclude the warm-cache priming call from its measurement window. | All 36 windows have native usage and valid energy. Warm requests verify at least 80% reused input. Cold requests have no priming, a unique salt and zero reported reuse when available. |
+
+[The NVML cumulative counter](https://docs.nvidia.com/deploy/nvml-api/latest/api/group__nvmlDeviceQueries.html) reads GPU energy. To claim node-input electricity, obtain an exclusive allocation and access to a calibrated node-input meter or approved metered PDU channel mapped to this node. Set `PILOT_NODE_METER` to an absolute, approved executable that returns cumulative joules as a single number with a fresh reading. Record instrument identity, mapping, cadence and resolution. Validate the meter with paired windows and bracket model and task stages with warmed-idle measurements at unchanged runtime settings. Report raw and matched-idle-adjusted energy separately. Retain read delays and explain any material timing uncertainty. GPU and node input are nested boundaries. Adding the readings would double-count the GPU.
+
+## 2. Lock tasks and execution
+
+[The manifest](tasks.csv) fixes 32 public SWE-bench Verified tasks at dataset revision [c104f840cc67f8b6eec6f759ebc8b2693d585d4a](https://huggingface.co/datasets/princeton-nlp/SWE-bench_Verified/tree/c104f840cc67f8b6eec6f759ebc8b2693d585d4a). This is a purposive maintenance cohort. Difficulty labels come from the dataset. Public benchmark exposure limits conclusions about novel tasks. [SWE-bench Verified audit](https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/)
+
+- **Calibration (eight issues).** Two issues each from Astropy, pytest, Pylint and scikit-learn.
+- **Evaluation (24 issues).** Six each from Django, Matplotlib, SymPy and Sphinx.
+- **Randomization.** Generate the registered order with `python analyze_attempts.py > attempt-order.csv`. Run seeds 101 and 202 in separate randomized orders in each split. Complete and inspect calibration first. Freeze the model, image digest, harness, budgets, exclusions and fitted specifications before the evaluation.
+- **Policy.** One execution per issue and seed, 60 model calls, 1,024 generated tokens per call, 60 seconds per tool command, 20 minutes before the harness stops scheduling new actions, temperature 0.2 and automatic prefix caching scoped to the attempt. Record the last in-flight action and actual stop time. The initial cache is cold for each execution. Record aborts, timeouts and empty submissions.
+- **Execution environment.** Prepare each official benchmark task image at its pinned OCI digest and preserve the image digest and SIF checksum. Use a fresh writable job-local sandbox at the registered base, with no network, home, host-filesystem or site bind paths visible to the model's commands. Run the isolation and base check on one calibration image before starting the cohort. Provide the adapter only the visible issue JSON keys `instance_id`, `base_commit`, and `problem_statement` extracted from the pinned dataset. Keep reference and grading patches outside the task sandbox and prompt.
+- **Grading.** For each task, verify in the official [SWE-bench evaluation harness](https://github.com/SWE-bench/SWE-bench) that the clean base fails at least one required fail-to-pass test and that the reference patch passes every required fail-to-pass and pass-to-pass test. Grade submissions on a fresh base using the same assertions, image and time budget. Keep the grader external to the agent. Lock its version and image digests with the study manifest. Record those versions in the ledger before releasing aggregate results. Reject unappliable patches or patches modifying grading assets. Record infrastructure failures separately and repeat that assignment after correcting the cause. Preserve the original run ID and failure in the run log.
+
+## 3. Compare predictions and report acceptance
+
+The request-window target sums gross joules measured around serial model calls. The policy-window target covers agent execution including tool and test time, retries and timeouts. Record both with tool timestamps and native call usage. Keep GPU-only and node-input results separate. Model loading and building task sandboxes precede the measured policy.
+
+- **Reference.** Use 0.1985 GPU J per nominal input-plus-output token. The node comparison uses the original 1.2 host multiplier as a separate baseline assumption.
+- **Fitted alternatives.** Fit fresh input, reused input and generation on calibration tasks. The context model adds call count and a generation-by-context term. Use controlled replay to check coefficient interpretation and coverage. The evaluation script fits by least squares with predictions bounded below by zero. It skips rank-deficient specifications and reports its complete-case coverage. A failed request with missing usage can still contribute to measured policy energy.
+- **Prediction gate.** Require complete records for at least 12 calibration and 40 evaluation executions spanning at least 20 held-out issues. Report Wh MAE, signed aggregate prediction bias, and task-clustered bootstrap intervals. A replacement must reduce MAE by at least 20%, have absolute signed bias at most 15%, and show a positive lower bound for the paired 95% interval of the MAE gain. Inspect context and cache strata and leave one repository out as a sensitivity check before publication. Use the simpler valid model when it meets the same decision rule and performs similarly.
+- **Outcome gate.** Report acceptance and unique issues covered. Compute Wh per success as total policy energy from all assignments divided by successful task–seed executions. Report it as a pilot estimate with an interval when at least 12 successes span at least eight issues and all 48 evaluation executions have valid energy at that boundary. Keep zero acceptances and missing measurements visible. The sample is for feasibility and effect-size estimation.
+- **Evidence priority.** If model prediction error concentrates in cache or context, collect more examples in that stratum. If the meter and conversion are adequate, the next study can compare a single intervention at comparable acceptance and latency. The work-item diary and U.S. grid attribution remain separate from the hardware pilot.
+
+## Sherlock commands
+
+Run from this directory on Sherlock after checking available features and local instructions. The example uses the existing Conda interpreters, public partitions and scratch for reconstructible assets and run outputs.
+
+```bash
+export PILOT_VLLM_WRAPPER="/absolute/path/to/Experiment/exp2_token_gen/vllm_apptainer.sh"
+telemetry=$(sbatch --parsable -p gpu -G 1 -C GPU_SKU:H100_SXM5 sherlock.sbatch telemetry)
+assets=$(sbatch --parsable -p normal prepare.sbatch)
+sbatch --parsable -p gpu -G 1 -C GPU_SKU:H100_SXM5 --time=01:00:00 \
+  --dependency="afterok:$telemetry:$assets" sherlock.sbatch model-smoke
+```
+
+Stage one reviewed calibration image and visible issue JSON before the first real-task job. The job builds a node-local writable copy, runs the metered agent, and writes a candidate patch and logs. Provide an absolute SIF and visible JSON path. Run the grader separately.
+
+```bash
+sbatch --parsable -p gpu -G 1 -C GPU_SKU:H100_SXM5 --time=01:00:00 \
+  sherlock.sbatch attempt astropy__astropy-13033:101 \
+  /absolute/path/to/visible-issue.json /absolute/path/to/pinned-task.sif
+```
+
+Job outputs are in `$SCRATCH/token_experiment/runs/<job-id>`. Keep durable copies of approved research outputs outside scratch. The repository stores protocol, code and approved aggregates. The run directory stores traces and patches. Record completed jobs and artifact hashes in the study ledger.
+
+## Refreshing results
+
+After grading, merge one `attempt.jsonl` row per registered assignment with the external outcome (`accepted`, `rejected`, `empty_patch`, `agent_timeout`, or `budget_stop`) and retain the raw logs separately. Use the `token-energy-exp2` interpreter with NumPy to run:
+
+```bash
+python analyze_attempts.py /absolute/path/to/graded-attempts.jsonl > summary.json
+```
+
+The summary includes input and manifest checksums, counts, error summaries and the outcome gates. When new evidence passes those gates, archive the summary and use the same input version to update the paper's results, held-out prediction figure, sensitivity transfer cases and claims, Overleaf package, and GitHub aggregate notes. Revisit the AGU poster only where it uses a changed input or conclusion. A serving smoke run verifies instrumentation and has no patch outcomes. It cannot update the software-task estimates.

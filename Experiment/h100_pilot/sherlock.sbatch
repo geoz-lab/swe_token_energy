@@ -1,0 +1,78 @@
+#!/bin/bash
+#SBATCH --job-name=token-h100-pilot
+#SBATCH --time=00:35:00
+#SBATCH --nodes=1
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=6
+#SBATCH --mem=64G
+#SBATCH --output=slurm-%x-%j.out
+set -euo pipefail
+
+here="$(cd "${SLURM_SUBMIT_DIR:?submit from the pilot directory}" && pwd)"
+phase="${1:?usage: sbatch ... sherlock.sbatch telemetry|bridge|replay|model-smoke|attempt}"
+conda_base="${CONDA_BASE:-${GROUP_HOME:?}/${USER:?}/miniconda3}"
+python="$conda_base/envs/token-energy-exp2/bin/python"
+run_dir="${PILOT_RUN_ROOT:-${SCRATCH:?}/token_experiment/runs}/$SLURM_JOB_ID"
+mkdir -p "$(dirname "$run_dir")"
+mkdir "$run_dir"
+export PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS="$SLURM_CPUS_PER_TASK"
+assets="${PILOT_ASSET_ROOT:-$SCRATCH/token_experiment/pilot-assets}"
+export HF_HOME="${HF_HOME:-$assets/hf}" HF_HUB_OFFLINE=1
+cd "${L_SCRATCH_JOB:?run via Sherlock Slurm}"
+echo "phase=$phase job=$SLURM_JOB_ID outputs=$run_dir host=$(hostname)"
+"$python" --version
+
+case "$phase" in
+  telemetry)
+    "$python" "$here/pilot.py" telemetry "$run_dir/measurements.jsonl" --blocks 5 --seconds 60
+    "$python" "$here/summarize.py" "$run_dir/measurements.jsonl" "$run_dir/summary.json"
+    ;;
+  bridge|replay|model-smoke|attempt)
+    source "$here/versions.env"
+    export VLLM_SIF="$assets/vllm-v0.23.0.sif"
+    expected="$(printf '%s\n' "$PILOT_VLLM_IMAGE" "$PILOT_MODEL_REVISION")"
+    [[ -s "$VLLM_SIF" && "$(cat "$assets/ready")" == "$expected" ]]
+    : "${PILOT_VLLM_WRAPPER:?set to the existing exp2_token_gen/vllm_apptainer.sh}"
+    port="${PILOT_PORT:-8017}"
+    server_version="$(bash "$PILOT_VLLM_WRAPPER" --version)"
+    printf '%s\n' "$server_version" > "$run_dir/vllm-version.txt"
+    printf '%s\n' "$VLLM_SIF" > "$run_dir/vllm-image.txt"
+    export PILOT_MODEL_REVISION
+    bash "$PILOT_VLLM_WRAPPER" serve "$PILOT_MODEL" --revision "$PILOT_MODEL_REVISION" \
+      --host 127.0.0.1 --port "$port" --dtype bfloat16 --tensor-parallel-size 1 \
+      --max-model-len 16384 --max-num-seqs 1 --enable-prefix-caching \
+      --enable-prompt-tokens-details --enable-auto-tool-choice --tool-call-parser qwen3_coder > "$run_dir/vllm.log" 2>&1 &
+    server_pid=$!
+    # The job allocation owns the server. Slurm tears down its remaining processes on exit.
+    for i in $(seq 1 240); do
+      if curl -fsS "http://127.0.0.1:$port/health" >/dev/null 2>&1; then break; fi
+      kill -0 "$server_pid" || { tail -n 35 "$run_dir/vllm.log" >&2; exit 1; }
+      sleep 5
+    done
+    curl -fsS "http://127.0.0.1:$port/health" >/dev/null
+    if [[ "$phase" == attempt ]]; then
+      attempt_id="${2:?pass the registered issue:seed}"
+      visible_issue="${3:?pass the absolute visible-issue JSON path}"
+      task_image="${4:?pass the absolute reviewed and pinned SWE-bench SIF path}"
+      [[ "$visible_issue" = /* && -s "$visible_issue" && "$task_image" = /* && -s "$task_image" ]]
+      export APPTAINER_TMPDIR="$PWD/apptainer-tmp"
+      mkdir "$APPTAINER_TMPDIR"
+      apptainer build --sandbox "$PWD/task-sandbox" "$task_image"
+      sha256sum "$task_image" "$visible_issue" > "$run_dir/task-assets.sha256"
+      "$python" "$here/measure_attempt.py" "$attempt_id" "$run_dir/attempt" --upstream-port "$port" \
+        --adapter "$conda_base/envs/token-energy-exp1/bin/python" "$here/mini_adapter.py" \
+        --task "$visible_issue" --sandbox "$PWD/task-sandbox"
+    else
+      phases=("$phase")
+      if [[ "$phase" == model-smoke ]]; then phases=(bridge replay); fi
+      for stage in "${phases[@]}"; do
+        "$python" "$here/pilot.py" "$stage" "$run_dir/$stage.jsonl" --port "$port"
+        "$python" "$here/summarize.py" "$run_dir/$stage.jsonl" "$run_dir/$stage-summary.json"
+      done
+    fi
+    ;;
+  *)
+    echo "Unknown phase: $phase" >&2
+    exit 2
+    ;;
+esac
