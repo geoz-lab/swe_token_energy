@@ -69,3 +69,23 @@ python analyze_attempts.py /absolute/path/to/graded-attempts.jsonl > summary.jso
 ```
 
 The summary includes input and manifest checksums, counts, error summaries and the outcome gates. When new evidence passes those gates, archive the summary and use the same input version to update the paper's results, held-out prediction figure, sensitivity transfer cases and claims, Overleaf package, and GitHub aggregate notes. Revisit the AGU poster only where it uses a changed input or conclusion. A serving smoke run verifies instrumentation and has no patch outcomes. It cannot update the software-task estimates.
+
+## Matched cross-device serving experiments
+
+The main H100 task pilot remains the acceptance study. The cross-device jobs use controlled completions and compare GPU energy and latency. Each job runs three archived-shape bridge blocks of 32 requests with matched seeds, then the same 36-window context/output/cache design. Each block records same-window GPU joules and native tokens. The aggregate reports all three J/token values, median and p95 TTFT, and replay energy by condition. Repeating on separate allocations is required to characterize device-to-device variation. The first comparisons use within-allocation blocks.
+
+| Group | Checkpoint and runtime | Sherlock GPUs |
+|---|---|---|
+| Larger model | Registered 30B Qwen checkpoint, BF16, single GPU, pinned vLLM | A100 SXM4 80 GB, H100 SXM5 80 GB, H200 SXM5 141 GB |
+| Smaller model | Registered 7B Qwen checkpoint, BF16, same vLLM and request design | H100 SXM5 80 GB, L40S 48 GB |
+| Volta readiness | Same GPU-counter workload used for H100 telemetry | V100 SXM2 32 GB |
+
+Configure the serving runs with `PILOT_PROFILE=large` or `small` and `PILOT_GPU` matching the Slurm constraint. Select the appropriate partition and use explicit job time. The A100 and H200 owner-partition jobs use requeue and retain another run directory on restart. For V100 model serving, qualify a separate FP16 workload using a CUDA 12 runtime explicitly supporting compute capability 7.0. Repeat that exact software and model configuration on an H100 (and on an A100 where available) to anchor the legacy comparison. [Sherlock hardware](https://www.sherlock.stanford.edu/docs/tech/) · [vLLM GPU requirements](https://docs.vllm.ai/en/stable/getting_started/installation/gpu/) · [NVIDIA CUDA architecture support](https://docs.nvidia.com/datacenter/tesla/drivers/latest/cuda-toolkit-driver-and-architecture-matrix.html)
+
+Group completed run directories by checkpoint and runtime before summarizing:
+
+```bash
+python compare_devices.py /absolute/path/to/completed/run-1 /absolute/path/to/completed/run-2
+```
+
+Use concurrency one to compare interactive service. A later throughput test should replay identical arrival schedules at a prespecified p95 TTFT limit, alongside a separate saturation sweep. Record service latency, throughput and GPU energy together. A measured result for one checkpoint, device or runtime enters the manuscript only under its measured conditions.

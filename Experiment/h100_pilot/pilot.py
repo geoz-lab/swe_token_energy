@@ -62,7 +62,7 @@ class Cuda:
 
 
 class Meter:
-    def __init__(self, cuda):
+    def __init__(self, cuda, expected="H100"):
         import pynvml as nvml
         self.nvml = nvml
         nvml.nvmlInit()
@@ -70,8 +70,13 @@ class Meter:
         self.name = self.text(nvml.nvmlDeviceGetName(self.gpu))
         self.driver = self.text(nvml.nvmlSystemGetDriverVersion())
         self.uuid = self.text(nvml.nvmlDeviceGetUUID(self.gpu))
-        if "H100" not in self.name:
-            raise RuntimeError(f"Expected H100, got {self.name}")
+        if expected not in self.name:
+            raise RuntimeError(f"Expected {expected}, got {self.name}")
+        self.memory_bytes = nvml.nvmlDeviceGetMemoryInfo(self.gpu).total
+        try:
+            self.power_limit_w = nvml.nvmlDeviceGetEnforcedPowerLimit(self.gpu) / 1000
+        except nvml.NVMLError_NotSupported:
+            self.power_limit_w = None
         self.node_meter = os.environ.get("PILOT_NODE_METER")
         if self.node_meter and not Path(self.node_meter).is_absolute():
             raise ValueError("PILOT_NODE_METER must be an absolute executable path")
@@ -215,6 +220,7 @@ def main():
     parser.add_argument("output", type=Path)
     parser.add_argument("--port", type=int, default=8017)
     parser.add_argument("--model", default=MODEL)
+    parser.add_argument("--gpu", default="H100", choices=("V100", "A100", "H100", "H200", "L40S"))
     parser.add_argument("--seed", type=int, default=20261201)
     parser.add_argument("--blocks", type=int, default=3)
     parser.add_argument("--seconds", type=int, default=60)
@@ -222,10 +228,11 @@ def main():
     if min(args.blocks, args.seconds) < 1:
         parser.error("blocks and seconds must be positive")
     cuda = Cuda()
-    meter = Meter(cuda)
+    meter = Meter(cuda, args.gpu)
     with Recorder(args.output) as out:
         out.write(kind="metadata", phase=args.phase, condition_seed=args.seed,
-                  gpu=meter.name, gpu_uuid=meter.uuid, driver=meter.driver,
+                  gpu=meter.name, gpu_family=args.gpu, gpu_uuid=meter.uuid, driver=meter.driver,
+                  gpu_memory_bytes=meter.memory_bytes, gpu_power_limit_w=meter.power_limit_w,
                   job_id=os.environ.get("SLURM_JOB_ID"), model=args.model,
                   model_revision=os.environ.get("PILOT_MODEL_REVISION"),
                   whole_node_available=bool(meter.node_meter))

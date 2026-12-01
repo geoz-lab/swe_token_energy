@@ -46,6 +46,6 @@ if not weights or not all(path.is_file() and path.stat().st_size for path in wei
     raise RuntimeError("The pinned model snapshot has missing weights")
 print(f"Verified {len(weights)} weight shards at revision {revision}")
 PY
-printf '%s\n' "$PILOT_VLLM_IMAGE" > "$assets/.ready-$SLURM_JOB_ID"
-printf '%s\n' "$PILOT_MODEL_REVISION" >> "$assets/.ready-$SLURM_JOB_ID"
-mv "$assets/.ready-$SLURM_JOB_ID" "$assets/ready"
+printf '%s\n' "$PILOT_VLLM_IMAGE" > "$assets/.$PILOT_ASSET_RECEIPT-$SLURM_JOB_ID"
+printf '%s\n' "$PILOT_MODEL_REVISION" >> "$assets/.$PILOT_ASSET_RECEIPT-$SLURM_JOB_ID"
+mv "$assets/.$PILOT_ASSET_RECEIPT-$SLURM_JOB_ID" "$assets/$PILOT_ASSET_RECEIPT"

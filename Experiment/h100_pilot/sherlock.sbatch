@@ -9,10 +9,12 @@
 set -euo pipefail
 
 here="$(cd "${SLURM_SUBMIT_DIR:?submit from the pilot directory}" && pwd)"
-phase="${1:?usage: sbatch ... sherlock.sbatch telemetry|bridge|replay|model-smoke|attempt}"
+phase="${1:?usage: sbatch ... sherlock.sbatch telemetry|bridge|replay|model-smoke|compare|attempt}"
 conda_base="${CONDA_BASE:-${GROUP_HOME:?}/${USER:?}/miniconda3}"
 python="$conda_base/envs/token-energy-exp2/bin/python"
 run_dir="${PILOT_RUN_ROOT:-${SCRATCH:?}/token_experiment/runs}/$SLURM_JOB_ID"
+if (( ${SLURM_RESTART_COUNT:-0} > 0 )); then run_dir="$run_dir-restart-$SLURM_RESTART_COUNT"; fi
+gpu="${PILOT_GPU:-H100}"
 mkdir -p "$(dirname "$run_dir")"
 mkdir "$run_dir"
 export PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS="$SLURM_CPUS_PER_TASK"
@@ -24,16 +26,21 @@ echo "phase=$phase job=$SLURM_JOB_ID outputs=$run_dir host=$(hostname)"
 
 case "$phase" in
   telemetry)
-    "$python" "$here/pilot.py" telemetry "$run_dir/measurements.jsonl" --blocks 5 --seconds 60
+    "$python" "$here/pilot.py" telemetry "$run_dir/measurements.jsonl" --gpu "$gpu" --blocks 5 --seconds 60
     "$python" "$here/summarize.py" "$run_dir/measurements.jsonl" "$run_dir/summary.json"
     ;;
-  bridge|replay|model-smoke|attempt)
+  bridge|replay|model-smoke|compare|attempt)
     source "$here/versions.env"
     export VLLM_SIF="$assets/vllm-v0.23.0.sif"
     expected="$(printf '%s\n' "$PILOT_VLLM_IMAGE" "$PILOT_MODEL_REVISION")"
-    [[ -s "$VLLM_SIF" && "$(cat "$assets/ready")" == "$expected" ]]
+    [[ -s "$VLLM_SIF" && "$(cat "$assets/$PILOT_ASSET_RECEIPT")" == "$expected" ]]
     : "${PILOT_VLLM_WRAPPER:?set to the existing exp2_token_gen/vllm_apptainer.sh}"
-    port="${PILOT_PORT:-8017}"
+    port="${PILOT_PORT:-$(( 17000 + SLURM_JOB_ID % 10000 ))}"
+    tool_flags=()
+    if [[ "$phase" == attempt ]]; then
+      [[ "$gpu" == H100 && "${PILOT_PROFILE:-large}" == large ]]
+      tool_flags=(--enable-auto-tool-choice --tool-call-parser qwen3_coder)
+    fi
     server_version="$(bash "$PILOT_VLLM_WRAPPER" --version)"
     printf '%s\n' "$server_version" > "$run_dir/vllm-version.txt"
     printf '%s\n' "$VLLM_SIF" > "$run_dir/vllm-image.txt"
@@ -41,7 +48,7 @@ case "$phase" in
     bash "$PILOT_VLLM_WRAPPER" serve "$PILOT_MODEL" --revision "$PILOT_MODEL_REVISION" \
       --host 127.0.0.1 --port "$port" --dtype bfloat16 --tensor-parallel-size 1 \
       --max-model-len 16384 --max-num-seqs 1 --enable-prefix-caching \
-      --enable-prompt-tokens-details --enable-auto-tool-choice --tool-call-parser qwen3_coder > "$run_dir/vllm.log" 2>&1 &
+      --enable-prompt-tokens-details "${tool_flags[@]}" > "$run_dir/vllm.log" 2>&1 &
     server_pid=$!
     # The job allocation owns the server. Slurm tears down its remaining processes on exit.
     for i in $(seq 1 240); do
@@ -74,11 +81,20 @@ PYTHON
       "$python" "$here/measure_attempt.py" "$attempt_id" "$run_dir/attempt" --upstream-port "$port" \
         --adapter "$conda_base/envs/token-energy-exp1/bin/python" "$here/mini_adapter.py" \
         --task "$visible_issue" --sandbox "$PWD/task-sandbox"
+    elif [[ "$phase" == compare ]]; then
+      for seed in 101 202 303; do
+        "$python" "$here/pilot.py" bridge "$run_dir/bridge-$seed.jsonl" \
+          --port "$port" --gpu "$gpu" --model "$PILOT_MODEL" --seed "$seed"
+        "$python" "$here/summarize.py" "$run_dir/bridge-$seed.jsonl" "$run_dir/bridge-$seed-summary.json"
+      done
+      "$python" "$here/pilot.py" replay "$run_dir/replay.jsonl" \
+        --port "$port" --gpu "$gpu" --model "$PILOT_MODEL"
+      "$python" "$here/summarize.py" "$run_dir/replay.jsonl" "$run_dir/replay-summary.json"
     else
       phases=("$phase")
       if [[ "$phase" == model-smoke ]]; then phases=(bridge replay); fi
       for stage in "${phases[@]}"; do
-        "$python" "$here/pilot.py" "$stage" "$run_dir/$stage.jsonl" --port "$port"
+        "$python" "$here/pilot.py" "$stage" "$run_dir/$stage.jsonl" --port "$port" --gpu "$gpu" --model "$PILOT_MODEL"
         "$python" "$here/summarize.py" "$run_dir/$stage.jsonl" "$run_dir/$stage-summary.json"
       done
     fi
