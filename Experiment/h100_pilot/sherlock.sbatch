@@ -55,6 +55,18 @@ case "$phase" in
       visible_issue="${3:?pass the absolute visible-issue JSON path}"
       task_image="${4:?pass the absolute reviewed and pinned SWE-bench SIF path}"
       [[ "$visible_issue" = /* && -s "$visible_issue" && "$task_image" = /* && -s "$task_image" ]]
+      "$python" - "$here/tasks.csv" "$attempt_id" "$task_image.oci" <<'PYTHON'
+import csv
+from pathlib import Path
+import sys
+
+manifest, attempt_id, receipt = sys.argv[1:]
+issue = attempt_id.rsplit(":", 1)[0]
+with open(manifest, newline="") as stream:
+    [expected] = [row["task_image"] for row in csv.DictReader(stream) if row["instance_id"] == issue]
+if Path(receipt).read_text().strip() != expected:
+    raise ValueError("Task image receipt does not match the registered OCI digest")
+PYTHON
       export APPTAINER_TMPDIR="$PWD/apptainer-tmp"
       mkdir "$APPTAINER_TMPDIR"
       apptainer build --sandbox "$PWD/task-sandbox" "$task_image"

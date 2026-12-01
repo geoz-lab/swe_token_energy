@@ -22,7 +22,7 @@ The study uses one H100 SXM5, one BF16 Qwen3-Coder-30B-A3B-Instruct checkpoint a
 - **Evaluation (24 issues).** Six each from Django, Matplotlib, SymPy and Sphinx.
 - **Randomization.** Generate the registered order with `python analyze_attempts.py > attempt-order.csv`. Run seeds 101 and 202 in separate randomized orders in each split. Complete and inspect calibration first. Freeze the model, image digest, harness, budgets, exclusions and fitted specifications before the evaluation.
 - **Policy.** One execution per issue and seed, 60 model calls, 1,024 generated tokens per call, 60 seconds per tool command, 20 minutes before the harness stops scheduling new actions, temperature 0.2 and automatic prefix caching scoped to the attempt. Record the last in-flight action and actual stop time. The initial cache is cold for each execution. Record aborts, timeouts and empty submissions.
-- **Execution environment.** Prepare each official benchmark task image at its pinned OCI digest and preserve the image digest and SIF checksum. Use a fresh writable job-local sandbox at the registered base, with no network, home, host-filesystem or site bind paths visible to the model's commands. Run the isolation and base check on one calibration image before starting the cohort. Provide the adapter only the visible issue JSON keys `instance_id`, `base_commit`, and `problem_statement` extracted from the pinned dataset. Keep reference and grading patches outside the task sandbox and prompt.
+- **Execution environment.** Each manifest row pins its official benchmark OCI image digest. Preserve the staged SIF checksum. Use a fresh writable job-local sandbox at the registered base, with no network, home, host-filesystem or site bind paths visible to the model's commands. Run the isolation and base check on one calibration image before starting the cohort. Provide the adapter only the visible issue JSON keys `instance_id`, `base_commit`, and `problem_statement` extracted from the pinned dataset. Keep reference and grading patches outside the task sandbox and prompt.
 - **Grading.** For each task, verify in the official [SWE-bench evaluation harness](https://github.com/SWE-bench/SWE-bench) that the clean base fails at least one required fail-to-pass test and that the reference patch passes every required fail-to-pass and pass-to-pass test. Grade submissions on a fresh base using the same assertions, image and time budget. Keep the grader external to the agent. Lock its version and image digests with the study manifest. Record those versions in the ledger before releasing aggregate results. Reject unappliable patches or patches modifying grading assets. Record infrastructure failures separately and repeat that assignment after correcting the cause. Preserve the original run ID and failure in the run log.
 
 ## 3. Compare predictions and report acceptance
@@ -47,12 +47,15 @@ sbatch --parsable -p gpu -G 1 -C GPU_SKU:H100_SXM5 --time=01:00:00 \
   --dependency="afterok:$telemetry:$assets" sherlock.sbatch model-smoke
 ```
 
-Stage one reviewed calibration image and visible issue JSON before the first real-task job. The job builds a node-local writable copy, runs the metered agent, and writes a candidate patch and logs. Provide an absolute SIF and visible JSON path. Run the grader separately.
+Stage one calibration image and its visible metadata on the CPU partition. Its job writes the SIF checksum and OCI receipt. Then use that image for the first real-task execution. Review the isolation and grading preflight before scheduling the rest of the cohort.
 
 ```bash
+issue=astropy__astropy-13033
+task_job=$(sbatch --parsable -p normal prepare_task.sbatch "$issue")
+task_assets="$SCRATCH/token_experiment/pilot-assets/task-images/$issue/$task_job"
 sbatch --parsable -p gpu -G 1 -C GPU_SKU:H100_SXM5 --time=01:00:00 \
-  sherlock.sbatch attempt astropy__astropy-13033:101 \
-  /absolute/path/to/visible-issue.json /absolute/path/to/pinned-task.sif
+  --dependency="afterok:$task_job" sherlock.sbatch attempt "$issue:101" \
+  "$task_assets/visible-issue.json" "$task_assets/task.sif"
 ```
 
 Job outputs are in `$SCRATCH/token_experiment/runs/<job-id>`. Keep durable copies of approved research outputs outside scratch. The repository stores protocol, code and approved aggregates. The run directory stores traces and patches. Record completed jobs and artifact hashes in the study ledger.
