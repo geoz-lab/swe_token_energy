@@ -173,18 +173,17 @@ def completion(port, model, prompt, length, seed, salt=None):
     return {"ttft_s": first, "usage": usage}
 
 
-def token_ids(rng, count):
-    return [rng.randrange(256, 50256) for _ in range(count)]
+def token_ids(rng, count, floor=256):
+    return [rng.randrange(floor, 50256) for _ in range(count)]
 
 
 def benchmark(args, meter, out):
     rng = random.Random(args.seed)
-    # Synthetic IDs fix lengths exactly for this Qwen checkpoint.
-    prefix = token_ids(rng, 5440)
-    completion(args.port, args.model, token_ids(rng, 1024), 32, args.seed)
+    prefix = token_ids(rng, 5440, args.token_id_floor)
+    completion(args.port, args.model, token_ids(rng, 1024, args.token_id_floor), 32, args.seed)
     start = meter.read()
     for index in range(32):
-        result = completion(args.port, args.model, prefix + token_ids(rng, 2752), 1024, args.seed)
+        result = completion(args.port, args.model, prefix + token_ids(rng, 2752, args.token_id_floor), 1024, args.seed)
         out.write(kind="bridge_call", index=index, **result)
     out.write(kind="bridge_window", requests=32, **window(start, meter.read()))
 
@@ -192,7 +191,7 @@ def benchmark(args, meter, out):
 def replay(args, meter, out):
     rng = random.Random(args.seed)
     for block in range(args.blocks):
-        prompts = {length: token_ids(rng, length) for length in (2048, 8192)}
+        prompts = {length: token_ids(rng, length, args.token_id_floor) for length in (2048, 8192)}
         conditions = [(prompt, output, cache) for prompt in (2048, 8192)
                       for output in (64, 256, 1024) for cache in ("cold", "warm")]
         rng.shuffle(conditions)
@@ -200,7 +199,7 @@ def replay(args, meter, out):
             prompt = prompts[prompt_length]
             salt = f"pilot-{args.seed}-{block}-{index}"
             if cache == "warm":
-                prime = prompt[:-64] + token_ids(rng, 64)
+                prime = prompt[:-64] + token_ids(rng, 64, args.token_id_floor)
                 completion(args.port, args.model, prime, 1, args.seed, salt)
             start = meter.read()
             result = completion(args.port, args.model, prompt,
@@ -227,6 +226,8 @@ def main():
     parser.add_argument("--blocks", type=int, default=3)
     parser.add_argument("--seconds", type=int, default=60)
     args = parser.parse_args()
+    # Tekken reserves the first 1000 token IDs for control tokens.
+    args.token_id_floor = 1024 if args.model == "mistralai/Devstral-Small-2507" else 256
     if min(args.blocks, args.seconds) < 1:
         parser.error("blocks and seconds must be positive")
     cuda = Cuda()

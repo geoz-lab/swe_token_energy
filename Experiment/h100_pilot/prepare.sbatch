@@ -10,13 +10,13 @@ set -euo pipefail
 
 here="${SLURM_SUBMIT_DIR:?submit from the pilot directory}"
 source "$here/versions.env"
-export PILOT_MODEL PILOT_MODEL_REVISION PILOT_VLLM_IMAGE
+export PILOT_MODEL PILOT_MODEL_REVISION PILOT_MODEL_FORMAT PILOT_VLLM_IMAGE
 assets="${PILOT_ASSET_ROOT:-${SCRATCH:?}/token_experiment/pilot-assets}"
 conda_base="${CONDA_BASE:-${GROUP_HOME:?}/${USER:?}/miniconda3}"
 python="$conda_base/envs/token-energy-exp2/bin/python"
 local_dir="${L_SCRATCH_JOB:?run via Sherlock Slurm}"
 mkdir -p "$assets" "$local_dir/apptainer-tmp"
-export HF_HOME="$assets/hf" HF_HUB_DISABLE_IMPLICIT_TOKEN=1 HF_HUB_OFFLINE=0
+export HF_HOME="$assets/hf" HF_HUB_CACHE="$assets/hf/hub" HF_HUB_DISABLE_IMPLICIT_TOKEN=1 HF_HUB_OFFLINE=0
 export APPTAINER_TMPDIR="$local_dir/apptainer-tmp" XDG_CACHE_HOME="$local_dir/cache"
 
 image="$assets/vllm-v0.23.0.sif"
@@ -33,18 +33,26 @@ fi
 import json
 import os
 from pathlib import Path
-from huggingface_hub import snapshot_download
+from huggingface_hub import hf_hub_download, snapshot_download
 
 revision = os.environ["PILOT_MODEL_REVISION"]
+model = os.environ["PILOT_MODEL"]
+mistral = os.environ["PILOT_MODEL_FORMAT"] == "mistral"
+native_files = ["config.json", "params.json", "tekken.json", "consolidated.safetensors"]
+if mistral:
+    files = native_files
+else:
+    index_path = hf_hub_download(model, "model.safetensors.index.json", revision=revision, token=False)
+    files = sorted(set(json.loads(Path(index_path).read_text())["weight_map"].values()))
+metadata_files = ["*.json", "*.jinja", "*.txt", "merges.*", "vocab.*"]
 snapshot = Path(snapshot_download(
-    repo_id=os.environ["PILOT_MODEL"], revision=revision, token=False, max_workers=4,
-    allow_patterns=["*.json", "*.safetensors", "*.jinja", "*.txt", "merges.*", "vocab.*"],
+    repo_id=model, revision=revision, token=False, max_workers=4,
+    allow_patterns=files if mistral else files + metadata_files,
 ))
-index = json.loads((snapshot / "model.safetensors.index.json").read_text())
-weights = {snapshot / name for name in index["weight_map"].values()}
-if not weights or not all(path.is_file() and path.stat().st_size for path in weights):
-    raise RuntimeError("The pinned model snapshot has missing weights")
-print(f"Verified {len(weights)} weight shards at revision {revision}")
+required = {snapshot / name for name in files}
+if not required or not all(path.is_file() and path.stat().st_size for path in required):
+    raise RuntimeError("The pinned model snapshot has missing files")
+print(f"Verified {len(required)} required files at revision {revision}")
 PY
 printf '%s\n' "$PILOT_VLLM_IMAGE" > "$assets/.$PILOT_ASSET_RECEIPT-$SLURM_JOB_ID"
 printf '%s\n' "$PILOT_MODEL_REVISION" >> "$assets/.$PILOT_ASSET_RECEIPT-$SLURM_JOB_ID"

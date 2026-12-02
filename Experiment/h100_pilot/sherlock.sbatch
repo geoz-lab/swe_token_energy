@@ -45,6 +45,9 @@ case "$phase" in
       --host 127.0.0.1 --port "$port" --dtype bfloat16 --tensor-parallel-size 1
       --max-model-len 16384 --max-num-seqs 1 --enable-prefix-caching
       --enable-prompt-tokens-details)
+    if [[ "$PILOT_MODEL_FORMAT" == mistral ]]; then
+      serve_args+=(--tokenizer-mode mistral --config-format mistral --load-format mistral)
+    fi
     if [[ "$phase" == attempt ]]; then
       [[ "$gpu" == H100 && "${PILOT_PROFILE:-large}" == large ]]
       serve_args+=(--enable-auto-tool-choice --tool-call-parser qwen3_coder)

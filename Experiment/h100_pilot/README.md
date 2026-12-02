@@ -110,6 +110,13 @@ Use concurrency one to compare interactive service. A later throughput test shou
 
 For each model, hold the revision, weight precision, runtime, and request conditions fixed across GPUs. Record the selected backend on each allocation. Match the token shapes for the controlled replay. For a common set of public software-task prompts, record each tokenizer’s realized input length and generated length separately.
 
+The `gpt-oss` and `devstral` profiles stage the pinned checkpoint with `prepare.sbatch`. The Devstral profile uses the official consolidated BF16 weights and native Tekken tokenizer. The GPT-OSS profile loads the weights from the published MXFP4 index. Run `sherlock.sbatch model-smoke` on one A100 80 GB after the corresponding asset receipt is ready. Use the 32-request bridge and 36-window replay to qualify fixed token lengths, prefix reuse, and cumulative GPU energy. This is a serving check for synthetic requests.
+
+```bash
+python validate_serving_run.py /absolute/path/to/completed-smoke --job-id JOB_ID \
+  --gpu A100 --model MODEL_ID --revision PINNED_COMMIT
+```
+
 ## Commercial endpoint token screen
 
 [The assignment script](commercial_plan.py) fixes three public maintenance issues across the short, medium, and long effort strata, nine endpoints, and two repetitions per issue and endpoint. It also lists a possible six-issue follow-up. Use `python commercial_plan.py --assignments` to record issue, image, endpoint, repeat, and per-attempt price assumptions before launch. Check model availability and rates in the study project before each stage. The screen uses GPT-5.6 Sol and Terra, Claude Fable 5.2, Opus 5.5 and Sonnet 5.5, and Gemini 4 Carbon, Argon, Neon and Hydrogen. [OpenAI model pricing](https://developers.openai.com/api/docs/models) · [Claude model pricing](https://platform.claude.com/docs/en/about-claude/pricing) · [Gemini model pricing](https://aistudio.google.com/docs/pricing)
