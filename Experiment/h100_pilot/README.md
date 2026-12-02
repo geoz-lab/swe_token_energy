@@ -103,6 +103,13 @@ contrasts. Save all block values when reporting these operating-point estimates.
 
 Use concurrency one to compare interactive service. A later throughput test should replay identical arrival schedules at a prespecified p95 TTFT limit, alongside a separate saturation sweep. Record service latency, throughput and GPU energy together. A measured result for one checkpoint, device or runtime enters the manuscript only under its measured conditions.
 
+### Candidate checkpoints for broader model coverage
+
+- **GPT-OSS-20B** at `6cee5e81ee83917806bbde320786a8fb61efebee` adds a second mixture-of-experts family with native MXFP4 weights. The indexed weights total 12.82 GiB. Archived runs covered A100, H100, and H200. Qualify the A100 backend with the pinned vLLM runtime before measuring the new matrix. [Checkpoint](https://huggingface.co/openai/gpt-oss-20b/tree/6cee5e81ee83917806bbde320786a8fb61efebee) · [Serving guide](https://developers.openai.com/cookbook/articles/gpt-oss/run-vllm)
+- **Devstral Small 24B** at `bd165ab26cebbcc2eea2c4ecbfc07f3ac42b3c39` adds a dense BF16 coding model. The indexed weights total 43.91 GiB. Stage one checkpoint format and use the native Mistral tokenizer for the smoke test. Validate single-GPU serving at the same 16,384-token context limit. [Checkpoint and launch settings](https://huggingface.co/mistralai/Devstral-Small-2507/tree/bd165ab26cebbcc2eea2c4ecbfc07f3ac42b3c39)
+
+For each model, hold the revision, weight precision, runtime, and request conditions fixed across GPUs. Record the selected backend on each allocation. Match the token shapes for the controlled replay. For a common set of public software-task prompts, record each tokenizer’s realized input length and generated length separately.
+
 ## Commercial endpoint token screen
 
 [The assignment script](commercial_plan.py) fixes three public maintenance issues across the short, medium, and long effort strata, nine endpoints, and two repetitions per issue and endpoint. It also lists a possible six-issue follow-up. Use `python commercial_plan.py --assignments` to record issue, image, endpoint, repeat, and per-attempt price assumptions before launch. Check model availability and rates in the study project before each stage. The screen uses GPT-5.6 Sol and Terra, Claude Fable 5.2, Opus 5.5 and Sonnet 5.5, and Gemini 4 Carbon, Argon, Neon and Hydrogen. [OpenAI model pricing](https://developers.openai.com/api/docs/models) · [Claude model pricing](https://platform.claude.com/docs/en/about-claude/pricing) · [Gemini model pricing](https://aistudio.google.com/docs/pricing)
