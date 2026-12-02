@@ -88,4 +88,10 @@ Group completed run directories by checkpoint and runtime before summarizing:
 python compare_devices.py /absolute/path/to/completed/run-1 /absolute/path/to/completed/run-2
 ```
 
+Within each replay block and input length, all measured cells use the same prompt
+token IDs. Cache salts isolate cells. The summary checks native token counts and
+cache-hit evidence. It reports cold-minus-warm GPU joules and the incremental
+GPU joules per generated token between adjacent output lengths as paired block
+contrasts. Save all block values when reporting these operating-point estimates.
+
 Use concurrency one to compare interactive service. A later throughput test should replay identical arrival schedules at a prespecified p95 TTFT limit, alongside a separate saturation sweep. Record service latency, throughput and GPU energy together. A measured result for one checkpoint, device or runtime enters the manuscript only under its measured conditions.

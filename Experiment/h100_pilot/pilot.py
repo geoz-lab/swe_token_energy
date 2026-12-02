@@ -192,16 +192,18 @@ def benchmark(args, meter, out):
 def replay(args, meter, out):
     rng = random.Random(args.seed)
     for block in range(args.blocks):
+        prompts = {length: token_ids(rng, length) for length in (2048, 8192)}
         conditions = [(prompt, output, cache) for prompt in (2048, 8192)
                       for output in (64, 256, 1024) for cache in ("cold", "warm")]
         rng.shuffle(conditions)
         for index, (prompt_length, output_length, cache) in enumerate(conditions):
-            prefix = token_ids(rng, prompt_length - 64)
+            prompt = prompts[prompt_length]
             salt = f"pilot-{args.seed}-{block}-{index}"
             if cache == "warm":
-                completion(args.port, args.model, prefix + token_ids(rng, 64), 1, args.seed, salt)
+                prime = prompt[:-64] + token_ids(rng, 64)
+                completion(args.port, args.model, prime, 1, args.seed, salt)
             start = meter.read()
-            result = completion(args.port, args.model, prefix + token_ids(rng, 64),
+            result = completion(args.port, args.model, prompt,
                                 output_length, args.seed, salt)
             details = result["usage"].get("prompt_tokens_details") or {}
             cached_tokens = details.get("cached_tokens")
