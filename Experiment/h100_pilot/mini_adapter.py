@@ -5,7 +5,21 @@ import argparse
 import json
 import os
 from pathlib import Path
+import re
 import time
+
+
+def checkout_task(environment, base_commit):
+    if not re.fullmatch(r"[0-9a-f]{40}", base_commit):
+        raise ValueError("Expected the registered 40-digit base commit")
+    # The benchmark image can start at an environment setup revision.
+    base = environment.execute({"command": 'set -eu; test -z "$(git status --porcelain)"; '
+                               f"git checkout --quiet --detach {base_commit}; "
+                               f'test "$(git rev-parse HEAD)" = {base_commit}; '
+                               'test -z "$(git status --porcelain)"'})
+    if base["returncode"]:
+        detail = base["output"].strip() or base["exception_info"]
+        raise RuntimeError(f"Offline checkout of {base_commit} exited {base['returncode']}: {detail[:1000]}")
 
 
 def prepare_environment(sandbox_path, work, base_commit):
@@ -38,13 +52,7 @@ def prepare_environment(sandbox_path, work, base_commit):
                    "--net", "--network", "none", "--fakeroot"],
         env={"PAGER": "cat", "MANPAGER": "cat"},
     )
-    # These shell commands are fixed preflight checks. The harness only exposes the isolated testbed.
-    base = env.execute({"command": "git rev-parse HEAD && git status --porcelain"})
-    if base["returncode"]:
-        detail = base["output"].strip() or base["exception_info"]
-        raise RuntimeError(f"Offline sandbox check exited {base['returncode']}: {detail[:1000]}")
-    if base["output"].strip() != base_commit:
-        raise RuntimeError(f"Offline sandbox expected clean checkout {base_commit}: {base['output'][:1000]}")
+    checkout_task(env, base_commit)
     return env
 
 

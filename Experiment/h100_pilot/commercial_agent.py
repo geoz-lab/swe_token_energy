@@ -2,6 +2,7 @@
 """Run one capped attempt on a registered public maintenance issue."""
 
 import argparse
+from contextlib import nullcontext
 import json
 import math
 import os
@@ -90,7 +91,9 @@ def main():
     parser.add_argument("--model", required=True)
     parser.add_argument("--repeat", type=int, required=True)
     parser.add_argument("--task", type=Path, required=True)
-    parser.add_argument("--sandbox", type=Path, required=True)
+    environment = parser.add_mutually_exclusive_group(required=True)
+    environment.add_argument("--sandbox", type=Path)
+    environment.add_argument("--local-docker", action="store_true")
     parser.add_argument("--credentials-env", type=Path, required=True)
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
@@ -99,11 +102,14 @@ def main():
     from importlib.metadata import version
     from importlib.resources import files
     from minisweagent.agents.default import DefaultAgent
+    from docker_adapter import docker_environment
     from mini_adapter import prepare_environment
     import yaml
 
-    if not os.environ.get("SLURM_JOB_ID") or version("mini-swe-agent") != "2.4.2":
-        raise RuntimeError("Use the pinned Sherlock benchmark allocation")
+    if version("mini-swe-agent") != "2.4.2":
+        raise RuntimeError("Use mini-SWE-agent 2.4.2")
+    if args.sandbox and not os.environ.get("SLURM_JOB_ID"):
+        raise RuntimeError("Use the Apptainer task sandbox inside a Sherlock allocation")
     task = json.loads(args.task.read_text(encoding="utf-8"))
     [registered] = [row for row in assignments() if row["stage"] == "screen"
                     and (row["model"], row["issue"], row["repeat"])
@@ -117,19 +123,21 @@ def main():
         raise RuntimeError(f"Project credential for {registered['provider']} is missing")
     work = args.output.resolve()
     work.mkdir(parents=False)
-    env = prepare_environment(args.sandbox, work, task["base_commit"])
+    env_context = (docker_environment(registered["task_image"], work, task["base_commit"])
+                   if args.local_docker else nullcontext(prepare_environment(args.sandbox, work, task["base_commit"])))
     config = yaml.safe_load(files("minisweagent.config.benchmarks").joinpath("swebench_backticks.yaml").read_text())
     settings = config["agent"]
     settings.update(step_limit=40, wall_time_limit_seconds=1200, cost_limit=0,
                     output_path=work / "trajectory.json")
-    with (work / "native-usage.jsonl").open("x", encoding="utf-8") as usage:
+    with env_context as env, (work / "native-usage.jsonl").open("x", encoding="utf-8") as usage:
         model = CommercialAgentModel(endpoint_type(args.model, key), usage)
         agent = DefaultAgent(model, env, **settings)
         outcome = agent.run(task["problem_statement"])
     submission = (outcome.get("submission") or "").strip()
     if submission and outcome.get("exit_status") == "Submitted":
         (work / "prediction.patch").write_text(submission + "\n", encoding="utf-8")
-    summary = {**registered, "harness_status": outcome.get("exit_status"), "calls": model.calls,
+    summary = {**registered, "execution_environment": "docker-linux-amd64" if args.local_docker else "sherlock-apptainer",
+               "harness_status": outcome.get("exit_status"), "calls": model.calls,
                "input_tokens": model.input_tokens, "generated_tokens": model.generated_tokens,
                "patch_pending_independent_grading": bool(submission)}
     (work / "summary.json").write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")

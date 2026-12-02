@@ -109,4 +109,13 @@ sbatch --parsable -p normal commercial_screen.sbatch \
   /absolute/path/to/staged-issue /absolute/path/to/credentials.env Gemini
 ```
 
+Use Docker for a commercial-only run when an offline Apptainer namespace is unavailable. Stage the registered `linux/amd64` image by digest in advance. The adapter starts a fresh network-disabled container, drops capabilities, mounts no host paths, and checks out the clean registered revision before generation. The benchmark image may open at an environment setup revision. Use the same container configuration for all attempts in a comparison and record the platform in the run ledger.
+
+```bash
+python commercial_agent.py --local-docker --model gpt-5.6-sol --repeat 1 \
+  --task /absolute/path/to/visible-issue.json \
+  --credentials-env /absolute/path/to/credentials.env \
+  --output /absolute/path/to/new-run-directory
+```
+
 Each completed attempt must reconcile logged call counts and native input and output totals. Keep cache read, cache write, and reasoning fields at their provider-defined meanings and mark missing components. Summarize matched issue-level contrasts across the two repetitions and report coverage, budget stops, timeouts, and failures. Grade submitted patches independently as described above. Record native usage even when an attempt produces no accepted patch. The commercial endpoints provide token and timing data. The separate GPU jobs measure electricity on Sherlock.
