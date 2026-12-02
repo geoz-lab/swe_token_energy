@@ -41,19 +41,19 @@ case "$phase" in
     [[ -s "$VLLM_SIF" && "$(cat "$assets/$PILOT_ASSET_RECEIPT")" == "$expected" ]]
     : "${PILOT_VLLM_WRAPPER:?set to the existing exp2_token_gen/vllm_apptainer.sh}"
     port="${PILOT_PORT:-$(( 17000 + SLURM_JOB_ID % 10000 ))}"
-    tool_flags=()
+    serve_args=(serve "$PILOT_MODEL" --revision "$PILOT_MODEL_REVISION"
+      --host 127.0.0.1 --port "$port" --dtype bfloat16 --tensor-parallel-size 1
+      --max-model-len 16384 --max-num-seqs 1 --enable-prefix-caching
+      --enable-prompt-tokens-details)
     if [[ "$phase" == attempt ]]; then
       [[ "$gpu" == H100 && "${PILOT_PROFILE:-large}" == large ]]
-      tool_flags=(--enable-auto-tool-choice --tool-call-parser qwen3_coder)
+      serve_args+=(--enable-auto-tool-choice --tool-call-parser qwen3_coder)
     fi
     server_version="$(bash "$PILOT_VLLM_WRAPPER" --version)"
     printf '%s\n' "$server_version" > "$run_dir/vllm-version.txt"
     printf '%s\n' "$VLLM_SIF" > "$run_dir/vllm-image.txt"
     export PILOT_MODEL_REVISION
-    bash "$PILOT_VLLM_WRAPPER" serve "$PILOT_MODEL" --revision "$PILOT_MODEL_REVISION" \
-      --host 127.0.0.1 --port "$port" --dtype bfloat16 --tensor-parallel-size 1 \
-      --max-model-len 16384 --max-num-seqs 1 --enable-prefix-caching \
-      --enable-prompt-tokens-details "${tool_flags[@]}" > "$run_dir/vllm.log" 2>&1 &
+    bash "$PILOT_VLLM_WRAPPER" "${serve_args[@]}" > "$run_dir/vllm.log" 2>&1 &
     server_pid=$!
     # The job allocation owns the server. Slurm tears down its remaining processes on exit.
     for i in $(seq 1 240); do

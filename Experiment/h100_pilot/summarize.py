@@ -3,8 +3,31 @@
 
 import argparse
 import json
+import math
 from pathlib import Path
 import statistics
+
+
+def check_window(row, previous_end=0):
+    start, end = row["start"], row["end"]
+    if not previous_end <= start["monotonic_ns"] < end["monotonic_ns"]:
+        raise ValueError("Measurement windows overlap or have invalid timestamps")
+    for read in (start, end):
+        if read["read_latency_ns"] <= 0 or not math.isfinite(read["gpu_j"]) or read["gpu_j"] < 0:
+            raise ValueError("Invalid GPU counter read")
+    seconds = (end["monotonic_ns"] - start["monotonic_ns"]) / 1e9
+    joules = end["gpu_j"] - start["gpu_j"]
+    if joules <= 0 or not math.isclose(row["seconds"], seconds) or not math.isclose(row["gpu_j"], joules):
+        raise ValueError("GPU energy or duration does not agree with its counter reads")
+    return end["monotonic_ns"]
+
+
+def check_call(row):
+    usage = row["usage"]
+    if usage["total_tokens"] != usage["prompt_tokens"] + usage["completion_tokens"]:
+        raise ValueError("Native token totals do not reconcile")
+    if not math.isfinite(row["ttft_s"]) or row["ttft_s"] <= 0:
+        raise ValueError("Invalid time to first token")
 
 
 def median(values):
