@@ -60,6 +60,13 @@ sbatch --parsable -p gpu -G 1 -C GPU_SKU:H100_SXM5 --time=01:00:00 \
 
 Job outputs are in `$SCRATCH/token_experiment/runs/<job-id>`. Keep durable copies of approved research outputs outside scratch. The repository stores protocol, code and approved aggregates. The run directory stores traces and patches. Record completed jobs and artifact hashes in the study ledger.
 
+For the single-H100 bridge and replay, run the following check against the archived serving cells from the manuscript analysis bundle. Use the completed attempt directory when Slurm has requeued the job. The check reconciles the raw GPU counters and native token counts, verifies all 36 replay windows, and reports the cold–warm and decode-length differences within each block.
+
+```bash
+python validate_serving_run.py /absolute/path/to/completed-attempt \
+  /absolute/path/to/local_serving_cells.csv --job-id JOB_ID
+```
+
 ## Refreshing results
 
 After grading, merge one `attempt.jsonl` row per registered assignment with the external outcome (`accepted`, `rejected`, `empty_patch`, `agent_timeout`, or `budget_stop`) and retain the raw logs separately. Use the `token-energy-exp2` interpreter with NumPy to run:
