@@ -117,34 +117,6 @@ python validate_serving_run.py /absolute/path/to/completed-smoke --job-id JOB_ID
   --gpu A100 --model MODEL_ID --revision PINNED_COMMIT
 ```
 
-#### Validated A100 qualification
-
-Each checkpoint completed 32 fixed-length bridge requests and 36 cache replay windows on one A100 SXM4 80 GB allocation, using the pinned vLLM 0.23.0 image and driver 550.163.01. The denominator counts the 8,192 input and 1,024 generated tokens per bridge request. The last column counts pairs with lower measured GPU energy under verified warm reuse. These synthetic requests characterize the tested serving configurations. Task acceptance and cross-device transfer for these checkpoints remain prospective.
-
-| Serving configuration | Sherlock job | GPU J per nominal token | Median TTFT (ms) | Minimum warm reuse | Warm energy below cold |
-|---|---:|---:|---:|---:|---:|
-| [GPT-OSS-20B with MXFP4/Marlin](results/gpt_oss_20b_a100_qualification.json) | 54450217 | 0.149 | 253.3 | 96.9% | 17 of 18 |
-| [Devstral Small 1.1 with BF16/Tekken](results/devstral_small_2507_a100_qualification.json) | 54450222 | 1.149 | 605.8 | 96.9% | 18 of 18 |
-
-### Validated GPT-OSS and Devstral across three GPUs
-
-The [comparison](results/open_weight_gpu_comparison.json) holds the checkpoint revision, vLLM image, and request schedule fixed within each model. Every run passed 32 bridge requests and 36 cache-replay windows. The H100 and H200 allocations used `model_pair.sbatch` to run both checkpoints on the same physical GPU in separate Slurm steps. To validate and compare one checkpoint, call `compare_model_qualifications.py` with the three run directories and expected job IDs in A100, H100, and H200 order, plus the pinned model and revision.
-
-| Checkpoint | GPU | GPU J per nominal token | Median TTFT (ms) | Pairs with lower warm energy |
-|---|---|---:|---:|---:|
-| GPT-OSS-20B | A100 | 0.149 | 253.3 | 17/18 |
-| GPT-OSS-20B | H100 | 0.130 | 56.4 | 17/18 |
-| GPT-OSS-20B | H200 | 0.117 | 57.1 | 15/18 |
-| Devstral Small 1.1 | A100 | 1.149 | 605.8 | 18/18 |
-| Devstral Small 1.1 | H100 | 0.963 | 209.0 | 18/18 |
-| Devstral Small 1.1 | H200 | 0.843 | 208.2 | 18/18 |
-
-Power limits and selected runtime backends are recorded per run. For GPT-OSS, vLLM selected Marlin on A100 and Triton on H100 and H200. The serving results cover fixed-length synthetic requests.
-
-### Research computing footprint
-
-The [aggregate accounting snapshot](results/research_computing_footprint.json) includes 41 started Sherlock allocations, including setup, failed starts and preempted attempts. It records 68.10 allocated CPU core-hours and 7.962 allocated GPU-hours. The 4.921 GPU-hours with telemetry used 1.972 kWh at the GPU. The manuscript estimates 3.05 kWh at the facility and 0.594 kg CO₂e for those windows. Commercial serving and other unobserved electricity remain unquantified.
-
 ## Two-issue H100 coding pilot
 
 Run the pinned Qwen3-Coder-30B-A3B-Instruct, GPT-OSS-20B and Devstral Small 1.1 checkpoints on one H100 SXM5 80 GB. Each model attempts `pytest-dev__pytest-7521` and `pytest-dev__pytest-7571` once at seed 101. The fixed model order is Devstral, Qwen, then GPT-OSS. Qwen receives the two issues in reverse order. This is a calibration sample from one repository.
@@ -154,8 +126,6 @@ For each issue, export `git archive --format=tar.gz` at the manifest's registere
 Run `coding_pilot.sbatch` from the pilot directory with the source bundle root. Request one H100 80 GB and supply the staged vLLM assets and wrapper. The 40-call follow-up starts a fresh server per model and verifies two live actions before that model's attempts. A common JSON schema constrains the same file actions for all checkpoints. GPT-OSS uses a Harmony final-channel prompt through raw completions, and Qwen and Devstral use chat completions. Each attempt has a fresh cache salt, 1536 generated tokens per call, and 360 seconds to schedule calls. The prompt keeps the latest four action-result pairs and lists edited files. Long reads are clipped and the harness preserves nonempty diffs at cutoff. The GPU counter covers the issue attempt including file-tool time. Model loading, format checks, task preparation, and grading occur outside the attempt windows.
 
 Copy `baseline-ISSUE/summary.json` and each completed model phase into one local archive with `PROFILE/ISSUE` subdirectories. Grade each candidate on a fresh base with `grade_docker.py --patch` and put its output in that attempt's `grade/` directory. Acceptance requires passing all registered repair and regression tests. Run `python summarize_coding_pilot.py ARCHIVE --job-id JOB_ID --call-budget 40` to reconcile native token use, GPU energy, tool preflights, and grades. The validator's default 16-call mode reproduces the earlier pilot. Sum GPU energy for both attempts and divide by accepted patches. With zero acceptances the ratio is undefined.
-
-The [16-call pilot](results/h100_coding_pilot_summary.json) recorded 50 invalid actions across 96 calls. The [40-call follow-up](results/h100_coding_followup_summary.json) passed all live format checks and recorded zero invalid actions across 188 calls. None of the six attempts produced a candidate patch. Energy per accepted task is undefined for all three configurations. Both runs contribute to the research footprint.
 
 ## Commercial endpoint token screen
 
@@ -189,3 +159,41 @@ python grade_docker.py pytest-dev__pytest-7521 /absolute/path/to/pinned-verified
 ```
 
 Each completed attempt must reconcile logged call counts and native input and output totals. Keep cache read, cache write, and reasoning fields at their provider-defined meanings and mark missing components. Summarize matched issue-level contrasts across the two repetitions and report coverage, budget stops, timeouts, and failures. Grade submitted patches independently as described above. Record native usage even when an attempt produces no accepted patch. The commercial endpoints provide token and timing data. The separate GPU jobs measure electricity on Sherlock.
+
+## Eight-issue H100 qualification
+
+Use the eight `calibration` assignments in `tasks.csv` once at seed 101.
+The server uses the pinned BF16 Qwen3-Coder-30B-A3B checkpoint and vLLM 0.23.0,
+with a unique prefix-cache salt per attempt. The mini-SWE-agent 2.4.2 policy
+keeps the system prompt, issue and recent turns within a 24,000-character
+history budget. It can edit and test in a network-disabled Linux AMD64 Docker
+container. The container begins at the verified base tree with fresh local Git
+history. A native submission or the tracked working-tree diff at a budget stop
+can enter the independent SWE-bench 4.1.0 grader.
+
+The Slurm `calibration` phase starts a loopback-only meter inside the GPU
+allocation. The local client `calibration_client.py --ssh-node NODE` sends
+each request over an attended SSH standard-input/output channel through
+the login node to the assigned GPU node. The deployment requires a private
+per-run session token on both ends. Keep that token outside the repository and
+pass the paths as arguments.
+The meter records every request's native usage and GPU-counter window, plus a
+gross board-energy window from beginning to end of the attempt. Local CPU,
+Docker setup, independent grading, and model initialization are outside that
+window. Keep the clean-base and reference preflights, candidate grades, and
+meter records together. Run `validate_calibration.py --help` to check the
+complete cohort before reporting a qualification outcome.
+
+## Matched contemporary token screen
+
+The `modern_screen` assignments use two public SWE-bench Verified issues.
+The HumanEvalFix extension uses the Python/0 and Python/1 function repairs
+from the pinned HumanEvalPack release. Use `commercial_agent.py --stage
+modern_screen --bounded-history` for the repository tasks and
+`function_repair.py` for the function tasks. Both use the same 40-call
+policy with 250,000 native input tokens, 24,000 native generated tokens and
+24,000 characters of recent history. The function fixtures include the
+buggy function and docstring. The clean base and reference are checked
+against the published tests before a fresh container grades the submission.
+The screen measures endpoint-native counts and patch grades. Use
+`validate_modern_screen.py` to rerun the pairing and accounting checks.

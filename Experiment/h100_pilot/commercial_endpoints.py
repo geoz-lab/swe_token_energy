@@ -5,11 +5,11 @@ from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
 
-def post_json(url, headers, payload):
+def post_json(url, headers, payload, *, timeout=55):
     request = Request(url, data=json.dumps(payload).encode(),
                       headers={**headers, "Content-Type": "application/json"})
     try:
-        with urlopen(request, timeout=55) as response:
+        with urlopen(request, timeout=timeout) as response:
             return json.load(response)
     except HTTPError as err:
         raise RuntimeError(f"{url} returned HTTP {err.code}") from None
@@ -51,7 +51,7 @@ class GeminiEndpoint:
         return post_json(self.url + ":countTokens", self.headers, request)["totalTokens"]
 
     def generate(self, payload):
-        result = post_json(self.url + ":generateContent", self.headers, payload)
+        result = post_json(self.url + ":generateContent", self.headers, payload, timeout=150)
         usage = result["usageMetadata"]
         candidate = (result.get("candidates") or [{}])[0]
         text = "".join(part.get("text", "") for part in candidate.get("content", {}).get("parts", [])

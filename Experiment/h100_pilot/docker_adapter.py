@@ -9,12 +9,12 @@ from mini_adapter import checkout_task
 
 
 @contextmanager
-def docker_environment(image_uri, work, base_commit):
+def offline_environment(image_uri, work):
     from minisweagent.environments.docker import DockerEnvironment
 
     image = image_uri.removeprefix("docker://")
-    if not image.startswith("swebench/") or "@sha256:" not in image:
-        raise ValueError("An official digest-pinned SWE-bench image is required")
+    if not image.startswith(("swebench/", "python@sha256:")) or "@sha256:" not in image:
+        raise ValueError("An official digest-pinned benchmark image is required")
 
     class OfflineDockerEnvironment(DockerEnvironment):
         def execute(self, action, cwd="", *, timeout=None):
@@ -43,7 +43,25 @@ def docker_environment(image_uri, work, base_commit):
         isolation = env.execute({"command": 'test "$(wc -l </proc/net/route)" -eq 1'})
         if isolation["returncode"]:
             raise RuntimeError("The Docker task container failed the offline route check")
-        checkout_task(env, base_commit)
         yield env
     finally:
         env.cleanup()
+
+
+@contextmanager
+def docker_environment(image_uri, work, base_commit, *, agent_view=False):
+    if not image_uri.startswith("docker://swebench/"):
+        raise ValueError("Expected a SWE-bench evaluation image")
+    with offline_environment(image_uri, work) as env:
+        checkout_task(env, base_commit)
+        if agent_view:
+            # The evaluation image may contain branches beyond the registered issue.
+            baseline = env.execute({"command": (
+                "git ls-files -z >/tmp/registered-files && rm -rf .git && git init -q && "
+                "xargs -0 git add -f -- </tmp/registered-files && "
+                "git -c user.name=Benchmark -c user.email=benchmark@localhost "
+                "-c core.hooksPath=/dev/null commit -qm 'Registered base tree'"
+            )})
+            if baseline["returncode"]:
+                raise RuntimeError("Could not isolate the agent-visible repository history")
+        yield env

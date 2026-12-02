@@ -32,18 +32,31 @@ MODELS = {
 }
 FULLER_COMPARISON = ("gpt-5.6-sol", "claude-fable-5-2", "claude-opus-5-5",
                      "gemini-4-carbon", "gemini-4-neon")
+MODERN_MODELS = {
+    "gpt-6.2-astra": ("OpenAI", "10", "40"),
+    "gpt-6.2-sol": ("OpenAI", "2.50", "10"),
+    "gpt-5.6-sol": MODELS["gpt-5.6-sol"],
+    "claude-opus-5-5": ("Anthropic", "8", "20"),
+    "claude-sonnet-5-5": ("Anthropic", "4", "10"),
+    "gemini-4-carbon": ("Gemini", "4", "20"),
+    "gemini-3.6-flash": ("Gemini", "0.75", "3.75"),
+}
+MODERN_ISSUES = ("pytest-dev__pytest-7521", "pytest-dev__pytest-7571")
 
 
 def assignments():
     with TASKS.open(encoding="utf-8", newline="") as stream:
         task_rows = {row["instance_id"]: row for row in csv.DictReader(stream)}
-    for stage, issues, models in (("screen", SCREEN, MODELS),
-                                  ("follow_up", FOLLOW_UP, FULLER_COMPARISON)):
+    for stage, issues, models, rates, repeats in (
+        ("screen", SCREEN, MODELS, MODELS, REPEATS),
+        ("follow_up", FOLLOW_UP, FULLER_COMPARISON, MODELS, REPEATS),
+        ("modern_screen", MODERN_ISSUES, MODERN_MODELS, MODERN_MODELS, (1,)),
+    ):
         for issue in issues:
             task = task_rows[issue]
-            for repeat in REPEATS:
+            for repeat in repeats:
                 for model in models:
-                    provider, input_rate, output_rate = MODELS[model]
+                    provider, input_rate, output_rate = rates[model]
                     budget = (INPUT_PER_ATTEMPT * Decimal(input_rate)
                               + OUTPUT_PER_ATTEMPT * Decimal(output_rate)) / TOKENS_PER_MILLION
                     yield {"stage": stage, "provider": provider, "model": model,
