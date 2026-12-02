@@ -117,6 +117,19 @@ python validate_serving_run.py /absolute/path/to/completed-smoke --job-id JOB_ID
   --gpu A100 --model MODEL_ID --revision PINNED_COMMIT
 ```
 
+#### Validated A100 qualification
+
+Each checkpoint completed 32 fixed-length bridge requests and 36 cache replay windows on one A100 SXM4 80 GB allocation, using the pinned vLLM 0.23.0 image and driver 550.163.01. The denominator counts the 8,192 input and 1,024 generated tokens per bridge request. The last column counts pairs with lower measured GPU energy under verified warm reuse. These synthetic requests characterize the tested serving configurations. Task acceptance and cross-device transfer for these checkpoints remain prospective.
+
+| Serving configuration | Sherlock job | GPU J per nominal token | Median TTFT (ms) | Minimum warm reuse | Warm energy below cold |
+|---|---:|---:|---:|---:|---:|
+| [GPT-OSS-20B with MXFP4/Marlin](results/gpt_oss_20b_a100_qualification.json) | 54450217 | 0.149 | 253.3 | 96.9% | 17 of 18 |
+| [Devstral Small 1.1 with BF16/Tekken](results/devstral_small_2507_a100_qualification.json) | 54450222 | 1.149 | 605.8 | 96.9% | 18 of 18 |
+
+### Research computing footprint
+
+The [aggregate accounting snapshot](results/research_computing_footprint.json) includes 36 started Sherlock allocations, including setup, failed starts and preempted attempts. It records 61.15 allocated CPU core-hours and 6.805 allocated GPU-hours. The 4.303 GPU-hours with telemetry used 1.679 kWh at the GPU. The manuscript estimates 2.59 kWh at the facility and 0.506 kg CO₂e for those observed windows using the stated host multiplier, published site PUE and eGRID2023 regional emissions factor. Commercial serving and other unobserved electricity remain unquantified.
+
 ## Commercial endpoint token screen
 
 [The assignment script](commercial_plan.py) fixes three public maintenance issues across the short, medium, and long effort strata, nine endpoints, and two repetitions per issue and endpoint. It also lists a possible six-issue follow-up. Use `python commercial_plan.py --assignments` to record issue, image, endpoint, repeat, and per-attempt price assumptions before launch. Check model availability and rates in the study project before each stage. The screen uses GPT-5.6 Sol and Terra, Claude Fable 5.2, Opus 5.5 and Sonnet 5.5, and Gemini 4 Carbon, Argon, Neon and Hydrogen. [OpenAI model pricing](https://developers.openai.com/api/docs/models) · [Claude model pricing](https://platform.claude.com/docs/en/about-claude/pricing) · [Gemini model pricing](https://aistudio.google.com/docs/pricing)
