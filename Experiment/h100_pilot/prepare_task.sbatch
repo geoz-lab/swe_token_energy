@@ -9,8 +9,10 @@
 set -euo pipefail
 
 here="${SLURM_SUBMIT_DIR:?submit from the pilot directory}"
-instance="${1:?pass the registered issue ID}"
-if [[ ! "$instance" =~ ^[a-zA-Z0-9_-]+$ ]]; then exit 2; fi
+: "${1:?pass at least one registered issue ID}"
+for instance in "$@"; do
+    if [[ ! "$instance" =~ ^[a-zA-Z0-9_-]+$ ]]; then exit 2; fi
+done
 conda_base="${CONDA_BASE:-${GROUP_HOME:?}/${USER:?}/miniconda3}"
 python="$conda_base/envs/token-energy-exp1/bin/python"
 assets="${PILOT_ASSET_ROOT:-${SCRATCH:?}/token_experiment/pilot-assets}"
@@ -21,12 +23,16 @@ url="https://huggingface.co/datasets/princeton-nlp/SWE-bench_Verified/resolve/$r
 mkdir -p "$local_dir/apptainer-tmp"
 export APPTAINER_TMPDIR="$local_dir/apptainer-tmp" XDG_CACHE_HOME="$local_dir/cache"
 curl -fsSL --max-time 90 "$url" -o "$local_dir/dataset.parquet"
-oci="$("$python" "$here/extract_task.py" "$instance" "$local_dir/dataset.parquet" "$local_dir/visible-issue.json")"
-apptainer pull --disable-cache "$local_dir/task.sif" "$oci"
+for instance in "$@"; do
+    task_dir="$local_dir/$instance"
+    mkdir "$task_dir"
+    oci="$("$python" "$here/extract_task.py" "$instance" "$local_dir/dataset.parquet" "$task_dir/visible-issue.json")"
+    apptainer pull --disable-cache "$task_dir/task.sif" "$oci"
 
-result="$assets/task-images/$instance/$SLURM_JOB_ID"
-mkdir -p "$result"
-cp "$local_dir/visible-issue.json" "$local_dir/task.sif" "$result/"
-(cd "$result" && sha256sum task.sif visible-issue.json > SHA256SUMS)
-printf '%s\n' "$oci" > "$result/task.sif.oci"
-printf 'Staged task image and visible metadata in %s\n' "$result"
+    result="$assets/task-images/$instance/$SLURM_JOB_ID"
+    mkdir -p "$result"
+    cp "$task_dir/visible-issue.json" "$task_dir/task.sif" "$result/"
+    (cd "$result" && sha256sum task.sif visible-issue.json > SHA256SUMS)
+    printf '%s\n' "$oci" > "$result/task.sif.oci"
+    printf 'Staged task image and visible metadata in %s\n' "$result"
+done

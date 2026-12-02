@@ -8,30 +8,10 @@ from pathlib import Path
 import time
 
 
-def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--task", type=Path, required=True, help="Visible issue metadata JSON")
-    parser.add_argument("--sandbox", type=Path, required=True, help="Fresh node-local Apptainer sandbox")
-    args = parser.parse_args()
-
-    from importlib.metadata import version
-    from importlib.resources import files
-
-    from litellm import ContextWindowExceededError
-    from minisweagent.agents.default import DefaultAgent
+def prepare_environment(sandbox_path, work, base_commit):
     from minisweagent.environments.singularity import SingularityEnvironment
-    from minisweagent.models.litellm_model import LitellmModel
-    import yaml
 
-    if version("mini-swe-agent") != "2.4.2":
-        raise RuntimeError("This adapter requires mini-swe-agent 2.4.2")
-    work = Path(os.environ["PILOT_ADAPTER_OUTPUT"])
-    assignment = json.loads(Path(os.environ["PILOT_ASSIGNMENT"]).read_text())
-    task = json.loads(args.task.read_text())
-    for field in ("instance_id", "base_commit"):
-        if task[field] != assignment[field]:
-            raise ValueError(f"Task {field} does not match the registered assignment")
-    sandbox = args.sandbox.resolve(strict=True)
+    sandbox = sandbox_path.resolve(strict=True)
     scratch = Path(os.environ["L_SCRATCH_JOB"]).resolve(strict=True)
     if not sandbox.is_relative_to(scratch) or sandbox == scratch or not sandbox.is_dir():
         raise ValueError("Use a fresh writable sandbox inside job-local scratch")
@@ -60,8 +40,34 @@ def main():
     )
     # These shell commands are fixed preflight checks. The harness only exposes the isolated testbed.
     base = env.execute({"command": "git rev-parse HEAD && git status --porcelain"})
-    if base["returncode"] or base["output"].strip() != assignment["base_commit"]:
+    if base["returncode"] or base["output"].strip() != base_commit:
         raise RuntimeError("The offline task sandbox is unavailable, dirty or at the wrong base commit")
+    return env
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--task", type=Path, required=True, help="Visible issue metadata JSON")
+    parser.add_argument("--sandbox", type=Path, required=True, help="Fresh node-local Apptainer sandbox")
+    args = parser.parse_args()
+
+    from importlib.metadata import version
+    from importlib.resources import files
+
+    from litellm import ContextWindowExceededError
+    from minisweagent.agents.default import DefaultAgent
+    from minisweagent.models.litellm_model import LitellmModel
+    import yaml
+
+    if version("mini-swe-agent") != "2.4.2":
+        raise RuntimeError("This adapter requires mini-swe-agent 2.4.2")
+    work = Path(os.environ["PILOT_ADAPTER_OUTPUT"])
+    assignment = json.loads(Path(os.environ["PILOT_ASSIGNMENT"]).read_text())
+    task = json.loads(args.task.read_text())
+    for field in ("instance_id", "base_commit"):
+        if task[field] != assignment[field]:
+            raise ValueError(f"Task {field} does not match the registered assignment")
+    env = prepare_environment(args.sandbox, work, assignment["base_commit"])
     config = yaml.safe_load(files("minisweagent.config.benchmarks").joinpath("swebench.yaml").read_text())
     model = LitellmModel(
         model_name="openai/" + os.environ["PILOT_MODEL"], cost_tracking="ignore_errors",

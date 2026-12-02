@@ -1,0 +1,75 @@
+#!/usr/bin/env python3
+"""Print the matched commercial-agent assignments and pre-dispatch token budget."""
+
+import argparse
+import csv
+from decimal import Decimal
+import json
+from pathlib import Path
+
+TASKS = Path(__file__).with_name("tasks.csv")
+SCREEN = ("pytest-dev__pytest-7521", "astropy__astropy-13033", "pylint-dev__pylint-8898")
+FOLLOW_UP = ("sympy__sympy-12096", "sphinx-doc__sphinx-10449",
+             "matplotlib__matplotlib-25960", "scikit-learn__scikit-learn-10844",
+             "django__django-15268", "sympy__sympy-12489")
+REPEATS = (1, 2)
+INPUT_PER_ATTEMPT = 250_000
+OUTPUT_PER_ATTEMPT = 24_000
+TOKENS_PER_MILLION = 1_000_000
+
+# Use write prices where registered caching could make input more expensive.
+# OpenAI reserves 1.25× cache-write input. Anthropic reserves its 1-hour write price.
+MODELS = {
+    "gpt-5.6-sol": ("OpenAI", "6.25", "30"),
+    "gpt-5.6-terra": ("OpenAI", "2.50", "12"),
+    "claude-fable-5-2": ("Anthropic", "16", "40"),
+    "claude-opus-5-5": ("Anthropic", "8", "20"),
+    "claude-sonnet-5-5": ("Anthropic", "4", "10"),
+    "gemini-4-carbon": ("Gemini", "4", "20"),
+    "gemini-4-argon": ("Gemini", "4", "20"),
+    "gemini-4-neon": ("Gemini", "3", "15"),
+    "gemini-4-hydrogen": ("Gemini", "1.5", "7.5"),
+}
+FULLER_COMPARISON = ("gpt-5.6-sol", "claude-fable-5-2", "claude-opus-5-5",
+                     "gemini-4-carbon", "gemini-4-neon")
+
+
+def assignments():
+    with TASKS.open(encoding="utf-8", newline="") as stream:
+        task_rows = {row["instance_id"]: row for row in csv.DictReader(stream)}
+    for stage, issues, models in (("screen", SCREEN, MODELS),
+                                  ("follow_up", FOLLOW_UP, FULLER_COMPARISON)):
+        for issue in issues:
+            task = task_rows[issue]
+            for repeat in REPEATS:
+                for model in models:
+                    provider, input_rate, output_rate = MODELS[model]
+                    budget = (INPUT_PER_ATTEMPT * Decimal(input_rate)
+                              + OUTPUT_PER_ATTEMPT * Decimal(output_rate)) / TOKENS_PER_MILLION
+                    yield {"stage": stage, "provider": provider, "model": model,
+                           "issue": issue, "effort_stratum": task["difficulty"], "repeat": repeat,
+                           "base_commit": task["base_commit"], "task_image": task["task_image"],
+                           "input_limit": INPUT_PER_ATTEMPT, "output_limit": OUTPUT_PER_ATTEMPT,
+                           "upper_usd": str(budget)}
+
+
+def budget_summary(rows):
+    totals = {}
+    for row in rows:
+        line = totals.setdefault((row["stage"], row["provider"]), [0, Decimal(0)])
+        line[0] += 1
+        line[1] += Decimal(row["upper_usd"])
+    return [{"stage": stage, "provider": provider, "attempts": count, "upper_usd": f"{amount:.2f}"}
+            for (stage, provider), (count, amount) in totals.items()]
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--assignments", action="store_true")
+    args = parser.parse_args()
+    rows = list(assignments())
+    print(json.dumps(rows if args.assignments else budget_summary(rows), indent=2))
+
+
+if __name__ == "__main__":
+    main()

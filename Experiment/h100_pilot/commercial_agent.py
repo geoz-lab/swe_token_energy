@@ -1,0 +1,139 @@
+#!/usr/bin/env python3
+"""Run one capped attempt on a registered public maintenance issue."""
+
+import argparse
+import json
+import math
+import os
+from pathlib import Path
+import time
+
+from commercial_endpoints import AnthropicEndpoint, GeminiEndpoint, OpenAIEndpoint
+from commercial_plan import INPUT_PER_ATTEMPT, OUTPUT_PER_ATTEMPT, assignments
+
+PER_CALL_INPUT = 32_000
+PER_CALL_OUTPUT = 4_096
+ACTION_REGEX = r"```mswea_bash_command\s*\n(.*?)\n```"
+OBSERVATION = "<returncode>{{ output.returncode }}</returncode>\n<output>{{ output.output }}</output>"
+ENDPOINTS = {"Anthropic": (AnthropicEndpoint, ("ANTHROPIC_API_KEY",)),
+             "Gemini": (GeminiEndpoint, ("GEMINI_API_KEY", "GOOGLE_API_KEY")),
+             "OpenAI": (OpenAIEndpoint, ("OPENAI_API_KEY",))}
+
+
+class CommercialAgentModel:
+    def __init__(self, endpoint, output):
+        self.endpoint = endpoint
+        self.model = endpoint.model
+        self.output = output
+        self.calls = 0
+        self.input_tokens = self.generated_tokens = 0
+
+    def get_template_vars(self):
+        return {"model_name": self.model}
+
+    def serialize(self):
+        return {"info": {"config": {"model": self.model, "thinking_level": "medium",
+                                    "per_call_input_cap": PER_CALL_INPUT}}}
+
+    def format_message(self, **kwargs):
+        return kwargs
+
+    def format_observation_messages(self, message, outputs, template_vars=None):
+        from minisweagent.models.utils.actions_text import format_observation_messages
+        return format_observation_messages(outputs, observation_template=OBSERVATION,
+                                           template_vars=template_vars)
+
+    def budget_stop(self, message):
+        from minisweagent.exceptions import LimitsExceeded
+        raise LimitsExceeded({"role": "exit", "content": message,
+                              "extra": {"exit_status": "LimitsExceeded", "submission": ""}})
+
+    def query(self, messages, **kwargs):
+        from minisweagent.models.utils.actions_text import parse_regex_actions
+        if self.calls >= 40:
+            self.budget_stop("Model-call limit reached")
+        system = "\n".join(m["content"] for m in messages if m["role"] == "system")
+        contents = [{"role": m["role"], "content": m["content"]}
+                    for m in messages if m["role"] in ("assistant", "user")]
+        output_budget = min(PER_CALL_OUTPUT, OUTPUT_PER_ATTEMPT - self.generated_tokens)
+        if output_budget < 512:
+            self.budget_stop("Cumulative generated-token budget reached")
+        payload = self.endpoint.request(system, contents, output_budget)
+        estimate = self.endpoint.count(payload)
+        if type(estimate) is not int or estimate <= 0:
+            raise ValueError("Token preflight did not return a positive integer count")
+        reserve = math.ceil(1.05 * estimate) + 128
+        if reserve > PER_CALL_INPUT or self.input_tokens + reserve > INPUT_PER_ATTEMPT:
+            self.budget_stop("Cumulative or per-call input-token budget reached")
+
+        self.calls += 1
+        started = time.monotonic()
+        returned, status, text, usage, counts = self.endpoint.generate(payload)
+        elapsed = time.monotonic() - started
+        self.input_tokens += counts["input_tokens"]
+        self.generated_tokens += counts["generated_tokens"]
+        print(json.dumps({"request": self.calls, "requested_model": self.model,
+                          "returned_model": returned, "finish_reason": status, "wall_s": elapsed,
+                          "input_count_before_request": estimate, "output_budget": output_budget,
+                          "native_usage": usage, **counts}), file=self.output, flush=True)
+        if returned != self.model and not (returned and returned.startswith(self.model + "-")):
+            raise RuntimeError("Returned model version does not match the registered family")
+        if counts["input_tokens"] > reserve or counts["generated_tokens"] > output_budget:
+            raise RuntimeError("Measured usage exceeded the reservation. Further dispatches stopped.")
+        actions = parse_regex_actions(text, action_regex=ACTION_REGEX,
+                                      format_error_template="{{ error }}", template_kwargs={"finish_reason": status})
+        return {"role": "assistant", "content": text, "extra": {"actions": actions, "timestamp": time.time()}}
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--model", required=True)
+    parser.add_argument("--repeat", type=int, required=True)
+    parser.add_argument("--task", type=Path, required=True)
+    parser.add_argument("--sandbox", type=Path, required=True)
+    parser.add_argument("--credentials-env", type=Path, required=True)
+    parser.add_argument("--output", type=Path, required=True)
+    args = parser.parse_args()
+
+    from dotenv import dotenv_values
+    from importlib.metadata import version
+    from importlib.resources import files
+    from minisweagent.agents.default import DefaultAgent
+    from mini_adapter import prepare_environment
+    import yaml
+
+    if not os.environ.get("SLURM_JOB_ID") or version("mini-swe-agent") != "2.4.2":
+        raise RuntimeError("Use the pinned Sherlock benchmark allocation")
+    task = json.loads(args.task.read_text(encoding="utf-8"))
+    [registered] = [row for row in assignments() if row["stage"] == "screen"
+                    and (row["model"], row["issue"], row["repeat"])
+                    == (args.model, task["instance_id"], args.repeat)]
+    if task["base_commit"] != registered["base_commit"]:
+        raise ValueError("Visible task metadata disagrees with the registered base commit")
+    credentials = dotenv_values(args.credentials_env, interpolate=False)
+    endpoint_type, variables = ENDPOINTS[registered["provider"]]
+    key = next((credentials[name] for name in variables if credentials.get(name)), None)
+    if not key:
+        raise RuntimeError(f"Project credential for {registered['provider']} is missing")
+    work = args.output.resolve()
+    work.mkdir(parents=False)
+    env = prepare_environment(args.sandbox, work, task["base_commit"])
+    config = yaml.safe_load(files("minisweagent.config.benchmarks").joinpath("swebench_backticks.yaml").read_text())
+    settings = config["agent"]
+    settings.update(step_limit=40, wall_time_limit_seconds=1200, cost_limit=0,
+                    output_path=work / "trajectory.json")
+    with (work / "native-usage.jsonl").open("x", encoding="utf-8") as usage:
+        model = CommercialAgentModel(endpoint_type(args.model, key), usage)
+        agent = DefaultAgent(model, env, **settings)
+        outcome = agent.run(task["problem_statement"])
+    submission = (outcome.get("submission") or "").strip()
+    if submission and outcome.get("exit_status") == "Submitted":
+        (work / "prediction.patch").write_text(submission + "\n", encoding="utf-8")
+    summary = {**registered, "harness_status": outcome.get("exit_status"), "calls": model.calls,
+               "input_tokens": model.input_tokens, "generated_tokens": model.generated_tokens,
+               "patch_pending_independent_grading": bool(submission)}
+    (work / "summary.json").write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
+
+
+if __name__ == "__main__":
+    main()

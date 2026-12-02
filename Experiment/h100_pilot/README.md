@@ -95,3 +95,18 @@ GPU joules per generated token between adjacent output lengths as paired block
 contrasts. Save all block values when reporting these operating-point estimates.
 
 Use concurrency one to compare interactive service. A later throughput test should replay identical arrival schedules at a prespecified p95 TTFT limit, alongside a separate saturation sweep. Record service latency, throughput and GPU energy together. A measured result for one checkpoint, device or runtime enters the manuscript only under its measured conditions.
+
+## Commercial endpoint token screen
+
+[The assignment script](commercial_plan.py) fixes three public maintenance issues across the short, medium, and long effort strata, nine endpoints, and two repetitions per issue and endpoint. It also lists a possible six-issue follow-up. Use `python commercial_plan.py --assignments` to record issue, image, endpoint, repeat, and per-attempt price assumptions before launch. Check model availability and rates in the study project before each stage. The screen uses GPT-5.6 Sol and Terra, Claude Fable 5.2, Opus 5.5 and Sonnet 5.5, and Gemini 4 Carbon, Argon, Neon and Hydrogen. [OpenAI model pricing](https://developers.openai.com/api/docs/models) · [Claude model pricing](https://platform.claude.com/docs/en/about-claude/pricing) · [Gemini model pricing](https://aistudio.google.com/docs/pricing)
+
+Apply the same pinned mini-SWE-agent text prompts and isolated benchmark image for all providers. Request each endpoint’s medium reasoning setting. Allow 40 generation calls, up to 20 minutes before the next action stops scheduling, 250,000 cumulative input tokens and 24,000 cumulative generated tokens per attempt. Cap each call at 32,000 input and 4,096 generated tokens. Use the native input-count endpoint to reserve budget before generation and stop after a response that exceeds the reservation or fails validation. Model-specific reasoning and caching policies are part of the measured endpoint configuration.
+
+One CPU Slurm job runs the registered repetitions for one provider and one staged issue. The job verifies the visible metadata and image receipt and starts each attempt from a fresh sandbox. Credentials come from the user's existing file and remain outside the sandbox and run records. A reserved assignment slot prevents automatic paid reruns.
+
+```bash
+sbatch --parsable -p normal commercial_screen.sbatch \
+  /absolute/path/to/staged-issue /absolute/path/to/credentials.env Gemini
+```
+
+Each completed attempt must reconcile logged call counts and native input and output totals. Keep cache read, cache write, and reasoning fields at their provider-defined meanings and mark missing components. Summarize matched issue-level contrasts across the two repetitions and report coverage, budget stops, timeouts, and failures. Grade submitted patches independently as described above. Record native usage even when an attempt produces no accepted patch. The commercial endpoints provide token and timing data. The separate GPU jobs measure electricity on Sherlock.
