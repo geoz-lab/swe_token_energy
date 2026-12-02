@@ -17,6 +17,7 @@ from analyze_attempts import assignments
 from pilot import Cuda, Meter, MODEL, OPENER, Recorder, window
 
 CHAT_PATH = "/v1/chat/completions"
+COMPLETION_PATH = "/v1/completions"
 ADAPTER_POLICY_STATUSES = {"submitted", "empty_patch", "agent_timeout", "budget_stop"}
 
 
@@ -34,7 +35,7 @@ def proxy(assignment, meter, upstream, log, model, call_budget, max_tokens):
             self.wfile.write(data)
 
         def do_POST(self):
-            if self.path != CHAT_PATH:
+            if self.path not in {CHAT_PATH, COMPLETION_PATH}:
                 self.send_error(404)
                 return
             if len(self.server.records) >= call_budget:
@@ -52,7 +53,7 @@ def proxy(assignment, meter, upstream, log, model, call_budget, max_tokens):
             except (ValueError, TypeError):
                 self.send_error(400)
                 return
-            request = Request(f"http://127.0.0.1:{upstream}{CHAT_PATH}", data=json.dumps(body).encode(),
+            request = Request(f"http://127.0.0.1:{upstream}{self.path}", data=json.dumps(body).encode(),
                               headers={"Content-Type": "application/json"})
             start = meter.read()
             try:
@@ -143,6 +144,10 @@ def main():
         "attempt_id": args.attempt_id,
         "adapter_status": status if status in ADAPTER_POLICY_STATUSES else "infrastructure_error",
         "adapter_exit_code": process.returncode,
+        "stop_reason": adapter.get("stop_reason"),
+        "call_budget": args.call_budget,
+        "max_tokens": args.max_tokens,
+        "wall_limit_s": args.wall_limit,
         "patch_sha256": sha256(patch.read_bytes()).hexdigest() if patch.is_file() else None,
         "job_id": os.environ.get("SLURM_JOB_ID"),
         "model": args.model,

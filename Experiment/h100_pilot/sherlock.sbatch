@@ -92,10 +92,13 @@ PYTHON
     elif [[ "$phase" == file-attempts ]]; then
       [[ "$gpu" == H100 ]]
       bundles="${2:?pass the root of the registered source bundles}"
+      budget="${PILOT_FILE_CALL_BUDGET:-40}"
       shift 2
+      PILOT_OPENAI_BASE_URL="http://127.0.0.1:$port/v1" PILOT_MODEL="$PILOT_MODEL" \
+        "$python" "$here/file_task.py" --preflight > "$run_dir/tool-preflight.jsonl"
       for issue in "$@"; do
         "$python" "$here/measure_attempt.py" "$issue:101" "$run_dir/$issue" \
-          --upstream-port "$port" --model "$PILOT_MODEL" --call-budget 16 --max-tokens 1536 --wall-limit 360 \
+          --upstream-port "$port" --model "$PILOT_MODEL" --call-budget "$budget" --max-tokens 1536 --wall-limit 360 \
           --adapter "$python" "$here/file_task.py" "$bundles/$issue"
       done
     elif [[ "$phase" == compare ]]; then

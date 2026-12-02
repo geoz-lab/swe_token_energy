@@ -32,11 +32,15 @@ def verify_grade(grade, registered):
         raise ValueError("Grading used a different issue, dataset, or harness")
 
 
-def verify_attempt(root, issue, checkpoint, registered):
+def verify_attempt(root, issue, checkpoint, registered, call_budget=16):
     [attempt] = read_jsonl(root / "attempt.jsonl")
     calls = read_jsonl(root / "calls.jsonl")
-    if calls != attempt["calls"] or not 0 < len(calls) <= 16:
+    if calls != attempt["calls"] or not 0 < len(calls) <= call_budget:
         raise ValueError(f"Incomplete or excessive calls in {root}")
+    if (attempt.get("call_budget", 16), attempt.get("max_tokens", 1536), attempt.get("wall_limit_s", 360)) != (
+        call_budget, 1536, 360,
+    ):
+        raise ValueError(f"Attempt did not use the registered budget in {root}")
     if (attempt["model"], attempt["model_revision"]) != checkpoint or attempt["attempt_id"] != registered["attempt_id"]:
         raise ValueError(f"Unexpected model or issue in {root}")
     if attempt["gpu"] != "NVIDIA H100 80GB HBM3" or attempt["adapter_exit_code"] != 0:
@@ -53,7 +57,8 @@ def verify_attempt(root, issue, checkpoint, registered):
     for row in calls:
         previous = check_window(row, previous, allow_zero=True)
         request_j += row["gpu_j"]
-        if row["status"] == 400 and row is calls[-1] and attempt["adapter_status"] == "budget_stop":
+        context_stop = attempt.get("stop_reason") == "context_limit" or attempt["adapter_status"] == "budget_stop"
+        if row["status"] == 400 and row is calls[-1] and context_stop:
             continue
         usage = row["native_usage"]
         tokens = row["prompt_tokens"], row["completion_tokens"]
@@ -83,7 +88,7 @@ def verify_attempt(root, issue, checkpoint, registered):
     actions = read_jsonl(root / "adapter/actions.jsonl")
     if len(actions) > len(calls):
         raise ValueError(f"More tool responses than calls in {root}")
-    return {
+    result = {
         "issue": issue, "model": attempt["model"], "revision": attempt["model_revision"],
         "job_id": attempt["job_id"], "seed": registered["seed"], "outcome": outcome,
         "calls": len(calls), "responses_with_usage": sum(row["status"] == 200 for row in calls),
@@ -94,10 +99,13 @@ def verify_attempt(root, issue, checkpoint, registered):
         "gpu_policy_wh": policy["gpu_j"] / 3600, "attempt_seconds": policy["seconds"],
         "patch_sha256": attempt["patch_sha256"], "grade": grade,
         "attempt_sha256": sha256((root / "attempt.jsonl").read_bytes()).hexdigest(),
-    }, (attempt["job_id"], attempt["gpu_uuid"], calls[0]["cache_salt"])
+    }
+    if call_budget != 16:
+        result["stop_reason"] = attempt["stop_reason"]
+    return result, (attempt["job_id"], attempt["gpu_uuid"], calls[0]["cache_salt"])
 
 
-def compare(root, job_id):
+def compare(root, job_id, call_budget=16):
     registered = {row["instance_id"]: row for row in assignments() if row["seed"] == 101}
     for issue in ISSUES:
         grade = json.loads((root / f"baseline-{issue}" / "summary.json").read_text())
@@ -111,9 +119,13 @@ def compare(root, job_id):
     for profile, checkpoint in CHECKPOINTS.items():
         if (root / profile / "vllm-version.txt").read_text().strip() != "0.23.0":
             raise ValueError(f"Unexpected vLLM version for {profile}")
+        if call_budget != 16:
+            expected = [{"action": "read", "path": "example.py", "start": 1, "end": 5}, {"action": "submit"}]
+            if read_jsonl(root / profile / "tool-preflight.jsonl") != [{"expected": x, "actual": x} for x in expected]:
+                raise ValueError(f"Live tool validation failed for {profile}")
         block = []
         for issue in ISSUES:
-            run, identity = verify_attempt(root / profile / issue, issue, checkpoint, registered[issue])
+            run, identity = verify_attempt(root / profile / issue, issue, checkpoint, registered[issue], call_budget)
             block.append(run)
             provenance.append(identity)
         runs.extend(block)
@@ -127,15 +139,19 @@ def compare(root, job_id):
         raise ValueError("Expected the same registered H100 allocation for all six attempts")
     if len({salt for _, _, salt in provenance}) != len(runs):
         raise ValueError("Attempts reused a cache salt")
-    return {"job_id": job_id, "boundary": "H100 GPU policy windows", "attempts": runs, "by_model": rows}
+    result = {"job_id": job_id, "boundary": "H100 GPU policy windows", "attempts": runs, "by_model": rows}
+    if call_budget != 16:
+        result["call_budget_per_attempt"] = call_budget
+    return result
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("archive", type=Path)
     parser.add_argument("--job-id", required=True)
+    parser.add_argument("--call-budget", type=int, default=16)
     args = parser.parse_args()
-    print(json.dumps(compare(args.archive, args.job_id), indent=2, allow_nan=False))
+    print(json.dumps(compare(args.archive, args.job_id, args.call_budget), indent=2, allow_nan=False))
 
 
 if __name__ == "__main__":
