@@ -143,7 +143,19 @@ Power limits and selected runtime backends are recorded per run. For GPT-OSS, vL
 
 ### Research computing footprint
 
-The [aggregate accounting snapshot](results/research_computing_footprint.json) includes 38 started Sherlock allocations, including setup, failed starts and preempted attempts. It records 65.23 allocated CPU core-hours and 7.485 allocated GPU-hours. The 4.810 GPU-hours with telemetry used 1.931 kWh at the GPU. The manuscript estimates 2.98 kWh at the facility and 0.582 kg CO₂e for those windows using the stated host multiplier, published site PUE and eGRID2023 regional factor. Commercial serving and other unobserved electricity remain unquantified.
+The [aggregate accounting snapshot](results/research_computing_footprint.json) includes 40 started Sherlock allocations, including setup, failed starts and preempted attempts. It records 67.21 allocated CPU core-hours and 7.814 allocated GPU-hours. The 4.896 GPU-hours with telemetry used 1.961 kWh at the GPU. The manuscript estimates 3.03 kWh at the facility and 0.591 kg CO₂e for those windows. Commercial serving and other unobserved electricity remain unquantified.
+
+## Two-issue H100 coding pilot
+
+Run the pinned Qwen3-Coder-30B-A3B-Instruct, GPT-OSS-20B and Devstral Small 1.1 checkpoints on one H100 SXM5 80 GB. Each model attempts `pytest-dev__pytest-7521` and `pytest-dev__pytest-7571` once at seed 101. The fixed model order is Devstral, Qwen, then GPT-OSS. Qwen receives the two issues in reverse order. This is a calibration sample from one repository.
+
+For each issue, export `git archive --format=tar.gz` at the manifest's registered base from its official digest-pinned image. Stage this as `source.tar.gz` with `task.json` produced by `extract_task.py` and a `receipt.json` containing `instance_id`, `base_commit`, `task_image`, and `archive_sha256`. Keep reference and grader patches out of these bundles. In offline Docker, run `grade_docker.py` without a candidate to check the clean and reference patches before launch.
+
+Run `coding_pilot.sbatch` from the pilot directory with the source bundle root. Request one H100 80 GB and supply the same staged vLLM assets and wrapper as the serving pilot. The batch script starts a fresh vLLM server in each model's Slurm step and uses a fresh cache salt per attempt. Each model has the same list, search, read, replace and submit actions, 16 calls at 1536 generated tokens per call, and 360 seconds to schedule calls. GPT-OSS uses low reasoning effort and passes the shared actions through a named function. The shared parser executes the first recognized JSON action, including actions inside common wrappers. The next request retains the parsed action and actual tool result. The GPU counter covers the policy window, including file-tool time. Model loading, task-image preparation, and grading occur outside the attempt windows.
+
+Copy `baseline-ISSUE/summary.json` and each completed model phase into one local archive with `PROFILE/ISSUE` subdirectories. Grade each submitted patch on a fresh base with `grade_docker.py --patch` and put its output in that attempt's `grade/` directory. A valid patch must pass all registered repair and regression tests. Run `python summarize_coding_pilot.py ARCHIVE --job-id JOB_ID` to reconcile native token usage and GPU energy with the grades. Sum GPU energy over both attempts, including failed attempts, and divide by accepted patches. With zero acceptances the ratio is undefined.
+
+The [validated matched rerun](results/h100_coding_pilot_summary.json) completed 96 metered model calls across the six attempts. All six attempts reached the call cap without submitting a patch, so GPU Wh per accepted task is undefined for these configurations. The preceding parser preflight and matched rerun both contribute to the research footprint.
 
 ## Commercial endpoint token screen
 

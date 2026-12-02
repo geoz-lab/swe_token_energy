@@ -8,7 +8,7 @@ from pathlib import Path
 import statistics
 
 
-def check_window(row, previous_end=0):
+def check_window(row, previous_end=0, *, allow_zero=False):
     start, end = row["start"], row["end"]
     if not previous_end <= start["monotonic_ns"] < end["monotonic_ns"]:
         raise ValueError("Measurement windows overlap or have invalid timestamps")
@@ -17,7 +17,8 @@ def check_window(row, previous_end=0):
             raise ValueError("Invalid GPU counter read")
     seconds = (end["monotonic_ns"] - start["monotonic_ns"]) / 1e9
     joules = end["gpu_j"] - start["gpu_j"]
-    if joules <= 0 or not math.isclose(row["seconds"], seconds) or not math.isclose(row["gpu_j"], joules):
+    if (joules < 0 or (joules == 0 and not allow_zero)
+            or not math.isclose(row["seconds"], seconds) or not math.isclose(row["gpu_j"], joules)):
         raise ValueError("GPU energy or duration does not agree with its counter reads")
     return end["monotonic_ns"]
 

@@ -9,7 +9,7 @@
 set -euo pipefail
 
 here="$(cd "${SLURM_SUBMIT_DIR:?submit from the pilot directory}" && pwd)"
-phase="${1:?usage: sbatch ... sherlock.sbatch telemetry|bridge|replay|model-smoke|compare|attempt}"
+phase="${1:?usage: sbatch ... sherlock.sbatch telemetry|bridge|replay|model-smoke|compare|attempt|file-attempts}"
 conda_base="${CONDA_BASE:-${GROUP_HOME:?}/${USER:?}/miniconda3}"
 python="$conda_base/envs/token-energy-exp2/bin/python"
 run_dir="${PILOT_RUN_ROOT:-${SCRATCH:?}/token_experiment/runs}/$SLURM_JOB_ID"
@@ -34,7 +34,7 @@ case "$phase" in
     "$python" "$here/pilot.py" telemetry "$run_dir/measurements.jsonl" --gpu "$gpu" --blocks 5 --seconds 60
     "$python" "$here/summarize.py" "$run_dir/measurements.jsonl" "$run_dir/summary.json"
     ;;
-  bridge|replay|model-smoke|compare|attempt)
+  bridge|replay|model-smoke|compare|attempt|file-attempts)
     source "$here/versions.env"
     export VLLM_SIF="$assets/vllm-v0.23.0.sif"
     expected="$(printf '%s\n' "$PILOT_VLLM_IMAGE" "$PILOT_MODEL_REVISION")"
@@ -89,6 +89,15 @@ PYTHON
       "$python" "$here/measure_attempt.py" "$attempt_id" "$run_dir/attempt" --upstream-port "$port" \
         --adapter "$conda_base/envs/token-energy-exp1/bin/python" "$here/mini_adapter.py" \
         --task "$visible_issue" --sandbox "$PWD/task-sandbox"
+    elif [[ "$phase" == file-attempts ]]; then
+      [[ "$gpu" == H100 ]]
+      bundles="${2:?pass the root of the registered source bundles}"
+      shift 2
+      for issue in "$@"; do
+        "$python" "$here/measure_attempt.py" "$issue:101" "$run_dir/$issue" \
+          --upstream-port "$port" --model "$PILOT_MODEL" --call-budget 16 --max-tokens 1536 --wall-limit 360 \
+          --adapter "$python" "$here/file_task.py" "$bundles/$issue"
+      done
     elif [[ "$phase" == compare ]]; then
       for seed in 101 202 303; do
         "$python" "$here/pilot.py" bridge "$run_dir/bridge-$seed.jsonl" \

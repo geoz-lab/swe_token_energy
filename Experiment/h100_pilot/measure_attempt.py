@@ -20,7 +20,7 @@ CHAT_PATH = "/v1/chat/completions"
 ADAPTER_POLICY_STATUSES = {"submitted", "empty_patch", "agent_timeout", "budget_stop"}
 
 
-def proxy(assignment, meter, upstream, log):
+def proxy(assignment, meter, upstream, log, model, call_budget, max_tokens):
     salt = f'{assignment["attempt_id"]}-{uuid4().hex}'
     class Handler(BaseHTTPRequestHandler):
         def log_message(self, *_):
@@ -37,7 +37,7 @@ def proxy(assignment, meter, upstream, log):
             if self.path != CHAT_PATH:
                 self.send_error(404)
                 return
-            if len(self.server.records) >= 60:
+            if len(self.server.records) >= call_budget:
                 self.send_json(429, b'{"error":{"message":"Attempt call budget exhausted"}}')
                 return
             try:
@@ -47,8 +47,8 @@ def proxy(assignment, meter, upstream, log):
                 body = json.loads(self.rfile.read(size))
                 if not isinstance(body, dict) or body.get("stream"):
                     raise ValueError("Expected a nonstreaming chat completion")
-                body.update(model=MODEL, seed=assignment["seed"], temperature=.2,
-                            max_tokens=1024, cache_salt=salt)
+                body.update(model=model, seed=assignment["seed"], temperature=.2,
+                            max_tokens=max_tokens, cache_salt=salt)
             except (ValueError, TypeError):
                 self.send_error(400)
                 return
@@ -93,6 +93,10 @@ def main():
     parser.add_argument("attempt_id")
     parser.add_argument("output", type=Path)
     parser.add_argument("--upstream-port", type=int, default=8017)
+    parser.add_argument("--model", default=MODEL)
+    parser.add_argument("--call-budget", type=int, default=60)
+    parser.add_argument("--max-tokens", type=int, default=1024)
+    parser.add_argument("--wall-limit", type=int, default=1200)
     parser.add_argument("--adapter", nargs=argparse.REMAINDER, required=True,
                         help="Absolute path to the trusted adapter and its fixed arguments")
     args = parser.parse_args()
@@ -101,6 +105,8 @@ def main():
         parser.error("Unknown attempt ID")
     if not args.adapter or not Path(args.adapter[0]).is_absolute():
         parser.error("Provide an absolute executable adapter path")
+    if min(args.call_budget, args.max_tokens, args.wall_limit) <= 0:
+        parser.error("Attempt limits must be positive")
     # The adapter is research code supplied by the operator, never a model-generated command.
     assignment = registered[args.attempt_id]
     meter = Meter(Cuda())
@@ -113,10 +119,10 @@ def main():
                    "L_SCRATCH_JOB", "SLURM_JOB_ID", "OMP_NUM_THREADS")
     env = {key: os.environ[key] for key in allowed_env if key in os.environ}
     env.update(HOME=str(work), PILOT_ASSIGNMENT=str(work / "assignment.json"),
-               PILOT_ADAPTER_OUTPUT=str(work), PILOT_MODEL=MODEL,
-               PILOT_CALL_BUDGET="60", PILOT_WALL_LIMIT_S="1200")
+               PILOT_ADAPTER_OUTPUT=str(work), PILOT_MODEL=args.model,
+               PILOT_CALL_BUDGET=str(args.call_budget), PILOT_WALL_LIMIT_S=str(args.wall_limit))
     with Recorder(output / "calls.jsonl") as log, (output / "adapter.log").open("x") as adapter_log:
-        with proxy(assignment, meter, args.upstream_port, log) as server:
+        with proxy(assignment, meter, args.upstream_port, log, args.model, args.call_budget, args.max_tokens) as server:
             env["PILOT_OPENAI_BASE_URL"] = f"http://127.0.0.1:{server.server_port}/v1"
             thread = threading.Thread(target=server.serve_forever)
             thread.start()
@@ -139,6 +145,9 @@ def main():
         "adapter_exit_code": process.returncode,
         "patch_sha256": sha256(patch.read_bytes()).hexdigest() if patch.is_file() else None,
         "job_id": os.environ.get("SLURM_JOB_ID"),
+        "model": args.model,
+        "model_revision": os.environ.get("PILOT_MODEL_REVISION"),
+        "gpu": meter.name,
         "gpu_uuid": meter.uuid,
         "calls": server.records,
         "gpu_request_j": request_j(server.records, "gpu_j"),
