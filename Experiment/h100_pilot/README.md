@@ -126,9 +126,24 @@ Each checkpoint completed 32 fixed-length bridge requests and 36 cache replay wi
 | [GPT-OSS-20B with MXFP4/Marlin](results/gpt_oss_20b_a100_qualification.json) | 54450217 | 0.149 | 253.3 | 96.9% | 17 of 18 |
 | [Devstral Small 1.1 with BF16/Tekken](results/devstral_small_2507_a100_qualification.json) | 54450222 | 1.149 | 605.8 | 96.9% | 18 of 18 |
 
+### Validated GPT-OSS and Devstral across three GPUs
+
+The [comparison](results/open_weight_gpu_comparison.json) holds the checkpoint revision, vLLM image, and request schedule fixed within each model. Every run passed 32 bridge requests and 36 cache-replay windows. The H100 and H200 allocations used `model_pair.sbatch` to run both checkpoints on the same physical GPU in separate Slurm steps. To validate and compare one checkpoint, call `compare_model_qualifications.py` with the three run directories and expected job IDs in A100, H100, and H200 order, plus the pinned model and revision.
+
+| Checkpoint | GPU | GPU J per nominal token | Median TTFT (ms) | Pairs with lower warm energy |
+|---|---|---:|---:|---:|
+| GPT-OSS-20B | A100 | 0.149 | 253.3 | 17/18 |
+| GPT-OSS-20B | H100 | 0.130 | 56.4 | 17/18 |
+| GPT-OSS-20B | H200 | 0.117 | 57.1 | 15/18 |
+| Devstral Small 1.1 | A100 | 1.149 | 605.8 | 18/18 |
+| Devstral Small 1.1 | H100 | 0.963 | 209.0 | 18/18 |
+| Devstral Small 1.1 | H200 | 0.843 | 208.2 | 18/18 |
+
+Power limits and selected runtime backends are recorded per run. For GPT-OSS, vLLM selected Marlin on A100 and Triton on H100 and H200. The serving results cover fixed-length synthetic requests.
+
 ### Research computing footprint
 
-The [aggregate accounting snapshot](results/research_computing_footprint.json) includes 36 started Sherlock allocations, including setup, failed starts and preempted attempts. It records 61.15 allocated CPU core-hours and 6.805 allocated GPU-hours. The 4.303 GPU-hours with telemetry used 1.679 kWh at the GPU. The manuscript estimates 2.59 kWh at the facility and 0.506 kg CO₂e for those observed windows using the stated host multiplier, published site PUE and eGRID2023 regional emissions factor. Commercial serving and other unobserved electricity remain unquantified.
+The [aggregate accounting snapshot](results/research_computing_footprint.json) includes 38 started Sherlock allocations, including setup, failed starts and preempted attempts. It records 65.23 allocated CPU core-hours and 7.485 allocated GPU-hours. The 4.810 GPU-hours with telemetry used 1.931 kWh at the GPU. The manuscript estimates 2.98 kWh at the facility and 0.582 kg CO₂e for those windows using the stated host multiplier, published site PUE and eGRID2023 regional factor. Commercial serving and other unobserved electricity remain unquantified.
 
 ## Commercial endpoint token screen
 
