@@ -118,4 +118,13 @@ python commercial_agent.py --local-docker --model gpt-5.6-sol --repeat 1 \
   --output /absolute/path/to/new-run-directory
 ```
 
+For the pinned Verified archive, use `swebench==4.1.0` for grading. Run the clean baseline and reference-patch checks before grading a candidate. Keep these files and logs outside the agent sandbox. Use the same registered image and base for validation and candidate grading.
+
+```bash
+python grade_docker.py pytest-dev__pytest-7521 /absolute/path/to/pinned-verified.parquet \
+  /absolute/path/to/new-validation-directory
+python grade_docker.py pytest-dev__pytest-7521 /absolute/path/to/pinned-verified.parquet \
+  /absolute/path/to/new-grading-directory --patch /absolute/path/to/prediction.patch
+```
+
 Each completed attempt must reconcile logged call counts and native input and output totals. Keep cache read, cache write, and reasoning fields at their provider-defined meanings and mark missing components. Summarize matched issue-level contrasts across the two repetitions and report coverage, budget stops, timeouts, and failures. Grade submitted patches independently as described above. Record native usage even when an attempt produces no accepted patch. The commercial endpoints provide token and timing data. The separate GPU jobs measure electricity on Sherlock.
