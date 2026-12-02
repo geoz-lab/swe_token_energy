@@ -40,8 +40,11 @@ def prepare_environment(sandbox_path, work, base_commit):
     )
     # These shell commands are fixed preflight checks. The harness only exposes the isolated testbed.
     base = env.execute({"command": "git rev-parse HEAD && git status --porcelain"})
-    if base["returncode"] or base["output"].strip() != base_commit:
-        raise RuntimeError("The offline task sandbox is unavailable, dirty or at the wrong base commit")
+    if base["returncode"]:
+        detail = base["output"].strip() or base["exception_info"]
+        raise RuntimeError(f"Offline sandbox check exited {base['returncode']}: {detail[:1000]}")
+    if base["output"].strip() != base_commit:
+        raise RuntimeError(f"Offline sandbox expected clean checkout {base_commit}: {base['output'][:1000]}")
     return env
 
 

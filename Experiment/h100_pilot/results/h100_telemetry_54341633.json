@@ -1,0 +1,89 @@
+{
+  "phase": "telemetry",
+  "job_id": "54341633",
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "whole_node_available": false,
+  "paired_blocks": 5,
+  "median_idle_gpu_w": 136.04840869963184,
+  "median_active_gpu_w": 485.52473216002545,
+  "median_gpu_delta_w": 348.9269695276122,
+  "passed": true,
+  "driver": "550.163.01",
+  "gpu_power_limit_w": 700.0,
+  "raw_measurements_sha256": "3a67baf0a7343e2f64ef2d46ce2921ae124b8f8f2aa32cca8b53396d7048c4fb",
+  "minimum_active_to_idle_ratio": 3.5194217785524144,
+  "read_latency_ms_median": 3.065757,
+  "read_latency_ms_max": 9.590515,
+  "windows": [
+    {
+      "block": 1,
+      "idle": {
+        "seconds": 60.003839643,
+        "gpu_j": 8048.006999969482,
+        "average_gpu_w": 134.12486680605875
+      },
+      "active": {
+        "seconds": 60.008505961,
+        "gpu_j": 28987.21900010109,
+        "average_gpu_w": 483.05183633367096,
+        "cuda_memset_calls": 699264
+      }
+    },
+    {
+      "block": 2,
+      "active": {
+        "seconds": 60.009833983,
+        "gpu_j": 29196.1289999485,
+        "average_gpu_w": 486.5224091141359,
+        "cuda_memset_calls": 699264
+      },
+      "idle": {
+        "seconds": 60.002986828,
+        "gpu_j": 8294.771000027657,
+        "average_gpu_w": 138.23930171684313
+      }
+    },
+    {
+      "block": 3,
+      "idle": {
+        "seconds": 60.00263493,
+        "gpu_j": 8163.263000011444,
+        "average_gpu_w": 136.04840869963184
+      },
+      "active": {
+        "seconds": 60.013549371,
+        "gpu_j": 29088.53399991989,
+        "average_gpu_w": 484.699443788875,
+        "cuda_memset_calls": 699264
+      }
+    },
+    {
+      "block": 4,
+      "active": {
+        "seconds": 60.006067808,
+        "gpu_j": 29213.149000048637,
+        "average_gpu_w": 486.83658281894526,
+        "cuda_memset_calls": 699264
+      },
+      "idle": {
+        "seconds": 60.002705041,
+        "gpu_j": 8176.21899998188,
+        "average_gpu_w": 136.26417333010318
+      }
+    },
+    {
+      "block": 5,
+      "idle": {
+        "seconds": 60.00278599,
+        "gpu_j": 8115.753000020981,
+        "average_gpu_w": 135.25626962343955
+      },
+      "active": {
+        "seconds": 60.010152048,
+        "gpu_j": 29136.412999987602,
+        "average_gpu_w": 485.52473216002545,
+        "cuda_memset_calls": 699264
+      }
+    }
+  ]
+}
