@@ -16,7 +16,12 @@ run_dir="${PILOT_RUN_ROOT:-${SCRATCH:?}/token_experiment/runs}/$SLURM_JOB_ID"
 if (( ${SLURM_RESTART_COUNT:-0} > 0 )); then run_dir="$run_dir-restart-$SLURM_RESTART_COUNT"; fi
 gpu="${PILOT_GPU:-H100}"
 mkdir -p "$(dirname "$run_dir")"
-mkdir "$run_dir"
+if [[ -d "$run_dir" ]]; then
+    # A manual requeue can reuse the job ID without a restart suffix.
+    run_dir="$(mktemp -d "$run_dir-attempt-XXXXXX")"
+else
+    mkdir "$run_dir"
+fi
 export PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS="$SLURM_CPUS_PER_TASK"
 assets="${PILOT_ASSET_ROOT:-$SCRATCH/token_experiment/pilot-assets}"
 export HF_HOME="${HF_HOME:-$assets/hf}" HF_HUB_OFFLINE=1
