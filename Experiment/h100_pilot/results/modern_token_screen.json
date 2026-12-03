@@ -423,6 +423,62 @@
     {
       "benchmark": "SWE-bench Verified",
       "issue": "pytest-dev__pytest-7521",
+      "model": "gpt-5.4",
+      "returned_model": "gpt-5.4-2026-03-05",
+      "grade": "accepted",
+      "policy_status": "Submitted",
+      "calls": 14,
+      "input_tokens": 65659,
+      "generated_tokens": 4733,
+      "native_usage_sha256": "cac73216cd06a6546de7156489631128212145eb70760ed7123b5b3348c14e38",
+      "repeat": 1,
+      "cohort": "original"
+    },
+    {
+      "benchmark": "SWE-bench Verified",
+      "issue": "pytest-dev__pytest-7571",
+      "model": "gpt-5.4",
+      "returned_model": "gpt-5.4-2026-03-05",
+      "grade": "accepted",
+      "policy_status": "Submitted",
+      "calls": 13,
+      "input_tokens": 53810,
+      "generated_tokens": 5746,
+      "native_usage_sha256": "572db9dedc4c8154d3aeceb4d64ff03b12fe1f7548b708997cf9f16759813a72",
+      "repeat": 2,
+      "cohort": "original"
+    },
+    {
+      "benchmark": "SWE-bench Verified",
+      "issue": "astropy__astropy-13033",
+      "model": "gpt-5.4",
+      "returned_model": "gpt-5.4-2026-03-05",
+      "grade": "rejected",
+      "policy_status": "Submitted",
+      "calls": 17,
+      "input_tokens": 82839,
+      "generated_tokens": 5081,
+      "native_usage_sha256": "3179887c9b1aa9bedb7e95e40e52bed3730927ef73bc242145459ec72ccb0828",
+      "repeat": 1,
+      "cohort": "additional"
+    },
+    {
+      "benchmark": "SWE-bench Verified",
+      "issue": "scikit-learn__scikit-learn-10844",
+      "model": "gpt-5.4",
+      "returned_model": "gpt-5.4-2026-03-05",
+      "grade": "accepted",
+      "policy_status": "Submitted",
+      "calls": 9,
+      "input_tokens": 32549,
+      "generated_tokens": 2182,
+      "native_usage_sha256": "931ec61ad8be5b893986c1f573654885dc4eca9eda8796dd4cc3b2291f0d3916",
+      "repeat": 1,
+      "cohort": "additional"
+    },
+    {
+      "benchmark": "SWE-bench Verified",
+      "issue": "pytest-dev__pytest-7521",
       "model": "claude-opus-5-5",
       "returned_model": "claude-opus-5-5",
       "grade": "accepted",
@@ -585,6 +641,90 @@
       "input_tokens": 10926,
       "generated_tokens": 628,
       "native_usage_sha256": "aaf7ba6c43a1a31026ace3d2f72f488d09efe58119eb7b6f3221283e1d0a3027",
+      "repeat": 1,
+      "cohort": "additional"
+    },
+    {
+      "benchmark": "SWE-bench Verified",
+      "issue": "pytest-dev__pytest-7521",
+      "model": "claude-opus-4-8",
+      "returned_model": "claude-opus-4-8",
+      "grade": "accepted",
+      "policy_status": "Submitted",
+      "calls": 11,
+      "input_tokens": 60395,
+      "generated_tokens": 1068,
+      "native_usage_sha256": "324dc1b8807e15580f5737a968cfb6209a2bb6661d71a892443b3dceee9ced94",
+      "repeat": 1,
+      "cohort": "original"
+    },
+    {
+      "benchmark": "SWE-bench Verified",
+      "issue": "pytest-dev__pytest-7521",
+      "model": "claude-opus-4-8",
+      "returned_model": "claude-opus-4-8",
+      "grade": "accepted",
+      "policy_status": "Submitted",
+      "calls": 7,
+      "input_tokens": 32502,
+      "generated_tokens": 840,
+      "native_usage_sha256": "f58d993d5ff5d6f08929d15ea870e83525f2ef832c79e90fb680a7a0a3641940",
+      "repeat": 2,
+      "cohort": "original"
+    },
+    {
+      "benchmark": "SWE-bench Verified",
+      "issue": "pytest-dev__pytest-7571",
+      "model": "claude-opus-4-8",
+      "returned_model": "claude-opus-4-8",
+      "grade": "accepted",
+      "policy_status": "Submitted",
+      "calls": 7,
+      "input_tokens": 35184,
+      "generated_tokens": 1200,
+      "native_usage_sha256": "3ec9f0ea12f5350945b0692e0bf55568b96ca8438fab28d1d596117ad8fd8ba9",
+      "repeat": 1,
+      "cohort": "original"
+    },
+    {
+      "benchmark": "SWE-bench Verified",
+      "issue": "pytest-dev__pytest-7571",
+      "model": "claude-opus-4-8",
+      "returned_model": "claude-opus-4-8",
+      "grade": "accepted",
+      "policy_status": "Submitted",
+      "calls": 8,
+      "input_tokens": 40084,
+      "generated_tokens": 5367,
+      "native_usage_sha256": "ba11bf277c31b26f687f93fef94f7ddfb524c948c0ac9bcc187d5d507568b5a6",
+      "repeat": 2,
+      "cohort": "original"
+    },
+    {
+      "benchmark": "SWE-bench Verified",
+      "issue": "astropy__astropy-13033",
+      "model": "claude-opus-4-8",
+      "returned_model": "claude-opus-4-8",
+      "grade": "rejected",
+      "policy_status": "Submitted",
+      "calls": 10,
+      "input_tokens": 43574,
+      "generated_tokens": 1807,
+      "native_usage_sha256": "f6465114e2ad5a95d3a23cf66857ffb64ca6d8d167a4db2baff5ab2d67af604f",
+      "repeat": 1,
+      "cohort": "additional"
+    },
+    {
+      "benchmark": "SWE-bench Verified",
+      "issue": "scikit-learn__scikit-learn-10844",
+      "model": "claude-opus-4-8",
+      "returned_model": "claude-opus-4-8",
+      "grade": "accepted",
+      "policy_status": "Submitted",
+      "calls": 4,
+      "input_tokens": 13369,
+      "generated_tokens": 326,
+      "native_usage_sha256": "637c404935ffb2096330e3540c718636fc3a024a7d12ec88098a51d9c52a46aa",
       "repeat": 1,
       "cohort": "additional"
     },
@@ -879,6 +1019,90 @@
       "input_tokens": 206382,
       "generated_tokens": 23384,
       "native_usage_sha256": "4d63831a3dc7598e290be985b6b7a48b971d63a247de095c57147cad175ed96d",
+      "repeat": 1,
+      "cohort": "additional"
+    },
+    {
+      "benchmark": "SWE-bench Verified",
+      "issue": "pytest-dev__pytest-7521",
+      "model": "gemini-3.1-pro-preview",
+      "returned_model": "gemini-3.1-pro-preview",
+      "grade": "accepted",
+      "policy_status": "Submitted",
+      "calls": 21,
+      "input_tokens": 119494,
+      "generated_tokens": 2927,
+      "native_usage_sha256": "552c68da1ec0a3137cd2ca417bfebe02b512309134fb96fa426309ef155e6347",
+      "repeat": 1,
+      "cohort": "original"
+    },
+    {
+      "benchmark": "SWE-bench Verified",
+      "issue": "pytest-dev__pytest-7521",
+      "model": "gemini-3.1-pro-preview",
+      "returned_model": "gemini-3.1-pro-preview",
+      "grade": "accepted",
+      "policy_status": "Submitted",
+      "calls": 16,
+      "input_tokens": 90614,
+      "generated_tokens": 2088,
+      "native_usage_sha256": "e1e4ce7c4a9b6479d7c28556c1446c48368d387ffbf88ab4664b71e86170e123",
+      "repeat": 2,
+      "cohort": "original"
+    },
+    {
+      "benchmark": "SWE-bench Verified",
+      "issue": "pytest-dev__pytest-7571",
+      "model": "gemini-3.1-pro-preview",
+      "returned_model": "gemini-3.1-pro-preview",
+      "grade": "accepted",
+      "policy_status": "Submitted",
+      "calls": 18,
+      "input_tokens": 81965,
+      "generated_tokens": 3873,
+      "native_usage_sha256": "f317fb4e1c793fdf06fa01a1ba3740089a5e2f87cc18ffac411920f5f8b9dd86",
+      "repeat": 1,
+      "cohort": "original"
+    },
+    {
+      "benchmark": "SWE-bench Verified",
+      "issue": "pytest-dev__pytest-7571",
+      "model": "gemini-3.1-pro-preview",
+      "returned_model": "gemini-3.1-pro-preview",
+      "grade": "accepted",
+      "policy_status": "Submitted",
+      "calls": 10,
+      "input_tokens": 42074,
+      "generated_tokens": 2897,
+      "native_usage_sha256": "87a9fb119a22774d0d9ae04cd60e19cae52c74a5688c3cb79418de68eab51447",
+      "repeat": 2,
+      "cohort": "original"
+    },
+    {
+      "benchmark": "SWE-bench Verified",
+      "issue": "astropy__astropy-13033",
+      "model": "gemini-3.1-pro-preview",
+      "returned_model": "gemini-3.1-pro-preview",
+      "grade": "no_patch",
+      "policy_status": "LimitsExceeded",
+      "calls": 40,
+      "input_tokens": 185902,
+      "generated_tokens": 20039,
+      "native_usage_sha256": "73b0ab264a3ac5d6b48c37cc61758f922cdb2a4f971d46668bdccfe03392a3ea",
+      "repeat": 1,
+      "cohort": "additional"
+    },
+    {
+      "benchmark": "SWE-bench Verified",
+      "issue": "scikit-learn__scikit-learn-10844",
+      "model": "gemini-3.1-pro-preview",
+      "returned_model": "gemini-3.1-pro-preview",
+      "grade": "accepted",
+      "policy_status": "Submitted",
+      "calls": 33,
+      "input_tokens": 213419,
+      "generated_tokens": 10333,
+      "native_usage_sha256": "8c470aeef636124c98d070f06dd3f713fa272466e506664db68be888fee1fe79",
       "repeat": 1,
       "cohort": "additional"
     },
@@ -1305,6 +1529,90 @@
     {
       "benchmark": "HumanEvalFix",
       "issue": "Python/0",
+      "model": "gpt-5.4",
+      "returned_model": "gpt-5.4-2026-03-05",
+      "grade": "accepted",
+      "policy_status": "Submitted",
+      "calls": 12,
+      "input_tokens": 31225,
+      "generated_tokens": 1818,
+      "native_usage_sha256": "77856cf33553c9864b46084e7faa0366df1fa96a8cd1b4256ffa9f801bf18d5c",
+      "repeat": 1,
+      "cohort": "original"
+    },
+    {
+      "benchmark": "HumanEvalFix",
+      "issue": "Python/0",
+      "model": "gpt-5.4",
+      "returned_model": "gpt-5.4-2026-03-05",
+      "grade": "accepted",
+      "policy_status": "Submitted",
+      "calls": 9,
+      "input_tokens": 23000,
+      "generated_tokens": 1367,
+      "native_usage_sha256": "f1fdc2aa6f5e49ef77fdb217537f25916daef88791aaeef86d407c6840299fa1",
+      "repeat": 2,
+      "cohort": "original"
+    },
+    {
+      "benchmark": "HumanEvalFix",
+      "issue": "Python/1",
+      "model": "gpt-5.4",
+      "returned_model": "gpt-5.4-2026-03-05",
+      "grade": "accepted",
+      "policy_status": "Submitted",
+      "calls": 13,
+      "input_tokens": 33476,
+      "generated_tokens": 2005,
+      "native_usage_sha256": "8dadbb935ece8fa62f5d8702b267daa875c71f352809e066049590afc3fc7cfa",
+      "repeat": 1,
+      "cohort": "original"
+    },
+    {
+      "benchmark": "HumanEvalFix",
+      "issue": "Python/1",
+      "model": "gpt-5.4",
+      "returned_model": "gpt-5.4-2026-03-05",
+      "grade": "accepted",
+      "policy_status": "Submitted",
+      "calls": 12,
+      "input_tokens": 37979,
+      "generated_tokens": 2461,
+      "native_usage_sha256": "470a4cb053e4a43dd0deaa484d00be74aea591b3bdb55875776a735a28a5384c",
+      "repeat": 2,
+      "cohort": "original"
+    },
+    {
+      "benchmark": "HumanEvalFix",
+      "issue": "Python/2",
+      "model": "gpt-5.4",
+      "returned_model": "gpt-5.4-2026-03-05",
+      "grade": "accepted",
+      "policy_status": "Submitted",
+      "calls": 10,
+      "input_tokens": 21422,
+      "generated_tokens": 1744,
+      "native_usage_sha256": "6ed4c13aba4d17c8bad07da4973452139c4b1c64d84199d721d212d96b1b10ac",
+      "repeat": 1,
+      "cohort": "additional"
+    },
+    {
+      "benchmark": "HumanEvalFix",
+      "issue": "Python/3",
+      "model": "gpt-5.4",
+      "returned_model": "gpt-5.4-2026-03-05",
+      "grade": "accepted",
+      "policy_status": "Submitted",
+      "calls": 8,
+      "input_tokens": 18867,
+      "generated_tokens": 1416,
+      "native_usage_sha256": "f00cb2e8b0f95fd7b4ac911c184ee7ab31ba97b4921470a3c88eff9c24f74047",
+      "repeat": 1,
+      "cohort": "additional"
+    },
+    {
+      "benchmark": "HumanEvalFix",
+      "issue": "Python/0",
       "model": "claude-opus-5-5",
       "returned_model": "claude-opus-5-5",
       "grade": "accepted",
@@ -1467,6 +1775,90 @@
       "input_tokens": 7239,
       "generated_tokens": 295,
       "native_usage_sha256": "63fd3c4bbfd179335a00e480c9fda92c4b616a3fd740a0dc739a999d7fd8fc68",
+      "repeat": 1,
+      "cohort": "additional"
+    },
+    {
+      "benchmark": "HumanEvalFix",
+      "issue": "Python/0",
+      "model": "claude-opus-4-8",
+      "returned_model": "claude-opus-4-8",
+      "grade": "accepted",
+      "policy_status": "Submitted",
+      "calls": 5,
+      "input_tokens": 13773,
+      "generated_tokens": 493,
+      "native_usage_sha256": "35a2b24e1c78129da60b6883fee59a506dddaa4ae853331ac199b34da6d4db06",
+      "repeat": 1,
+      "cohort": "original"
+    },
+    {
+      "benchmark": "HumanEvalFix",
+      "issue": "Python/0",
+      "model": "claude-opus-4-8",
+      "returned_model": "claude-opus-4-8",
+      "grade": "accepted",
+      "policy_status": "Submitted",
+      "calls": 4,
+      "input_tokens": 10112,
+      "generated_tokens": 350,
+      "native_usage_sha256": "59ac41eb2d3688dd9404c7f90bdb0f4af3a6a80a7b49ea63771d736c7510b6fb",
+      "repeat": 2,
+      "cohort": "original"
+    },
+    {
+      "benchmark": "HumanEvalFix",
+      "issue": "Python/1",
+      "model": "claude-opus-4-8",
+      "returned_model": "claude-opus-4-8",
+      "grade": "accepted",
+      "policy_status": "Submitted",
+      "calls": 4,
+      "input_tokens": 10258,
+      "generated_tokens": 369,
+      "native_usage_sha256": "3e679a7b3eb762e51e2a8818b76549526975ab7f76815e4c442fdbaa8a10f870",
+      "repeat": 1,
+      "cohort": "original"
+    },
+    {
+      "benchmark": "HumanEvalFix",
+      "issue": "Python/1",
+      "model": "claude-opus-4-8",
+      "returned_model": "claude-opus-4-8",
+      "grade": "accepted",
+      "policy_status": "Submitted",
+      "calls": 4,
+      "input_tokens": 10204,
+      "generated_tokens": 329,
+      "native_usage_sha256": "381611e2b449ee45cea565f8ff3ffe38e250a9408ba6a62a8852a4d2f4ff70f4",
+      "repeat": 2,
+      "cohort": "original"
+    },
+    {
+      "benchmark": "HumanEvalFix",
+      "issue": "Python/2",
+      "model": "claude-opus-4-8",
+      "returned_model": "claude-opus-4-8",
+      "grade": "accepted",
+      "policy_status": "Submitted",
+      "calls": 3,
+      "input_tokens": 7055,
+      "generated_tokens": 233,
+      "native_usage_sha256": "c5177c52f53207cafad1e4fe0d43e642798b1ef964d68fb619f105622f7c9103",
+      "repeat": 1,
+      "cohort": "additional"
+    },
+    {
+      "benchmark": "HumanEvalFix",
+      "issue": "Python/3",
+      "model": "claude-opus-4-8",
+      "returned_model": "claude-opus-4-8",
+      "grade": "accepted",
+      "policy_status": "Submitted",
+      "calls": 5,
+      "input_tokens": 13181,
+      "generated_tokens": 406,
+      "native_usage_sha256": "1e59876e2561d005860f6a3448d5a5af7de40de62d805465f49969f45eed839d",
       "repeat": 1,
       "cohort": "additional"
     },
@@ -1791,9 +2183,109 @@
       "native_usage_sha256": "9365df9770be0949a123ef7d030f07b56e0bc488bb71922f504658da5a89559b",
       "repeat": 1,
       "cohort": "additional"
+    },
+    {
+      "benchmark": "HumanEvalFix",
+      "issue": "Python/0",
+      "model": "gemini-3.1-pro-preview",
+      "returned_model": "gemini-3.1-pro-preview",
+      "grade": "accepted",
+      "policy_status": "Submitted",
+      "calls": 9,
+      "input_tokens": 23287,
+      "generated_tokens": 2347,
+      "native_usage_sha256": "3545d75b4f13002907e8a15bc2f5d625d9ec42a749d098baa9a8c0ff588362dc",
+      "repeat": 1,
+      "cohort": "original"
+    },
+    {
+      "benchmark": "HumanEvalFix",
+      "issue": "Python/0",
+      "model": "gemini-3.1-pro-preview",
+      "returned_model": "gemini-3.1-pro-preview",
+      "grade": "accepted",
+      "policy_status": "Submitted",
+      "calls": 6,
+      "input_tokens": 12031,
+      "generated_tokens": 751,
+      "native_usage_sha256": "6732327802ee5a89f564987783d47da751cc644e1d46fb6e29a8da8380c56f8f",
+      "repeat": 2,
+      "cohort": "original"
+    },
+    {
+      "benchmark": "HumanEvalFix",
+      "issue": "Python/1",
+      "model": "gemini-3.1-pro-preview",
+      "returned_model": "gemini-3.1-pro-preview",
+      "grade": "accepted",
+      "policy_status": "Submitted",
+      "calls": 6,
+      "input_tokens": 12251,
+      "generated_tokens": 2295,
+      "native_usage_sha256": "d71597948a2f322981a920b86d9a91c7980d0fdd7837c6de9e680dbd9b49bcad",
+      "repeat": 1,
+      "cohort": "original"
+    },
+    {
+      "benchmark": "HumanEvalFix",
+      "issue": "Python/1",
+      "model": "gemini-3.1-pro-preview",
+      "returned_model": "gemini-3.1-pro-preview",
+      "grade": "accepted",
+      "policy_status": "Submitted",
+      "calls": 7,
+      "input_tokens": 14191,
+      "generated_tokens": 1715,
+      "native_usage_sha256": "d89110f0409ae85b6cf488c57617a1e5f12a6f741a50b4f1569580209f0b1069",
+      "repeat": 2,
+      "cohort": "original"
+    },
+    {
+      "benchmark": "HumanEvalFix",
+      "issue": "Python/2",
+      "model": "gemini-3.1-pro-preview",
+      "returned_model": "gemini-3.1-pro-preview",
+      "grade": "accepted",
+      "policy_status": "Submitted",
+      "calls": 5,
+      "input_tokens": 8971,
+      "generated_tokens": 957,
+      "native_usage_sha256": "ba414591cd972994d803a6bfb5abab46791a7632661c3da4e5482b691c99ee59",
+      "repeat": 1,
+      "cohort": "additional"
+    },
+    {
+      "benchmark": "HumanEvalFix",
+      "issue": "Python/3",
+      "model": "gemini-3.1-pro-preview",
+      "returned_model": "gemini-3.1-pro-preview",
+      "grade": "accepted",
+      "policy_status": "Submitted",
+      "calls": 6,
+      "input_tokens": 11292,
+      "generated_tokens": 681,
+      "native_usage_sha256": "05d821d3d2c065484c5e3fbbc1db2d3068836b8fdaf67954015f34a0fd862eb7",
+      "repeat": 1,
+      "cohort": "additional"
     }
   ],
   "incomplete": [
+    {
+      "benchmark": "SWE-bench Verified",
+      "model": "gpt-5.4",
+      "issue": "pytest-dev__pytest-7521",
+      "repeat": 2,
+      "cohort": "original",
+      "reason": "https://api.openai.com/v1/responses did not return a usable response"
+    },
+    {
+      "benchmark": "SWE-bench Verified",
+      "model": "gpt-5.4",
+      "issue": "pytest-dev__pytest-7571",
+      "repeat": 1,
+      "cohort": "original",
+      "reason": "https://api.openai.com/v1/responses did not return a usable response"
+    },
     {
       "benchmark": "SWE-bench Verified",
       "model": "gemini-4-carbon",
@@ -1828,7 +2320,7 @@
     }
   ],
   "repeatability": {
-    "complete_pairs": 42,
+    "complete_pairs": 52,
     "same_endpoint_pairs": [
       {
         "model": "gpt-6.2-astra",
@@ -1971,6 +2463,26 @@
         "second_accepted": true
       },
       {
+        "model": "claude-opus-4-8",
+        "benchmark": "SWE-bench Verified",
+        "issue": "pytest-dev__pytest-7521",
+        "first_total": 61463,
+        "second_total": 33342,
+        "high_to_low_token_ratio": 1.8434107132145643,
+        "first_accepted": true,
+        "second_accepted": true
+      },
+      {
+        "model": "claude-opus-4-8",
+        "benchmark": "SWE-bench Verified",
+        "issue": "pytest-dev__pytest-7571",
+        "first_total": 36384,
+        "second_total": 45451,
+        "high_to_low_token_ratio": 1.249202946350044,
+        "first_accepted": true,
+        "second_accepted": true
+      },
+      {
         "model": "gemini-4-carbon",
         "benchmark": "SWE-bench Verified",
         "issue": "pytest-dev__pytest-7571",
@@ -2039,6 +2551,26 @@
         "high_to_low_token_ratio": 1.0837362543322921,
         "first_accepted": false,
         "second_accepted": false
+      },
+      {
+        "model": "gemini-3.1-pro-preview",
+        "benchmark": "SWE-bench Verified",
+        "issue": "pytest-dev__pytest-7521",
+        "first_total": 122421,
+        "second_total": 92702,
+        "high_to_low_token_ratio": 1.3205863951155314,
+        "first_accepted": true,
+        "second_accepted": true
+      },
+      {
+        "model": "gemini-3.1-pro-preview",
+        "benchmark": "SWE-bench Verified",
+        "issue": "pytest-dev__pytest-7571",
+        "first_total": 85838,
+        "second_total": 44971,
+        "high_to_low_token_ratio": 1.9087411887660937,
+        "first_accepted": true,
+        "second_accepted": true
       },
       {
         "model": "gpt-6.2-astra",
@@ -2141,6 +2673,26 @@
         "second_accepted": true
       },
       {
+        "model": "gpt-5.4",
+        "benchmark": "HumanEvalFix",
+        "issue": "Python/0",
+        "first_total": 33043,
+        "second_total": 24367,
+        "high_to_low_token_ratio": 1.3560553207206467,
+        "first_accepted": true,
+        "second_accepted": true
+      },
+      {
+        "model": "gpt-5.4",
+        "benchmark": "HumanEvalFix",
+        "issue": "Python/1",
+        "first_total": 35481,
+        "second_total": 40440,
+        "high_to_low_token_ratio": 1.1397649446182463,
+        "first_accepted": true,
+        "second_accepted": true
+      },
+      {
         "model": "claude-opus-5-5",
         "benchmark": "HumanEvalFix",
         "issue": "Python/0",
@@ -2177,6 +2729,26 @@
         "first_total": 7769,
         "second_total": 7757,
         "high_to_low_token_ratio": 1.0015469898156504,
+        "first_accepted": true,
+        "second_accepted": true
+      },
+      {
+        "model": "claude-opus-4-8",
+        "benchmark": "HumanEvalFix",
+        "issue": "Python/0",
+        "first_total": 14266,
+        "second_total": 10462,
+        "high_to_low_token_ratio": 1.3636016058115084,
+        "first_accepted": true,
+        "second_accepted": true
+      },
+      {
+        "model": "claude-opus-4-8",
+        "benchmark": "HumanEvalFix",
+        "issue": "Python/1",
+        "first_total": 10627,
+        "second_total": 10533,
+        "high_to_low_token_ratio": 1.0089243330485143,
         "first_accepted": true,
         "second_accepted": true
       },
@@ -2249,33 +2821,28 @@
         "high_to_low_token_ratio": 1.912125105769532,
         "first_accepted": true,
         "second_accepted": true
+      },
+      {
+        "model": "gemini-3.1-pro-preview",
+        "benchmark": "HumanEvalFix",
+        "issue": "Python/0",
+        "first_total": 25634,
+        "second_total": 12782,
+        "high_to_low_token_ratio": 2.0054764512595837,
+        "first_accepted": true,
+        "second_accepted": true
+      },
+      {
+        "model": "gemini-3.1-pro-preview",
+        "benchmark": "HumanEvalFix",
+        "issue": "Python/1",
+        "first_total": 14546,
+        "second_total": 15906,
+        "high_to_low_token_ratio": 1.0934964938814795,
+        "first_accepted": true,
+        "second_accepted": true
       }
     ]
-  },
-  "replication": {
-    "assignments": 44,
-    "complete": 43,
-    "accepted": 30,
-    "research_native_usage_increment": {
-      "logged_generation_responses": 446,
-      "input_tokens": 1508305,
-      "generated_tokens": 125853
-    }
-  },
-  "case_expansion": {
-    "assignments": 44,
-    "complete": 42,
-    "accepted": 26,
-    "research_native_usage_increment": {
-      "logged_generation_responses": 384,
-      "input_tokens": 1348617,
-      "generated_tokens": 130781
-    }
-  },
-  "research_native_usage": {
-    "logged_generation_responses": 1427,
-    "input_tokens": 5003620,
-    "generated_tokens": 415067
   },
   "extension": {
     "models": [
@@ -2384,5 +2951,87 @@
       "input_tokens": 471851,
       "generated_tokens": 67300
     }
+  },
+  "replication": {
+    "assignments": 44,
+    "complete": 43,
+    "accepted": 30,
+    "research_native_usage_increment": {
+      "logged_generation_responses": 446,
+      "input_tokens": 1508305,
+      "generated_tokens": 125853
+    }
+  },
+  "case_expansion": {
+    "assignments": 44,
+    "complete": 42,
+    "accepted": 26,
+    "research_native_usage_increment": {
+      "logged_generation_responses": 384,
+      "input_tokens": 1348617,
+      "generated_tokens": 130781
+    }
+  },
+  "matched_legacy_endpoints": {
+    "assignments": 36,
+    "complete": 34,
+    "accepted": 31,
+    "preflight": [
+      {
+        "model": "gpt-5.4",
+        "returned": "gpt-5.4-2026-03-05",
+        "status": "completed",
+        "input_preflight": 17,
+        "counts": {
+          "input_tokens": 17,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "generated_tokens": 28,
+          "candidate_tokens": null,
+          "thinking_tokens": 21
+        },
+        "passed": true
+      },
+      {
+        "model": "claude-opus-4-8",
+        "returned": "claude-opus-4-8",
+        "status": "end_turn",
+        "input_preflight": 22,
+        "counts": {
+          "input_tokens": 22,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "generated_tokens": 4,
+          "candidate_tokens": null,
+          "thinking_tokens": 0
+        },
+        "passed": true
+      },
+      {
+        "model": "gemini-3.1-pro-preview",
+        "returned": "gemini-3.1-pro-preview",
+        "status": "STOP",
+        "input_preflight": 8,
+        "counts": {
+          "input_tokens": 8,
+          "cached_input_tokens": null,
+          "cache_write_input_tokens": null,
+          "generated_tokens": 110,
+          "candidate_tokens": 1,
+          "thinking_tokens": 109
+        },
+        "passed": true
+      }
+    ],
+    "research_native_usage_increment": {
+      "logged_generation_responses": 369,
+      "input_tokens": 1506055,
+      "generated_tokens": 92386
+    }
+  },
+  "research_native_usage": {
+    "logged_generation_responses": 1796,
+    "input_tokens": 6509675,
+    "generated_tokens": 507453
   }
 }

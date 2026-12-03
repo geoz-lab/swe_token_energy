@@ -13,10 +13,11 @@ from function_repair import ADDITIONAL_ISSUES, DATASET_SHA256, ISSUES
 
 LABELS = {"gpt-6.2-astra": "GPT-6.2 Astra", "gpt-6.2-sol": "GPT-6.2 Sol",
           "gpt-6-astra": "GPT-6 Astra", "gpt-6-sol": "GPT-6 Sol",
-          "gpt-5.6-sol": "GPT-5.6 Sol", "claude-opus-5-5": "Claude Opus 5.5",
-          "claude-sonnet-5-5": "Claude Sonnet 5.5", "gemini-4-carbon": "Gemini 4 Carbon",
+          "gpt-5.6-sol": "GPT-5.6 Sol", "gpt-5.4": "GPT-5.4",
+          "claude-opus-5-5": "Claude Opus 5.5", "claude-sonnet-5-5": "Claude Sonnet 5.5",
+          "claude-opus-4-8": "Claude Opus 4.8", "gemini-4-carbon": "Gemini 4 Carbon",
           "gemini-4-neon": "Gemini 4 Neon", "gemini-4-hydrogen": "Gemini 4 Hydrogen",
-          "gemini-3.6-flash": "Gemini 3.6 Flash"}
+          "gemini-3.6-flash": "Gemini 3.6 Flash", "gemini-3.1-pro-preview": "Gemini 3.1 Pro Preview"}
 
 def raw_json(path):
     return json.loads(path.read_text(encoding="utf-8"))

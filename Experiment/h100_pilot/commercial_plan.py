@@ -38,12 +38,15 @@ MODERN_MODELS = {
     "gpt-6-astra": ("OpenAI", "12.50", "50"),
     "gpt-6-sol": ("OpenAI", "2.50", "10"),
     "gpt-5.6-sol": MODELS["gpt-5.6-sol"],
+    "gpt-5.4": ("OpenAI", "2.50", "15"),
     "claude-opus-5-5": ("Anthropic", "8", "20"),
     "claude-sonnet-5-5": ("Anthropic", "4", "10"),
+    "claude-opus-4-8": ("Anthropic", "10", "25"),
     "gemini-4-carbon": ("Gemini", "4", "20"),
     "gemini-4-neon": MODELS["gemini-4-neon"],
     "gemini-4-hydrogen": MODELS["gemini-4-hydrogen"],
     "gemini-3.6-flash": ("Gemini", "0.75", "3.75"),
+    "gemini-3.1-pro-preview": ("Gemini", "2", "12"),
 }
 MODERN_ISSUES = ("pytest-dev__pytest-7521", "pytest-dev__pytest-7571")
 ADDITIONAL_MODERN_ISSUES = ("astropy__astropy-13033", "scikit-learn__scikit-learn-10844")

@@ -193,7 +193,7 @@ attempts per endpoint and issue. `function_repair.py` adds HumanEvalFix
 Python/0 and Python/1 from the pinned dataset. For the additional cases,
 `modern_expansion` registers Astropy 13033 and scikit-learn 10844 for one
 attempt each. Use the corresponding additional function tasks Python/2 and
-Python/3 once each. The policy and all 11 endpoint configurations are shared
+Python/3 once each. The policy and all 14 endpoint configurations are shared
 across cases. Provider-specific medium reasoning and tokenization remain part
 of each configuration. Decimal rates in `commercial_plan.py` are budget
 estimates per million tokens. The OpenAI input estimates include headroom
