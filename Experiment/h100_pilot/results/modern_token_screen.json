@@ -3,6 +3,102 @@
     {
       "benchmark": "SWE-bench Verified",
       "issue": "pytest-dev__pytest-7521",
+      "model": "gpt-6.2-astra",
+      "returned_model": "gpt-6.2-astra",
+      "grade": "accepted",
+      "policy_status": "Submitted",
+      "calls": 9,
+      "input_tokens": 34998,
+      "generated_tokens": 781,
+      "native_usage_sha256": "d8c665b701edfce335d19bd911a3631d38e77c33f7de920624181412819d4d64"
+    },
+    {
+      "benchmark": "SWE-bench Verified",
+      "issue": "pytest-dev__pytest-7571",
+      "model": "gpt-6.2-astra",
+      "returned_model": "gpt-6.2-astra",
+      "grade": "accepted",
+      "policy_status": "Submitted",
+      "calls": 8,
+      "input_tokens": 23722,
+      "generated_tokens": 825,
+      "native_usage_sha256": "ca6db83dbb9843b940213d3ee62b8420bb09a520d6a4297a9b852011a97b3b5e"
+    },
+    {
+      "benchmark": "SWE-bench Verified",
+      "issue": "pytest-dev__pytest-7521",
+      "model": "gpt-6.2-sol",
+      "returned_model": "gpt-6.2-sol",
+      "grade": "accepted",
+      "policy_status": "Submitted",
+      "calls": 9,
+      "input_tokens": 36270,
+      "generated_tokens": 910,
+      "native_usage_sha256": "588471e2a3f3bfc4d0e4f82799a84ba9694de06e239c22a13b257a997ba723ec"
+    },
+    {
+      "benchmark": "SWE-bench Verified",
+      "issue": "pytest-dev__pytest-7571",
+      "model": "gpt-6.2-sol",
+      "returned_model": "gpt-6.2-sol",
+      "grade": "accepted",
+      "policy_status": "Submitted",
+      "calls": 14,
+      "input_tokens": 53746,
+      "generated_tokens": 1867,
+      "native_usage_sha256": "d6ad888ec735b9237756e9f1324d1e711e524700ea4d59757e275788c5e054ad"
+    },
+    {
+      "benchmark": "SWE-bench Verified",
+      "issue": "pytest-dev__pytest-7521",
+      "model": "gpt-6-astra",
+      "returned_model": "gpt-6-astra",
+      "grade": "no_patch",
+      "policy_status": "RepeatedFormatError",
+      "calls": 3,
+      "input_tokens": 7254,
+      "generated_tokens": 480,
+      "native_usage_sha256": "2517730cc8995a714f9a8f29dabc42aa2ce4401697317f41fae7332ec2a1a347"
+    },
+    {
+      "benchmark": "SWE-bench Verified",
+      "issue": "pytest-dev__pytest-7571",
+      "model": "gpt-6-astra",
+      "returned_model": "gpt-6-astra",
+      "grade": "accepted",
+      "policy_status": "Submitted",
+      "calls": 11,
+      "input_tokens": 42763,
+      "generated_tokens": 1571,
+      "native_usage_sha256": "6f6a70ef9fa4da37233bc60c87f3dbfc09976650041db6ad669c6bcfd63edecc"
+    },
+    {
+      "benchmark": "SWE-bench Verified",
+      "issue": "pytest-dev__pytest-7521",
+      "model": "gpt-6-sol",
+      "returned_model": "gpt-6-sol",
+      "grade": "no_patch",
+      "policy_status": "RepeatedFormatError",
+      "calls": 5,
+      "input_tokens": 12418,
+      "generated_tokens": 927,
+      "native_usage_sha256": "30a3e8e61ee21d20fadf8708766d8dec7c0d9e77b77272bf410ad163ef501928"
+    },
+    {
+      "benchmark": "SWE-bench Verified",
+      "issue": "pytest-dev__pytest-7571",
+      "model": "gpt-6-sol",
+      "returned_model": "gpt-6-sol",
+      "grade": "no_patch",
+      "policy_status": "RepeatedFormatError",
+      "calls": 8,
+      "input_tokens": 18314,
+      "generated_tokens": 1185,
+      "native_usage_sha256": "432c67bc4734c8e5a1583bf5248dafdb4117f6dbb5f96c5fb3634ccfe28b30d1"
+    },
+    {
+      "benchmark": "SWE-bench Verified",
+      "issue": "pytest-dev__pytest-7521",
       "model": "gpt-5.6-sol",
       "returned_model": "gpt-5.6-sol",
       "grade": "accepted",
@@ -99,6 +195,54 @@
     {
       "benchmark": "SWE-bench Verified",
       "issue": "pytest-dev__pytest-7521",
+      "model": "gemini-4-neon",
+      "returned_model": "gemini-4-neon",
+      "grade": "no_patch",
+      "policy_status": "RepeatedFormatError",
+      "calls": 6,
+      "input_tokens": 30849,
+      "generated_tokens": 12825,
+      "native_usage_sha256": "f93e7f8c857b1145152981a72aaf8e8a4330a7218c15d5c2f424aeb13b4d0c98"
+    },
+    {
+      "benchmark": "SWE-bench Verified",
+      "issue": "pytest-dev__pytest-7571",
+      "model": "gemini-4-neon",
+      "returned_model": "gemini-4-neon",
+      "grade": "no_patch",
+      "policy_status": "RepeatedFormatError",
+      "calls": 5,
+      "input_tokens": 17767,
+      "generated_tokens": 450,
+      "native_usage_sha256": "5f32bfef9b9d0a3e720b45a1da2ec9c3a1940ce8151f10aaee22ab7db9ce1c0a"
+    },
+    {
+      "benchmark": "SWE-bench Verified",
+      "issue": "pytest-dev__pytest-7521",
+      "model": "gemini-4-hydrogen",
+      "returned_model": "gemini-4-hydrogen",
+      "grade": "no_patch",
+      "policy_status": "RepeatedFormatError",
+      "calls": 3,
+      "input_tokens": 7911,
+      "generated_tokens": 4174,
+      "native_usage_sha256": "e0948f0a09e254d501c4bf0bde377205a58444293b9e377c59cffc4728b15220"
+    },
+    {
+      "benchmark": "SWE-bench Verified",
+      "issue": "pytest-dev__pytest-7571",
+      "model": "gemini-4-hydrogen",
+      "returned_model": "gemini-4-hydrogen",
+      "grade": "no_patch",
+      "policy_status": "RepeatedFormatError",
+      "calls": 6,
+      "input_tokens": 11778,
+      "generated_tokens": 12436,
+      "native_usage_sha256": "d6a66bbaf9fca5cbd6637aedeecd2ee907d9017d28f0b07248ba4495ec5a97f5"
+    },
+    {
+      "benchmark": "SWE-bench Verified",
+      "issue": "pytest-dev__pytest-7521",
       "model": "gemini-3.6-flash",
       "returned_model": "gemini-3.6-flash",
       "grade": "no_patch",
@@ -119,6 +263,102 @@
       "input_tokens": 198978,
       "generated_tokens": 11361,
       "native_usage_sha256": "ea8bd3c2ed28ba619a1cce7ea923c00459be070f844d55716109900e608853c6"
+    },
+    {
+      "benchmark": "HumanEvalFix",
+      "issue": "Python/0",
+      "model": "gpt-6.2-astra",
+      "returned_model": "gpt-6.2-astra",
+      "grade": "accepted",
+      "policy_status": "Submitted",
+      "calls": 6,
+      "input_tokens": 10522,
+      "generated_tokens": 386,
+      "native_usage_sha256": "e83427e92131245fbb05a6cbc6170db7ca04341f642b8d3a62e73999ea460e6f"
+    },
+    {
+      "benchmark": "HumanEvalFix",
+      "issue": "Python/1",
+      "model": "gpt-6.2-astra",
+      "returned_model": "gpt-6.2-astra",
+      "grade": "accepted",
+      "policy_status": "Submitted",
+      "calls": 6,
+      "input_tokens": 10505,
+      "generated_tokens": 337,
+      "native_usage_sha256": "ba3419f8d4eb2e8cbe1609a806f16c5a2e2a1f04bc8c0c89ab02f0fe845391b6"
+    },
+    {
+      "benchmark": "HumanEvalFix",
+      "issue": "Python/0",
+      "model": "gpt-6.2-sol",
+      "returned_model": "gpt-6.2-sol",
+      "grade": "accepted",
+      "policy_status": "Submitted",
+      "calls": 7,
+      "input_tokens": 14077,
+      "generated_tokens": 512,
+      "native_usage_sha256": "290ff28659ae3d82e5b08a498e9f554776cb64d9b03848825a2f9893c543264c"
+    },
+    {
+      "benchmark": "HumanEvalFix",
+      "issue": "Python/1",
+      "model": "gpt-6.2-sol",
+      "returned_model": "gpt-6.2-sol",
+      "grade": "accepted",
+      "policy_status": "Submitted",
+      "calls": 8,
+      "input_tokens": 15102,
+      "generated_tokens": 555,
+      "native_usage_sha256": "f036a7e79b22739e9a754327c7b6f2064e4ebda8a2719f04b5dd9eaba72eefa4"
+    },
+    {
+      "benchmark": "HumanEvalFix",
+      "issue": "Python/0",
+      "model": "gpt-6-astra",
+      "returned_model": "gpt-6-astra",
+      "grade": "no_patch",
+      "policy_status": "RepeatedFormatError",
+      "calls": 3,
+      "input_tokens": 4149,
+      "generated_tokens": 306,
+      "native_usage_sha256": "85d8eef4a17122c1076790f2080c12e09cb812d63fb047b7bc3a0f2419c06626"
+    },
+    {
+      "benchmark": "HumanEvalFix",
+      "issue": "Python/1",
+      "model": "gpt-6-astra",
+      "returned_model": "gpt-6-astra",
+      "grade": "no_patch",
+      "policy_status": "RepeatedFormatError",
+      "calls": 3,
+      "input_tokens": 4149,
+      "generated_tokens": 294,
+      "native_usage_sha256": "60664c2fb08cccf86a56b85a7a4614ab5cb71ac36a670e27c96d93c78e69ff3f"
+    },
+    {
+      "benchmark": "HumanEvalFix",
+      "issue": "Python/0",
+      "model": "gpt-6-sol",
+      "returned_model": "gpt-6-sol",
+      "grade": "accepted",
+      "policy_status": "Submitted",
+      "calls": 12,
+      "input_tokens": 26734,
+      "generated_tokens": 1336,
+      "native_usage_sha256": "c561887c0852eac47d7bf545d239d065807d0d3a8048f63bc41a15c739264106"
+    },
+    {
+      "benchmark": "HumanEvalFix",
+      "issue": "Python/1",
+      "model": "gpt-6-sol",
+      "returned_model": "gpt-6-sol",
+      "grade": "accepted",
+      "policy_status": "Submitted",
+      "calls": 11,
+      "input_tokens": 26173,
+      "generated_tokens": 1247,
+      "native_usage_sha256": "807e34006768036e388e14bb9ff59a5aacf613a2ab55dc447e5acb685e9a750e"
     },
     {
       "benchmark": "HumanEvalFix",
@@ -207,6 +447,54 @@
     {
       "benchmark": "HumanEvalFix",
       "issue": "Python/0",
+      "model": "gemini-4-neon",
+      "returned_model": "gemini-4-neon",
+      "grade": "accepted",
+      "policy_status": "Submitted",
+      "calls": 7,
+      "input_tokens": 18751,
+      "generated_tokens": 4790,
+      "native_usage_sha256": "e983736777ee13d8f86d3bfffb111a08757bb5068d495ed77aea05310d6fc5e2"
+    },
+    {
+      "benchmark": "HumanEvalFix",
+      "issue": "Python/1",
+      "model": "gemini-4-neon",
+      "returned_model": "gemini-4-neon",
+      "grade": "accepted",
+      "policy_status": "Submitted",
+      "calls": 9,
+      "input_tokens": 23774,
+      "generated_tokens": 4989,
+      "native_usage_sha256": "e23193bb64166ea960286469fe8c246a19bd42d09ab8038d1def239e9ce69173"
+    },
+    {
+      "benchmark": "HumanEvalFix",
+      "issue": "Python/0",
+      "model": "gemini-4-hydrogen",
+      "returned_model": "gemini-4-hydrogen",
+      "grade": "no_patch",
+      "policy_status": "RepeatedFormatError",
+      "calls": 6,
+      "input_tokens": 9645,
+      "generated_tokens": 7933,
+      "native_usage_sha256": "27fd2cc4a7d753ae7af45762fa294119343d74631646a3c2a89b437c149cd6d4"
+    },
+    {
+      "benchmark": "HumanEvalFix",
+      "issue": "Python/1",
+      "model": "gemini-4-hydrogen",
+      "returned_model": "gemini-4-hydrogen",
+      "grade": "no_patch",
+      "policy_status": "RepeatedFormatError",
+      "calls": 6,
+      "input_tokens": 10320,
+      "generated_tokens": 6094,
+      "native_usage_sha256": "233cf410f50b0d6743d47113160364b6928204f29b0b57a1a7bf6a66860e78ca"
+    },
+    {
+      "benchmark": "HumanEvalFix",
+      "issue": "Python/0",
       "model": "gemini-3.6-flash",
       "returned_model": "gemini-3.6-flash",
       "grade": "accepted",
@@ -234,12 +522,120 @@
       "benchmark": "HumanEvalFix",
       "model": "gemini-4-carbon",
       "issue": "Python/1",
-      "reason": "The endpoint did not return a usable response"
+      "reason": "https://generativelanguage.googleapis.com/v1beta/models/gemini-4-carbon:generateContent did not return a usable response"
     }
   ],
   "research_native_usage": {
-    "logged_generation_responses": 420,
-    "input_tokens": 1674847,
-    "generated_tokens": 91133
+    "logged_generation_responses": 597,
+    "input_tokens": 2146698,
+    "generated_tokens": 158433
+  },
+  "extension": {
+    "models": [
+      "gpt-6-sol",
+      "gpt-6-astra",
+      "gpt-6.2-sol",
+      "gpt-6.2-astra",
+      "gemini-4-hydrogen",
+      "gemini-4-neon"
+    ],
+    "assignments": 24,
+    "endpoint_preflight": [
+      {
+        "model": "gpt-6-sol",
+        "returned": "gpt-6-sol",
+        "status": "completed",
+        "input_preflight": 17,
+        "counts": {
+          "input_tokens": 17,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "generated_tokens": 5,
+          "candidate_tokens": null,
+          "thinking_tokens": 0
+        },
+        "passed": true
+      },
+      {
+        "model": "gpt-6-astra",
+        "returned": "gpt-6-astra",
+        "status": "completed",
+        "input_preflight": 17,
+        "counts": {
+          "input_tokens": 17,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "generated_tokens": 5,
+          "candidate_tokens": null,
+          "thinking_tokens": 0
+        },
+        "passed": true
+      },
+      {
+        "model": "gpt-6.2-sol",
+        "returned": "gpt-6.2-sol",
+        "status": "completed",
+        "input_preflight": 17,
+        "counts": {
+          "input_tokens": 17,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "generated_tokens": 5,
+          "candidate_tokens": null,
+          "thinking_tokens": 0
+        },
+        "passed": true
+      },
+      {
+        "model": "gpt-6.2-astra",
+        "returned": "gpt-6.2-astra",
+        "status": "completed",
+        "input_preflight": 17,
+        "counts": {
+          "input_tokens": 17,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "generated_tokens": 5,
+          "candidate_tokens": null,
+          "thinking_tokens": 0
+        },
+        "passed": true
+      },
+      {
+        "model": "gemini-4-hydrogen",
+        "returned": "gemini-4-hydrogen",
+        "status": "STOP",
+        "input_preflight": 46,
+        "counts": {
+          "input_tokens": 46,
+          "cached_input_tokens": null,
+          "cache_write_input_tokens": null,
+          "generated_tokens": 29,
+          "candidate_tokens": 2,
+          "thinking_tokens": 27
+        },
+        "passed": true
+      },
+      {
+        "model": "gemini-4-neon",
+        "returned": "gemini-4-neon",
+        "status": "STOP",
+        "input_preflight": 46,
+        "counts": {
+          "input_tokens": 46,
+          "cached_input_tokens": null,
+          "cache_write_input_tokens": null,
+          "generated_tokens": 41,
+          "candidate_tokens": 2,
+          "thinking_tokens": 39
+        },
+        "passed": true
+      }
+    ],
+    "research_native_usage_increment": {
+      "logged_generation_responses": 177,
+      "input_tokens": 471851,
+      "generated_tokens": 67300
+    }
   }
 }

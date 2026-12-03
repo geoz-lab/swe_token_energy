@@ -35,10 +35,14 @@ FULLER_COMPARISON = ("gpt-5.6-sol", "claude-fable-5-2", "claude-opus-5-5",
 MODERN_MODELS = {
     "gpt-6.2-astra": ("OpenAI", "10", "40"),
     "gpt-6.2-sol": ("OpenAI", "2.50", "10"),
+    "gpt-6-astra": ("OpenAI", "12.50", "50"),
+    "gpt-6-sol": ("OpenAI", "2.50", "10"),
     "gpt-5.6-sol": MODELS["gpt-5.6-sol"],
     "claude-opus-5-5": ("Anthropic", "8", "20"),
     "claude-sonnet-5-5": ("Anthropic", "4", "10"),
     "gemini-4-carbon": ("Gemini", "4", "20"),
+    "gemini-4-neon": MODELS["gemini-4-neon"],
+    "gemini-4-hydrogen": MODELS["gemini-4-hydrogen"],
     "gemini-3.6-flash": ("Gemini", "0.75", "3.75"),
 }
 MODERN_ISSUES = ("pytest-dev__pytest-7521", "pytest-dev__pytest-7571")

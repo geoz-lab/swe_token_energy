@@ -11,8 +11,10 @@ from commercial_plan import MODERN_ISSUES, MODERN_MODELS
 from function_repair import DATASET_SHA256, ISSUES
 
 LABELS = {"gpt-6.2-astra": "GPT-6.2 Astra", "gpt-6.2-sol": "GPT-6.2 Sol",
+          "gpt-6-astra": "GPT-6 Astra", "gpt-6-sol": "GPT-6 Sol",
           "gpt-5.6-sol": "GPT-5.6 Sol", "claude-opus-5-5": "Claude Opus 5.5",
           "claude-sonnet-5-5": "Claude Sonnet 5.5", "gemini-4-carbon": "Gemini 4 Carbon",
+          "gemini-4-neon": "Gemini 4 Neon", "gemini-4-hydrogen": "Gemini 4 Hydrogen",
           "gemini-3.6-flash": "Gemini 3.6 Flash"}
 
 def raw_json(path):
@@ -26,8 +28,10 @@ def read_attempt(root, model, issue, benchmark):
     work = attempt / "attempt" if function_task else attempt
     summary_path = attempt / "summary.json"
     log = root / f"{attempt.name}.log"
-    if not summary_path.exists() and log.exists() and "did not return a usable response" in log.read_text():
-        raise ValueError("The endpoint did not return a usable response")
+    if not summary_path.exists() and log.exists():
+        for line in reversed(log.read_text().splitlines()):
+            if line.startswith("RuntimeError: https://"):
+                raise ValueError(line.removeprefix("RuntimeError: "))
     summary = raw_json(summary_path)
     if (summary["model"], summary["issue"], summary["context_characters"]) != (model, issue, 24_000):
         raise ValueError(f"Configuration mismatch for {attempt.name}")
@@ -62,7 +66,9 @@ def read_attempt(root, model, issue, benchmark):
     patch = work / "prediction.patch"
     if function_task:
         grade = summary["grading"]
-        if summary["dataset_sha256"] != DATASET_SHA256 or (grade == "no_patch") == patch.is_file():
+        if (summary["dataset_sha256"] != DATASET_SHA256 or (grade == "no_patch") == patch.is_file()
+                or not (attempt / "baseline" / "passed").is_file()
+                or (grade == "accepted" and not (attempt / "grade" / "test-output.txt").is_file())):
             raise ValueError(f"Function repair grade mismatch for {attempt.name}")
     elif patch.is_file():
         checked = raw_json(work / "grade" / "summary.json")
@@ -78,6 +84,16 @@ def read_attempt(root, model, issue, benchmark):
             "calls": summary["calls"], "input_tokens": summary["input_tokens"],
             "generated_tokens": summary["generated_tokens"],
             "native_usage_sha256": sha256((work / "native-usage.jsonl").read_bytes()).hexdigest()}
+
+
+def suite_columns(cells):
+    if not cells:
+        return ["--", "--", "--", "0/0"]
+    calls = median(row["calls"] for row in cells)
+    context = median(row["input_tokens"] / row["calls"] for row in cells) / 1000
+    total = median(row["input_tokens"] + row["generated_tokens"] for row in cells) / 1000
+    accepted = sum(row["grade"] == "accepted" for row in cells)
+    return [f"{calls:g}", f"{context:.2f}", f"{total:.1f}", f"{accepted}/{len(cells)}"]
 
 
 if __name__ == "__main__":
@@ -97,18 +113,12 @@ if __name__ == "__main__":
                                        "reason": str(err).replace(str(args.run) + "/", "")})
     if args.table:
         lines = []
-        for suite, short in (("SWE-bench Verified", "Verified"), ("HumanEvalFix", "HumanEvalFix")):
-            first = True
-            for model in args.models:
+        for model in args.models:
+            columns = [LABELS[model]]
+            for suite in ("SWE-bench Verified", "HumanEvalFix"):
                 cells = [r for r in rows if (r["benchmark"], r["model"]) == (suite, model)]
-                if not cells:
-                    continue
-                calls = median(r["calls"] for r in cells)
-                context = median(r["input_tokens"] / r["calls"] for r in cells) / 1000
-                accepted = sum(r["grade"] == "accepted" for r in cells)
-                lines.append(f"{short if first else ''} & {LABELS[model]} & {calls:g} & "
-                             f"{context:.2f} & {accepted}/{len(cells)} " + r"\\")
-                first = False
-        tex = "\n".join(lines) if lines else "\\multicolumn{5}{l}{Screen results pending.}\\\\"
+                columns.extend(suite_columns(cells))
+            lines.append(" & ".join(columns) + r" \\")
+        tex = "\n".join(lines)
         args.table.write_text("\\newcommand{\\ModernTokenRows}{%\n" + tex + "\n}\n", encoding="utf-8")
     print(json.dumps({"attempts": rows, "incomplete": incomplete}, indent=2))
