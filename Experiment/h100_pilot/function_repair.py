@@ -16,6 +16,7 @@ DATASET_REVISION = "f77fd1bea1eae17842ecbcae7da2a98a89166c61"
 DATASET_SHA256 = "ed5f15d789156e21222bfcd556c425a39042355c84ae1e8b058abd6a3d7f8075"
 IMAGE = "python@sha256:5f0cc9bc924d72614831d2b1575de5d7c4114609a0d42ca60dfc2f0abca10dd6"
 ISSUES = ("Python/0", "Python/1")
+ADDITIONAL_ISSUES = ("Python/2", "Python/3")
 
 
 def stage(env, folder, name, text):
@@ -47,7 +48,7 @@ def check(env, folder, tests):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("dataset", type=Path)
-    parser.add_argument("issue", choices=ISSUES)
+    parser.add_argument("issue", choices=(*ISSUES, *ADDITIONAL_ISSUES))
     parser.add_argument("model", choices=MODERN_MODELS)
     parser.add_argument("credentials_env", type=Path)
     parser.add_argument("output", type=Path)

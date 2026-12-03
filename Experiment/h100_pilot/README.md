@@ -186,31 +186,35 @@ python grade_docker.py pytest-dev__pytest-7521 /absolute/path/to/pinned-verified
 
 Each completed attempt must reconcile logged call counts and native input and output totals. Keep cache read, cache write, and reasoning fields at their provider-defined meanings and mark missing components. Summarize matched issue-level contrasts across the two repetitions and report coverage, budget stops, timeouts, and failures. Grade submitted patches independently as described above. Record native usage even when an attempt produces no accepted patch. The commercial endpoints provide token and timing data. The separate GPU jobs measure electricity on Sherlock.
 
-### Four-task comparison for Figure 2 and Table 1
+### Coding-task comparison for Figure 2 and Table 1
 
-The `modern_screen` assignments use pytest issues 7521 and 7571 and one
-attempt per endpoint and issue. `function_repair.py` adds HumanEvalFix
-Python/0 and Python/1 from the pinned dataset. The extension keeps the same
-policy and adds Sol and Astra from GPT-6 and GPT-6.2, plus Gemini 4 Hydrogen
-and Neon. Provider-specific medium reasoning and tokenization remain part of
-each configuration. Decimal rates in `commercial_plan.py` are budget
+The `modern_screen` assignments use pytest issues 7521 and 7571 and two
+attempts per endpoint and issue. `function_repair.py` adds HumanEvalFix
+Python/0 and Python/1 from the pinned dataset. For the additional cases,
+`modern_expansion` registers Astropy 13033 and scikit-learn 10844 for one
+attempt each. Use the corresponding additional function tasks Python/2 and
+Python/3 once each. The policy and all 11 endpoint configurations are shared
+across cases. Provider-specific medium reasoning and tokenization remain part
+of each configuration. Decimal rates in `commercial_plan.py` are budget
 estimates per million tokens. The OpenAI input estimates include headroom
 for short prompt-cache writes.
 
-For each configured `$model` and pytest `$issue`, keep the attempt directory
-under `$run` and retain the independent grade under its `grade` subdirectory.
-Store each function attempt in the same run root. Redirect the execution log
-for a failed attempt to a `.log` sibling with the same stem.
+Use separate run roots for the two repetitions and the additional cases. For each configured `$model`
+and pytest `$issue`, keep the attempt under the corresponding `$run` and
+retain the independent grade in its `grade` subdirectory. Store both function
+attempts for the same repetition in that run root. Redirect the execution log
+for an incomplete attempt to a `.log` sibling with the same stem.
 
 ```bash
 python commercial_agent.py --local-docker --model "$model" \
-  --stage modern_screen --repeat 1 --bounded-history --task "$visible_task" \
+  --stage "$stage" --repeat "$repeat" --bounded-history --task "$visible_task" \
   --credentials-env "$credentials" --output "$run/$model-$issue"
 python grade_docker.py "$issue" "$verified_parquet" "$run/$model-$issue/grade" \
   --patch "$run/$model-$issue/prediction.patch"
 python function_repair.py "$humaneval_parquet" Python/0 "$model" \
   "$credentials" "$run/$model-humaneval-0"
-python validate_modern_screen.py "$run" --table modern_token_rows.tex
+python validate_modern_screen.py "$first_run" --repeat-run "$second_run" --expansion-run "$additional_run" \
+  --table modern_token_rows.tex --csv modern_token_attempts.csv
 ```
 
 Run the independent repository grader for each submitted patch. Keep test

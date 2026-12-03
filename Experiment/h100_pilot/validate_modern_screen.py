@@ -2,13 +2,14 @@
 """Check native usage and candidate grades before plotting the matched screen."""
 
 import argparse
+import csv
 from hashlib import sha256
 import json
 from pathlib import Path
 from statistics import median
 
-from commercial_plan import MODERN_ISSUES, MODERN_MODELS
-from function_repair import DATASET_SHA256, ISSUES
+from commercial_plan import ADDITIONAL_MODERN_ISSUES, MODERN_ISSUES, MODERN_MODELS
+from function_repair import ADDITIONAL_ISSUES, DATASET_SHA256, ISSUES
 
 LABELS = {"gpt-6.2-astra": "GPT-6.2 Astra", "gpt-6.2-sol": "GPT-6.2 Sol",
           "gpt-6-astra": "GPT-6 Astra", "gpt-6-sol": "GPT-6 Sol",
@@ -21,7 +22,7 @@ def raw_json(path):
     return json.loads(path.read_text(encoding="utf-8"))
 
 
-def read_attempt(root, model, issue, benchmark):
+def read_attempt(root, model, issue, benchmark, repeat=1):
     function_task = benchmark == "HumanEvalFix"
     name = f"humaneval-{issue.rsplit('/', 1)[-1]}" if function_task else issue
     attempt = root / f"{model}-{name}"
@@ -35,6 +36,12 @@ def read_attempt(root, model, issue, benchmark):
     summary = raw_json(summary_path)
     if (summary["model"], summary["issue"], summary["context_characters"]) != (model, issue, 24_000):
         raise ValueError(f"Configuration mismatch for {attempt.name}")
+    if not function_task and summary["repeat"] != repeat:
+        raise ValueError(f"Registered repetition mismatch for {attempt.name}")
+    if not function_task:
+        stage = "modern_expansion" if issue in ADDITIONAL_MODERN_ISSUES else "modern_screen"
+        if summary["stage"] != stage:
+            raise ValueError(f"Registered stage mismatch for {attempt.name}")
     if summary["harness_status"] not in {"Submitted", "LimitsExceeded", "TimeExceeded", "RepeatedFormatError"}:
         raise ValueError(f"Infrastructure failure for {attempt.name}")
     with (work / "native-usage.jsonl").open(encoding="utf-8") as stream:
@@ -96,21 +103,70 @@ def suite_columns(cells):
     return [f"{calls:g}", f"{context:.2f}", f"{total:.1f}", f"{accepted}/{len(cells)}"]
 
 
+def repeatability(rows):
+    groups = {}
+    for row in rows:
+        key = (row["model"], row["benchmark"], row["issue"])
+        groups.setdefault(key, []).append(row)
+    matched = [pair for pair in groups.values() if len(pair) == 2]
+    same_endpoint = [(first, second) for first, second in matched
+                     if first["returned_model"] == second["returned_model"]]
+    pairs = []
+    for first, second in same_endpoint:
+        if first["native_usage_sha256"] == second["native_usage_sha256"]:
+            raise ValueError(f"The two repetitions reuse a trace for {first['model']} on {first['issue']}")
+        first_total = first["input_tokens"] + first["generated_tokens"]
+        second_total = second["input_tokens"] + second["generated_tokens"]
+        pairs.append({"model": first["model"], "benchmark": first["benchmark"], "issue": first["issue"],
+                      "first_total": first_total, "second_total": second_total,
+                      "high_to_low_token_ratio": max(first_total, second_total) / min(first_total, second_total),
+                      "first_accepted": first["grade"] == "accepted", "second_accepted": second["grade"] == "accepted"})
+    return {"complete_pairs": len(matched), "same_endpoint_pairs": pairs}
+
+
+def write_csv(path, rows, incomplete):
+    fields = ("model", "benchmark", "issue", "cohort", "repeat", "returned_model", "policy_status", "grade", "calls",
+              "input_tokens", "generated_tokens", "total_tokens", "reason")
+    model_order = {model: index for index, model in enumerate(LABELS)}
+    records = [{**row, "total_tokens": row["input_tokens"] + row["generated_tokens"]} for row in rows] + incomplete
+    records.sort(key=lambda row: (row["benchmark"], model_order[row["model"]], row["issue"], row.get("repeat", 1)))
+    with path.open("w", encoding="utf-8", newline="") as stream:
+        writer = csv.DictWriter(stream, fieldnames=fields, extrasaction="ignore")
+        writer.writeheader()
+        writer.writerows(records)
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("run", type=Path)
+    parser.add_argument("--repeat-run", type=Path, help="Archive for the second repetition")
+    parser.add_argument("--expansion-run", type=Path, help="Archive for the four additional issues")
     parser.add_argument("--models", nargs="+", choices=MODERN_MODELS, default=list(MODERN_MODELS))
     parser.add_argument("--table", type=Path, help="Write LaTeX rows for the validated attempts")
+    parser.add_argument("--csv", type=Path, help="Write a token and outcome row for each assignment")
     args = parser.parse_args()
+    run_paths = [path.resolve() for path in (args.run, args.repeat_run, args.expansion_run) if path]
+    if len(run_paths) != len(set(run_paths)):
+        parser.error("Each run must use a separate archive")
     rows, incomplete = [], []
-    for benchmark, issues in (("SWE-bench Verified", MODERN_ISSUES), ("HumanEvalFix", ISSUES)):
+    roots = (args.run, args.repeat_run) if args.repeat_run else (args.run,)
+    suites = (("SWE-bench Verified", MODERN_ISSUES, ADDITIONAL_MODERN_ISSUES),
+              ("HumanEvalFix", ISSUES, ADDITIONAL_ISSUES))
+    for benchmark, issues, additional in suites:
+        issue_runs = [(issue, roots) for issue in issues]
+        if args.expansion_run:
+            issue_runs.extend((issue, (args.expansion_run,)) for issue in additional)
         for model in args.models:
-            for issue in issues:
-                try:
-                    rows.append(read_attempt(args.run, model, issue, benchmark))
-                except (FileNotFoundError, KeyError, ValueError) as err:
-                    incomplete.append({"benchmark": benchmark, "model": model, "issue": issue,
-                                       "reason": str(err).replace(str(args.run) + "/", "")})
+            for issue, case_roots in issue_runs:
+                for repeat, root in enumerate(case_roots, 1):
+                    replica = {"repeat": repeat} if args.repeat_run or args.expansion_run else {}
+                    if args.expansion_run:
+                        replica["cohort"] = "additional" if issue in additional else "original"
+                    try:
+                        rows.append({**read_attempt(root, model, issue, benchmark, repeat), **replica})
+                    except (FileNotFoundError, KeyError, ValueError) as err:
+                        incomplete.append({"benchmark": benchmark, "model": model, "issue": issue, **replica,
+                                           "reason": str(err).replace(str(root) + "/", "")})
     if args.table:
         lines = []
         for model in args.models:
@@ -121,4 +177,9 @@ if __name__ == "__main__":
             lines.append(" & ".join(columns) + r" \\")
         tex = "\n".join(lines)
         args.table.write_text("\\newcommand{\\ModernTokenRows}{%\n" + tex + "\n}\n", encoding="utf-8")
-    print(json.dumps({"attempts": rows, "incomplete": incomplete}, indent=2))
+    if args.csv:
+        write_csv(args.csv, rows, incomplete)
+    result = {"attempts": rows, "incomplete": incomplete}
+    if args.repeat_run:
+        result["repeatability"] = repeatability(rows)
+    print(json.dumps(result, indent=2))
