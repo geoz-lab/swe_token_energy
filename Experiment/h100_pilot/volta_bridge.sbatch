@@ -9,8 +9,7 @@
 set -euo pipefail
 
 here="${SLURM_SUBMIT_DIR:?submit from the protocol directory}"
-gpu="${1:?Expected V100 or H100}"
-[[ "$gpu" == V100 || "$gpu" == H100 ]]
+gpu="${1:?Specify the GPU family}"
 qwen="$GROUP_HOME/$USER/miniconda3/envs/qwen/bin/python"
 meter_python="$GROUP_HOME/$USER/miniconda3/envs/token-energy-exp2/bin/python"
 assets="$SCRATCH/token_experiment/pilot-assets"

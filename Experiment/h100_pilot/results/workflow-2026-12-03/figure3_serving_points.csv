@@ -1,0 +1,41 @@
+model,gpu,method,concurrency,requests,p50_ttft_s,gpu_j_per_nominal_token,source
+Qwen/Qwen3-32B,A100,Archived power / throughput,1,32,0.9495823592878878,1.7683578446144659,local_serving_cells.csv
+Qwen/Qwen3-32B,A100,Archived power / throughput,64,256,380.5357818484772,0.32184400038774696,local_serving_cells.csv
+Qwen/Qwen3-Coder-30B-A3B-Instruct,A100,Archived power / throughput,1,32,0.2780397208407521,0.22106717034336298,local_serving_cells.csv
+Qwen/Qwen3-Coder-30B-A3B-Instruct,A100,Archived power / throughput,64,256,14.79433334688656,0.05862430436245604,local_serving_cells.csv
+openai/gpt-oss-20b,A100,Archived power / throughput,1,32,0.27754660649225116,0.14019134414124165,local_serving_cells.csv
+openai/gpt-oss-20b,A100,Archived power / throughput,64,256,0.8924822597764432,0.020532820786262108,local_serving_cells.csv
+Qwen/Qwen3-32B,H100,Archived power / throughput,1,32,0.3618058735737577,1.3949528675746174,local_serving_cells.csv
+Qwen/Qwen3-32B,H100,Archived power / throughput,64,256,216.38691784755792,0.2437799582576361,local_serving_cells.csv
+Qwen/Qwen3-Coder-30B-A3B-Instruct,H100,Archived power / throughput,1,32,0.10476408444810659,0.19849081634256846,local_serving_cells.csv
+Qwen/Qwen3-Coder-30B-A3B-Instruct,H100,Archived power / throughput,64,256,22.681057282024994,0.04080237856213079,local_serving_cells.csv
+openai/gpt-oss-20b,H100,Archived power / throughput,1,32,0.07898035331163555,0.12347827431865457,local_serving_cells.csv
+openai/gpt-oss-20b,H100,Archived power / throughput,64,256,1.4075341200223193,0.0120666670197642,local_serving_cells.csv
+Qwen/Qwen3-32B,H200,Archived power / throughput,1,32,0.3603160549973836,1.2614856701044124,local_serving_cells.csv
+Qwen/Qwen3-32B,H200,Archived power / throughput,64,256,4.017525868490338,0.08061123677537067,local_serving_cells.csv
+Qwen/Qwen3-Coder-30B-A3B-Instruct,H200,Archived power / throughput,1,32,0.10390202348935418,0.1726973604835782,local_serving_cells.csv
+Qwen/Qwen3-Coder-30B-A3B-Instruct,H200,Archived power / throughput,64,256,1.1909744260046864,0.024171889287478387,local_serving_cells.csv
+Qwen/Qwen3-Coder-Next,H200,Archived power / throughput,1,32,0.19619078350660857,0.16223777453200283,local_serving_cells.csv
+Qwen/Qwen3-Coder-Next,H200,Archived power / throughput,64,256,1.0049706304998836,0.02618067672944794,local_serving_cells.csv
+moonshotai/Kimi-Dev-72B,H200,Archived power / throughput,1,32,0.46536637149984017,1.5312499937484798,local_serving_cells.csv
+moonshotai/Kimi-Dev-72B,H200,Archived power / throughput,64,256,13.192773907503579,0.12734518835954944,local_serving_cells.csv
+openai/gpt-oss-20b,H200,Archived power / throughput,1,32,0.07482987799448892,0.11282117673040003,local_serving_cells.csv
+openai/gpt-oss-20b,H200,Archived power / throughput,64,256,1.1583772234880598,0.011828467117567834,local_serving_cells.csv
+openai/gpt-oss-20b,A100,Metered vLLM,1,32,0.25328019727021456,0.14931214396144948,54450217
+openai/gpt-oss-20b,H100,Metered vLLM,1,32,0.05644534435123205,0.13023935614748755,54456311
+openai/gpt-oss-20b,H200,Metered vLLM,1,32,0.057132011745125055,0.11716435750390196,54456310
+mistralai/Devstral-Small-2507,A100,Metered vLLM,1,32,0.6057989414985059,1.1492018941243474,54450222
+mistralai/Devstral-Small-2507,H100,Metered vLLM,1,32,0.2090388424694538,0.9631956854928931,54456311
+mistralai/Devstral-Small-2507,H200,Metered vLLM,1,32,0.2081573153845966,0.8428040330683062,54456310
+Qwen/Qwen3-Coder-30B-A3B-Instruct,A100,Metered BF16 vLLM,1,96,0.2524307580315508,0.21134146118164507,54397925
+Qwen/Qwen3-Coder-30B-A3B-Instruct,H100,Metered BF16 vLLM,1,96,0.08336335560306907,0.20909427218915275,54398023
+Qwen/Qwen3-Coder-30B-A3B-Instruct,H200,Metered BF16 vLLM,1,96,0.07949835481122136,0.1782656758627531,54397930
+Qwen/Qwen2.5-Coder-7B-Instruct,A100,Metered BF16 vLLM,1,96,0.22184880217537284,0.39803065660251175,54483028
+Qwen/Qwen2.5-Coder-7B-Instruct,H100,Metered BF16 vLLM,1,96,0.07851001957897097,0.32721032036675346,54483034
+Qwen/Qwen2.5-Coder-7B-Instruct,H200,Metered BF16 vLLM,1,96,0.0772822704166174,0.2838746473523012,54483035
+Qwen/Qwen2.5-Coder-7B-Instruct,L40S,Metered BF16 vLLM,1,96,0.24795058462768793,0.6692168850366014,54483036
+Qwen/Qwen2.5-Coder-7B-Instruct,V100,Metered FP16 Transformers,1,96,3.0132398965015454,1.154896338568793,54526700
+Qwen/Qwen2.5-Coder-7B-Instruct,A100,Metered FP16 Transformers,1,96,1.3151610085042194,0.9117984992132935,54589495
+Qwen/Qwen2.5-Coder-7B-Instruct,L40S,Metered FP16 Transformers,1,96,1.8470798218622804,1.1746648966468962,54589499
+Qwen/Qwen2.5-Coder-7B-Instruct,H100,Metered FP16 Transformers,1,96,0.7382688000798225,0.8458249206543971,54526701
+Qwen/Qwen2.5-Coder-7B-Instruct,H200,Metered FP16 Transformers,1,96,0.6861930739833042,0.8651176893444144,54589498

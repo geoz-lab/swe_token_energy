@@ -275,7 +275,28 @@ incomplete attempts. It also gives the fixed wave separately from subsequent
 repetitions. The December 3 study added 1,580 verified calls across 221 complete
 attempts, and all 14 endpoint configurations reached the three floors.
 
-### V100 compatibility bridge
+### Expanded matched task panel
+
+The breadth experiment assigns one run to every combination of the 14
+registered endpoints and 36 distinct tasks. It includes 24 HumanEvalFix
+repairs and 12 SWE-bench Verified issues across seven repositories. The
+earlier eight tasks remain in the panel. Previously reserved held-out
+energy-validation issues retain their original assignments.
+
+Use the pinned Python and Verified parquet snapshots and the digest-pinned
+evaluation images in `tasks.csv`. New repository images must pass the offline
+base and reference checks with `grade_docker.py` before API dispatch. For a
+new output directory, run `breadth_panel.py` with the two parquet paths, the
+local credentials file, and the output path. `--freeze-only` writes the task
+and endpoint registry without calling providers. The runner saves all terminal
+assignments, complete usage, and incomplete receipts. `summarize_breadth.py`
+recomputes the usage and grade checks and regenerates Table 1.
+The function harness starts reference checks with bytecode writes disabled.
+The archive identifies repeat setup for cases that stopped before provider
+dispatch. `recover_breadth.py` reconciles terminal agent and usage records
+after an interrupted Docker cleanup. It grades saved patches offline.
+
+### Matched FP16 serving bridge
 
 Use `volta_bridge.sbatch` from a directory containing `fp16_bridge.py`,
 `pilot.py`, and `summarize.py`. The Volta bridge uses the group's
@@ -292,4 +313,7 @@ XFormers package had no CUDA kernels, so the FP16 Transformers jobs replaced
 that configuration. The new V100 job is 54526700 and the H100 control is
 54526701. Use `validate_volta_bridge.py` against the two output directories
 after the runs complete to reconcile counter windows, token shapes, and
-software. Retain the allocation logs for the resource ledger.
+software. The same script and protocol also run on A100 SXM4 80 GB, H200
+SXM5 141 GB, and L40S 48 GB. Use one device per allocation, the recorded
+hardware constraint, and the identical pinned software and model snapshot.
+Retain the allocation logs for the resource ledger.

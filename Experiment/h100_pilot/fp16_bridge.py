@@ -15,13 +15,14 @@ MODEL = "Qwen/Qwen2.5-Coder-7B-Instruct"
 REVISION = "c03e6d358207e414f1eca0bb1891e29f1db0e242"
 SEEDS = (101, 202, 303)
 PREFILL_CHUNK = 512
+GPU_MEMORY_GB = {"V100": 32, "A100": 80, "H100": 80, "H200": 141, "L40S": 48}
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("snapshot", type=Path)
     parser.add_argument("out", type=Path)
-    parser.add_argument("--gpu", choices=("V100", "H100"), required=True)
+    parser.add_argument("--gpu", choices=GPU_MEMORY_GB, required=True)
     args = parser.parse_args()
     if args.snapshot.name != REVISION or not (args.snapshot / "config.json").is_file():
         raise ValueError("Missing frozen 7B checkpoint")
@@ -30,8 +31,8 @@ def main():
     from transformers import AutoModelForCausalLM, DynamicCache
 
     meter = Meter(Cuda(), args.gpu)
-    if args.gpu == "V100" and meter.memory_bytes < 30 * 2**30:
-        raise ValueError("The V100 bridge requires the 32 GB device")
+    if meter.memory_bytes < (GPU_MEMORY_GB[args.gpu] - 4) * 2**30:
+        raise ValueError(f"Expected the {GPU_MEMORY_GB[args.gpu]} GB {args.gpu} variant")
     x = torch.ones((16, 16), device="cuda", dtype=torch.float16)
     if float((x @ x)[0, 0]) != 16:
         raise ArithmeticError("FP16 CUDA smoke test failed")

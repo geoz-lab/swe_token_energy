@@ -7,12 +7,15 @@ from hashlib import sha256
 from importlib.metadata import version
 import json
 from pathlib import Path
+import re
 import subprocess
 
 from docker_adapter import docker_environment
 from extract_task import DATASET_SHA256, MANIFEST
 
 GRADER_VERSION = "4.1.0"
+ANSI_ESCAPE = re.compile(r"\x1b\[[0-?]*[ -/]*[@-~]")
+PYTEST_PROGRESS = re.compile(r"[ \t]+\[\s*\d+%\][ \t]*$", re.MULTILINE)
 
 
 def patch_paths(patch):
@@ -28,7 +31,11 @@ def grade(task, spec, image, work, patch=None):
 
     work.mkdir()
     script = work / "evaluate.sh"
-    script.write_text(spec.eval_script, encoding="utf-8")
+    evaluation_script = spec.eval_script
+    if task["repo"] == "sphinx-doc/sphinx":
+        # The default dot output omits the passing node IDs required by the grader.
+        evaluation_script = re.sub(r"^(tox [^\n]*? -- )", r"\1-vv ", evaluation_script, flags=re.M)
+    script.write_text(evaluation_script, encoding="utf-8")
     with docker_environment(image, work, task["base_commit"]) as env:
         subprocess.run(["docker", "cp", str(script), f"{env.container_id}:/tmp/evaluate.sh"], check=True)
         if patch is not None:
@@ -41,7 +48,10 @@ def grade(task, spec, image, work, patch=None):
                 return {"status": "unappliable_patch"}
         evaluation = env.execute({"command": "PIP_NO_INDEX=1 bash /tmp/evaluate.sh"}, timeout=300)
     log = work / "output.log"
-    log.write_text(evaluation["output"], encoding="utf-8")
+    normalized = ANSI_ESCAPE.sub("", evaluation["output"])
+    if task["repo"] == "sphinx-doc/sphinx":
+        normalized = PYTEST_PROGRESS.sub("", normalized)
+    log.write_text(normalized, encoding="utf-8")
     observed, markers = get_logs_eval(spec, str(log))
     required = spec.FAIL_TO_PASS + spec.PASS_TO_PASS
     complete = evaluation["returncode"] == 0 and markers and all(case in observed for case in required)
@@ -86,7 +96,7 @@ def main():
     if args.patch is None:
         base = grade(task, spec, image, out / "base")
         reference = grade(task, spec, image, out / "reference", task["patch"])
-        passed = (base["status"] == "rejected" and base["fail_to_pass_failed"] > 0
+        passed = (base["status"] == "rejected" and base["fail_to_pass_passed"] < base["fail_to_pass_required"]
                   and base["pass_to_pass_passed"] == base["pass_to_pass_required"]
                   and reference["status"] == "accepted")
         result.update(checks={"base": base, "reference": reference}, passed=passed)

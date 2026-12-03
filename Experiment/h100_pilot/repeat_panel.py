@@ -39,7 +39,7 @@ def invoke(script, args, log):
                               stdout=stream, stderr=subprocess.STDOUT).returncode
 
 
-def task_run(args, root, suite, task, model, wave):
+def task_run(args, root, suite, task, model, wave, *, stage="modern_depth"):
     function = suite == "HumanEvalFix"
     label = f"humaneval-{task.rsplit('/', 1)[1]}" if function else task
     output = root / f"{model}-{label}"
@@ -57,7 +57,7 @@ def task_run(args, root, suite, task, model, wave):
             invoke("function_repair.py", [args.function_data, task, model, args.credentials, output], log)
         else:
             invoke("commercial_agent.py", [
-                "--local-docker", "--model", model, "--stage", "modern_depth", "--repeat", wave,
+                "--local-docker", "--model", model, "--stage", stage, "--repeat", wave,
                 "--task", args.output / "tasks" / f"{task}.json", "--credentials-env",
                 args.credentials, "--output", output, "--bounded-history"], log)
     if not function:
@@ -65,7 +65,7 @@ def task_run(args, root, suite, task, model, wave):
         if (output / "summary.json").is_file() and patch.is_file() and not (output / "grade").exists():
             invoke("grade_docker.py", [task, args.verified_data, output / "grade", "--patch", patch], log)
     try:
-        result = read_attempt(root, model, task, suite, wave, registered_stage="modern_depth")
+        result = read_attempt(root, model, task, suite, wave, registered_stage=stage)
     except (OSError, KeyError, ValueError, TypeError) as err:
         result = {"model": model, "issue": task, "benchmark": suite, "reason": str(err)}
     result.update(wave=wave)

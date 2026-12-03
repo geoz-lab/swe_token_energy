@@ -138,7 +138,7 @@ def run_agent(env, endpoint, task, work, *, context_characters=None, input_limit
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--model", required=True)
-    parser.add_argument("--stage", choices=("screen", "modern_screen", "modern_expansion", "modern_depth"), default="screen")
+    parser.add_argument("--stage", choices=("screen", "modern_screen", "modern_expansion", "modern_depth", "modern_breadth"), default="screen")
     parser.add_argument("--repeat", type=int, required=True)
     parser.add_argument("--task", type=Path, required=True)
     environment = parser.add_mutually_exclusive_group(required=True)

@@ -29,8 +29,10 @@ def offline_environment(image_uri, work):
             if self.container_id is not None:
                 container_id = self.container_id
                 self.container_id = None
-                subprocess.run([self.config.executable, "stop", "--time", "1", container_id],
-                               capture_output=True, timeout=15, check=True)
+                command = [self.config.executable, "stop", "--time", "1", container_id]
+                stopped = subprocess.run(command, capture_output=True, text=True, timeout=15)
+                if stopped.returncode and f"No such container: {container_id}" not in stopped.stderr:
+                    raise subprocess.CalledProcessError(stopped.returncode, command, stopped.stdout, stopped.stderr)
 
     env = OfflineDockerEnvironment(
         image=image, cwd="/testbed", timeout=60, executable="docker", container_timeout="30m",

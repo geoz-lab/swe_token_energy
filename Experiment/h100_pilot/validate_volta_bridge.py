@@ -9,6 +9,7 @@ from pathlib import Path
 from statistics import median
 
 from compare_devices import SEEDS, identity, read_stage
+from fp16_bridge import GPU_MEMORY_GB
 from summarize import check_call, check_window
 
 MODEL = "Qwen/Qwen2.5-Coder-7B-Instruct"
@@ -29,7 +30,8 @@ def report(directory):
         name = f"bridge-{seed}"
         meta, rows, checked = read_stage(directory, name)
         if (identity(meta) != (MODEL, REVISION) or meta["condition_seed"] != seed
-                or meta["phase"] != "bridge" or meta["gpu_family"] not in {"V100", "H100"}):
+                or meta["phase"] != "bridge" or meta["gpu_family"] not in GPU_MEMORY_GB
+                or meta["gpu_memory_bytes"] < (GPU_MEMORY_GB[meta["gpu_family"]] - 4) * 2**30):
             raise ValueError(f"Unexpected bridge protocol in {directory}")
         if metadata is not None and any(meta[key] != metadata[key] for key in (
                 "gpu_uuid", "gpu_family", "driver", "job_id", "gpu_power_limit_w")):
@@ -42,10 +44,9 @@ def report(directory):
         for row in requests:
             check_call(row)
             cached = (row["usage"].get("prompt_tokens_details") or {}).get("cached_tokens")
-            if cached is not None:
-                if type(cached) is not int or not 0 <= cached <= row["usage"]["prompt_tokens"]:
-                    raise ValueError(f"Invalid prefix-cache count in {directory}")
-                caches.append(cached)
+            if type(cached) is not int or cached != 0:
+                raise ValueError(f"Unexpected prefix reuse in {directory}")
+            caches.append(cached)
         latencies = [row["ttft_s"] for row in requests]
         if sum(latencies) > window["seconds"]:
             raise ValueError(f"Serial TTFT exceeds the metering window in {directory}")

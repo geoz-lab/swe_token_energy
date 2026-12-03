@@ -17,6 +17,9 @@ DATASET_SHA256 = "ed5f15d789156e21222bfcd556c425a39042355c84ae1e8b058abd6a3d7f80
 IMAGE = "python@sha256:5f0cc9bc924d72614831d2b1575de5d7c4114609a0d42ca60dfc2f0abca10dd6"
 ISSUES = ("Python/0", "Python/1")
 ADDITIONAL_ISSUES = ("Python/2", "Python/3")
+BREADTH_ISSUES = ISSUES + ADDITIONAL_ISSUES + tuple(f"Python/{i}" for i in (
+    4, 12, 20, 31, 45, 52, 60, 67, 73, 79, 85, 93, 100, 108, 115, 120, 128, 137, 148, 160,
+))
 
 
 def stage(env, folder, name, text):
@@ -40,7 +43,7 @@ def initialize(env, folder, source):
 
 def check(env, folder, tests):
     stage(env, folder, "official_tests.py", "from solution import *\n" + tests + "\n")
-    return env.execute({"command": "python -I -c 'import sys; sys.path.insert(0,\"/testbed\"); "
+    return env.execute({"command": "python -I -B -c 'import sys; sys.path.insert(0,\"/testbed\"); "
                                    "import official_tests'"},
                        timeout=30)
 
@@ -48,7 +51,7 @@ def check(env, folder, tests):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("dataset", type=Path)
-    parser.add_argument("issue", choices=(*ISSUES, *ADDITIONAL_ISSUES))
+    parser.add_argument("issue", choices=BREADTH_ISSUES)
     parser.add_argument("model", choices=MODERN_MODELS)
     parser.add_argument("credentials_env", type=Path)
     parser.add_argument("output", type=Path)
@@ -80,8 +83,9 @@ def main():
             failed_base = check(env, baseline, task["test"])
             stage(env, baseline, "solution.py", reference)
             passed_reference = check(env, baseline, task["test"])
-        if (failed_base["returncode"] != 1 or "AssertionError" not in failed_base["output"]
-                or passed_reference["returncode"] != 0):
+        trace = failed_base["output"]
+        task_failure = "AssertionError" in trace or 'File "/testbed/solution.py"' in trace
+        if failed_base["returncode"] != 1 or not task_failure or passed_reference["returncode"] != 0:
             raise ValueError("HumanEvalFix clean-base and reference checks failed")
         (baseline / "passed").touch()
 
@@ -93,7 +97,7 @@ def main():
         trajectory = json.loads((work / "trajectory.json").read_text())
         summary = trajectory["messages"][-1]["extra"]
         usage = [json.loads(line) for line in (work / "native-usage.jsonl").read_text().splitlines()]
-        if summary["exit_status"] not in {"Submitted", "LimitsExceeded"} or not usage:
+        if summary["exit_status"] not in {"Submitted", "LimitsExceeded", "TimeExceeded", "RepeatedFormatError"} or not usage:
             raise ValueError("Only complete attempts can be recovered for grading")
         saved = summary["submission"]
         if saved.strip():
