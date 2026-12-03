@@ -1,0 +1,216 @@
+{
+  "boundary": "gross GPU board energy within each model request",
+  "source_job": "54483113",
+  "replay_job": "54504260",
+  "model": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
+  "revision": "b2cff646eb4bb1d68355c01b18ae02e7cf42d120",
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "driver": "550.163.01",
+  "gpu_power_limit_w": 700.0,
+  "vllm_version": "0.23.0",
+  "trace_sha256": "a6e783bb7ca87ec090377f15c7952e328578899e7f6330f5f45a671867e48442",
+  "manifest_sha256": "0cc31bd1243642cff82b0ff9bb72f1b76454b800dba84ee91bb6b381add62cbf",
+  "source_requests": 293,
+  "source_issues": 8,
+  "replay_windows": 1156,
+  "replay_blocks": 2,
+  "paired_cache_windows": 570,
+  "warm_lower_energy_pairs": 453,
+  "median_cold_minus_reused_j": 12.955000042915344,
+  "matched_shape_replay_wh_per_block": 21.499197916620307,
+  "source_request_wh": 20.067023611035612,
+  "source_policy_wh": 34.03456749998861,
+  "archived_scalar_wh": 59.773359024387446,
+  "archived_to_observed_ratio": 2.9786858371719775,
+  "gpu_j_all_replay_windows": 317402.20999872684,
+  "final_coefficients_j": {
+    "archived_scalar": {
+      "nominal_tokens": 0.19849081634256846
+    },
+    "scalar": {
+      "nominal_tokens": 0.07328641342965665
+    },
+    "phase_separated": {
+      "fresh_input": 0.014613939525788246,
+      "reused_input": 0.005148616449184997,
+      "generated": 1.754910379780353
+    },
+    "context_aware": {
+      "intercept": 10.702064090920432,
+      "fresh_input": 0.012758360541829147,
+      "reused_input": 0.0036205734280362425,
+      "generated": 1.5695469331469563,
+      "decode_context_8192": 0.26888922790769815
+    }
+  },
+  "calibration_cross_validation": {
+    "groups": [
+      "astropy/astropy",
+      "pylint-dev/pylint",
+      "pytest-dev/pytest",
+      "scikit-learn/scikit-learn"
+    ],
+    "metrics": {
+      "archived_scalar": {
+        "replay_request_mae_j": 474.67576284971676,
+        "source_attempt_mae_wh": 4.963291926668981,
+        "source_signed_bias": 1.9786858371719778,
+        "source_predicted_wh": 59.77335902438745,
+        "source_attempts": {
+          "astropy__astropy-13033": {
+            "observed_j": 18679.016999840736,
+            "predicted_j": 43431.97401473375
+          },
+          "astropy__astropy-14539": {
+            "observed_j": 3945.698000073433,
+            "predicted_j": 18114.27189942281
+          },
+          "pylint-dev__pylint-4604": {
+            "observed_j": 11626.092000246048,
+            "predicted_j": 44033.40118825174
+          },
+          "pylint-dev__pylint-8898": {
+            "observed_j": 5634.249999642372,
+            "predicted_j": 20883.81425985067
+          },
+          "pytest-dev__pytest-7521": {
+            "observed_j": 6654.702000141144,
+            "predicted_j": 21005.092148635966
+          },
+          "pytest-dev__pytest-7571": {
+            "observed_j": 6821.192999839783,
+            "predicted_j": 13319.924721484402
+          },
+          "scikit-learn__scikit-learn-10844": {
+            "observed_j": 3550.868999838829,
+            "predicted_j": 8961.661867050623
+          },
+          "scikit-learn__scikit-learn-25747": {
+            "observed_j": 15329.464000105858,
+            "predicted_j": 45433.95238836489
+          }
+        }
+      },
+      "scalar": {
+        "replay_request_mae_j": 145.60228020706913,
+        "source_attempt_mae_wh": 0.6813423022821438,
+        "source_signed_bias": 0.10589870846099647,
+        "source_predicted_wh": 22.192095494100606,
+        "source_attempts": {
+          "astropy__astropy-13033": {
+            "observed_j": 18679.016999840736,
+            "predicted_j": 14937.346955726123
+          },
+          "astropy__astropy-14539": {
+            "observed_j": 3945.698000073433,
+            "predicted_j": 6229.953170451056
+          },
+          "pylint-dev__pylint-4604": {
+            "observed_j": 11626.092000246048,
+            "predicted_j": 17870.657911142964
+          },
+          "pylint-dev__pylint-8898": {
+            "observed_j": 5634.249999642372,
+            "predicted_j": 8475.554702715388
+          },
+          "pytest-dev__pytest-7521": {
+            "observed_j": 6654.702000141144,
+            "predicted_j": 7654.737196806894
+          },
+          "pytest-dev__pytest-7571": {
+            "observed_j": 6821.192999839783,
+            "predicted_j": 4854.08597604441
+          },
+          "scikit-learn__scikit-learn-10844": {
+            "observed_j": 3550.868999838829,
+            "predicted_j": 3273.446304402933
+          },
+          "scikit-learn__scikit-learn-25747": {
+            "observed_j": 15329.464000105858,
+            "predicted_j": 16595.761561472413
+          }
+        }
+      },
+      "phase_separated": {
+        "replay_request_mae_j": 16.938847537246165,
+        "source_attempt_mae_wh": 0.15963355644423297,
+        "source_signed_bias": 0.06364015293486552,
+        "source_predicted_wh": 21.344092062589475,
+        "source_attempts": {
+          "astropy__astropy-13033": {
+            "observed_j": 18679.016999840736,
+            "predicted_j": 18744.1235521769
+          },
+          "astropy__astropy-14539": {
+            "observed_j": 3945.698000073433,
+            "predicted_j": 4365.653675708343
+          },
+          "pylint-dev__pylint-4604": {
+            "observed_j": 11626.092000246048,
+            "predicted_j": 12076.98964331068
+          },
+          "pylint-dev__pylint-8898": {
+            "observed_j": 5634.249999642372,
+            "predicted_j": 6438.951455349971
+          },
+          "pytest-dev__pytest-7521": {
+            "observed_j": 6654.702000141144,
+            "predicted_j": 7512.109562161351
+          },
+          "pytest-dev__pytest-7571": {
+            "observed_j": 6821.192999839783,
+            "predicted_j": 7722.173843248304
+          },
+          "scikit-learn__scikit-learn-10844": {
+            "observed_j": 3550.868999838829,
+            "predicted_j": 3872.9807754855924
+          },
+          "scikit-learn__scikit-learn-25747": {
+            "observed_j": 15329.464000105858,
+            "predicted_j": 16105.748917880968
+          }
+        }
+      },
+      "context_aware": {
+        "replay_request_mae_j": 16.093757963729992,
+        "source_attempt_mae_wh": 0.15451292250471038,
+        "source_signed_bias": 0.06159874050070403,
+        "source_predicted_wh": 21.303126991073295,
+        "source_attempts": {
+          "astropy__astropy-13033": {
+            "observed_j": 18679.016999840736,
+            "predicted_j": 18860.98373100249
+          },
+          "astropy__astropy-14539": {
+            "observed_j": 3945.698000073433,
+            "predicted_j": 4365.565521030602
+          },
+          "pylint-dev__pylint-4604": {
+            "observed_j": 11626.092000246048,
+            "predicted_j": 12129.571954239065
+          },
+          "pylint-dev__pylint-8898": {
+            "observed_j": 5634.249999642372,
+            "predicted_j": 6383.732770292731
+          },
+          "pytest-dev__pytest-7521": {
+            "observed_j": 6654.702000141144,
+            "predicted_j": 7393.348503667916
+          },
+          "pytest-dev__pytest-7571": {
+            "observed_j": 6821.192999839783,
+            "predicted_j": 7525.9041764523245
+          },
+          "scikit-learn__scikit-learn-10844": {
+            "observed_j": 3550.868999838829,
+            "predicted_j": 3793.884666734868
+          },
+          "scikit-learn__scikit-learn-25747": {
+            "observed_j": 15329.464000105858,
+            "predicted_j": 16238.265844443866
+          }
+        }
+      }
+    }
+  }
+}

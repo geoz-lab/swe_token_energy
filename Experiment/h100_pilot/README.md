@@ -69,6 +69,32 @@ python validate_serving_run.py /absolute/path/to/completed-attempt \
 
 ## Refreshing results
 
+### Trace-shaped H100 calibration
+
+`trace_replay.py manifest` builds the design from the metered requests in the
+eight registered calibration issues. The manifest contains public issue IDs,
+repository groups, and observed prompt, reused-prefix, and generation counts.
+Use `sherlock.sbatch trace-replay` with its absolute path and the pinned Qwen3-Coder
+profile. Each of two randomized blocks runs every shape cold. For the shapes
+that originally reused a prefix, the block also verifies the exact reused-prefix
+length in a separate measured request. Priming occurs outside the request meter
+window. Synthetic token IDs and forced output lengths give a controlled shape
+replay.
+
+```bash
+python trace_replay.py manifest /absolute/path/to/calibration/meter > trace-manifest.json
+uv run fit_trace_replay.py /absolute/path/to/completed-replay /absolute/path/to/calibration/meter
+```
+
+The fit compares a nominal-token scalar, a fresh/reused/generated-token model,
+and a model with an intercept and a decode-by-context term. The archived scalar
+is a fixed reference. Each calibration fold excludes exactly one source
+repository and all of its replay variants. After reviewing the calibration,
+freeze the saved full-replay coefficients and use them to predict GPU request
+energy in the disjoint repository cohort.
+
+### Original task-level fitting protocol
+
 After grading, merge one `attempt.jsonl` row per registered assignment with the external outcome (`accepted`, `rejected`, `empty_patch`, `agent_timeout`, or `budget_stop`) and retain the raw logs separately. Use the `token-energy-exp2` interpreter with NumPy to run:
 
 ```bash

@@ -9,7 +9,7 @@
 set -euo pipefail
 
 here="$(cd "${SLURM_SUBMIT_DIR:?submit from the pilot directory}" && pwd)"
-phase="${1:?usage: sbatch ... sherlock.sbatch telemetry|bridge|replay|model-smoke|compare|attempt|file-attempts|calibration}"
+phase="${1:?usage: sbatch ... sherlock.sbatch telemetry|bridge|replay|model-smoke|compare|attempt|file-attempts|calibration|trace-replay}"
 conda_base="${CONDA_BASE:-${GROUP_HOME:?}/${USER:?}/miniconda3}"
 python="$conda_base/envs/token-energy-exp2/bin/python"
 run_dir="${PILOT_RUN_ROOT:-${SCRATCH:?}/token_experiment/runs}/$SLURM_JOB_ID"
@@ -34,7 +34,7 @@ case "$phase" in
     "$python" "$here/pilot.py" telemetry "$run_dir/measurements.jsonl" --gpu "$gpu" --blocks 5 --seconds 60
     "$python" "$here/summarize.py" "$run_dir/measurements.jsonl" "$run_dir/summary.json"
     ;;
-  bridge|replay|model-smoke|compare|attempt|file-attempts|calibration)
+  bridge|replay|model-smoke|compare|attempt|file-attempts|calibration|trace-replay)
     source "$here/versions.env"
     export VLLM_SIF="$assets/vllm-v0.23.0.sif"
     expected="$(printf '%s\n' "$PILOT_VLLM_IMAGE" "$PILOT_MODEL_REVISION")"
@@ -65,7 +65,13 @@ case "$phase" in
       sleep 5
     done
     curl -fsS "http://127.0.0.1:$port/health" >/dev/null
-    if [[ "$phase" == calibration ]]; then
+    if [[ "$phase" == trace-replay ]]; then
+      [[ "$gpu" == H100 && "${PILOT_PROFILE:-large}" == large ]]
+      manifest="${2:?pass the absolute trace-shape manifest path}"
+      cp "$manifest" "$run_dir/trace-manifest.json"
+      "$python" "$here/trace_replay.py" run "$run_dir/trace-manifest.json" \
+        "$run_dir/trace-replay.jsonl" --port "$port" --model "$PILOT_MODEL"
+    elif [[ "$phase" == calibration ]]; then
       [[ "$gpu" == H100 && "${PILOT_PROFILE:-large}" == large ]]
       token_file="${2:?pass the private calibration session token file}"
       meter_port="${3:?pass the calibration meter port}"
