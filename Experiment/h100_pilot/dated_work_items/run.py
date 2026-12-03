@@ -130,6 +130,7 @@ def main():
     parser.add_argument('--model', choices=MODELS | MODERN_MODELS)
     parser.add_argument('--credentials', type=Path)
     parser.add_argument('--baseline', type=Path)
+    parser.add_argument('--native-tools', action='store_true')
     args=parser.parse_args()
     folder,work=args.case.resolve(),args.output.resolve()
     case=json.loads((folder/'case.json').read_text())
@@ -155,8 +156,13 @@ def main():
                 data={'problem_statement':(folder/'prompt.txt').read_text()}
                 with offline_environment(IMAGE,work) as env:
                     initialize(env,folder,case,args.wheelhouse)
-                    result=run_agent(env,endpoint,data,work,context_characters=24_000,input_limit=INPUT_LIMIT,
-                                     output_limit=OUTPUT_LIMIT,call_limit=CALL_LIMIT,wall_limit=WALL_LIMIT)
+                    limits = dict(context_characters=24_000, input_limit=INPUT_LIMIT,
+                                  output_limit=OUTPUT_LIMIT, call_limit=CALL_LIMIT, wall_limit=WALL_LIMIT)
+                    if args.native_tools:
+                        from native_tools import run_native
+                        result = run_native(env, endpoint, data['problem_statement'], work, **limits)
+                    else:
+                        result = run_agent(env, endpoint, data, work, **limits)
                 patch=work/'prediction.patch'
                 result['grade']='no_submission'
                 if patch.is_file():

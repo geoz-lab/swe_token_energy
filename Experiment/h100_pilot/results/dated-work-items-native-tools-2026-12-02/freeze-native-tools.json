@@ -1,0 +1,103 @@
+{
+  "policy": "native-shell-v2",
+  "models": [
+    "gpt-6.2-sol",
+    "claude-fable-5-2",
+    "gemini-4-neon"
+  ],
+  "cases": {
+    "astropy__astrowidgets-244": {
+      "case.json": "1a87a349c25a91bf40e7fd7d3d205fe49d02e138c23f65990d9e15aea8e841d3",
+      "prompt.txt": "6ec29d73b1458267a81221e46e7b84bcc22560faadb31be765fbc728ac817345",
+      "reference.patch": "8c768d022c5da5dee859598428704c70ee1fd115fddc5a94375972cc92b43f19",
+      "tests.patch": "7ee31fce58e1a0b9fe2d1044cea29a24d487dc662a63416bc32a2449d832ac96",
+      "base.tar.gz": "5f63bff0031275a3ffd48676844c07872091c71de901f96d7ad23c5fe5ad6a8b"
+    },
+    "embeddedos-org__eDB-245": {
+      "case.json": "b8cb50222cf12a5a2468a467ee12cf1f98178ccc5debc93f5ad91d8a8c7fb5b3",
+      "prompt.txt": "893be2797c40980a434b6e23b4e3d56dfd4be9ff27f71632cdc68498df7144ca",
+      "reference.patch": "59cf65e04eb6eb41775dd3d862b32749a264e54554d4cb50c0e870f8f0786875",
+      "tests.patch": "6a411edfb2a8a421b088942570499741843fe321622e8026d2cb5b7fa69f3aba",
+      "base.tar.gz": "ecd85ef685b36a0bb3b2059e3fc01241d5a50536fbce56f02cdeb55184959364"
+    },
+    "embeddedos-org__eDB-259": {
+      "case.json": "08983c75f8a473e27931d3a08ce55cf29e5cf928ecfcac757a4b4802b08b3d63",
+      "prompt.txt": "2997a98b99bcc287556843a2662d032c7af5bab44e0dcb31160d00072a593894",
+      "reference.patch": "f84994ef9558be71599cf61a08dd4a5da033464ccd462775862ca8873ad217f1",
+      "tests.patch": "04af19c272a0d389b46964f2369cd9e9a28ffdc52a48d9504b870b8c9dfde933",
+      "base.tar.gz": "518edcc43d9ddfe4fc4ca0016c65f3117056e13c7e9361c03725f421cfe19e2a"
+    },
+    "embeddedos-org__eDB-277": {
+      "case.json": "51cd45c248933326fb6d4723870135ac1d2f217126bd67669d95b976a660c9f9",
+      "prompt.txt": "417936ab9f2ee9e4c1ecd8f11b37ed69a5b06e69c293bfba3b0e04635c9d0913",
+      "reference.patch": "470c64a2e5d249946846ea6a641543fee4395be2ac5a2c0786473544f5b1c32f",
+      "tests.patch": "0612b3d2a69ac8082780d4d72dbc843bd29040318357dd1ec97230cb3ca944a7",
+      "base.tar.gz": "40587896f38bc979f33c3abe35a8485f17a9ca9a770c15feeafdaecf22c4fd50"
+    },
+    "embeddedos-org__eDB-292": {
+      "case.json": "c95a48e7eebb98e351251471d2cae5c0c12893aeb73bacc4b3032f7bad7e466b",
+      "prompt.txt": "fa3fedcc80ef2bf7a60c4855d2407b23682302689e60dd2018169fb4383cd6d3",
+      "reference.patch": "e2f6e4c3d12a132371587540801b58fd1007e5989d76a349dd1b0d10535249bd",
+      "tests.patch": "3bc4af2d51ec4bb54445729eb6da0ac8119e7297d642f247ce71316437e080e3",
+      "base.tar.gz": "3c6dfd46f2560ca4b838f89ebe76d25df5faf4e063ecc544d0f1a92529aa3cc4"
+    },
+    "pytest-dev__pytest-15433": {
+      "case.json": "5514ac88ee6588b40a455d1947c2a83e45a94e5a6fa3d7638c5b71686a9c0506",
+      "prompt.txt": "50dbc6bfca0ae147e7a550670204095a61f3ff24e8d36fec5e0abb61c3590516",
+      "reference.patch": "8a199217b83386b12624bb5b74065f719322ff2397d1f9e5445dd88af1ef71a7",
+      "tests.patch": "82d21ab5686f56639f1995b005ac0a3b8ce0182c136c7d89a42c4be2e956a406",
+      "base.tar.gz": "9da36fce788d9470e8d61d2a46c754181aff3044c039090710ba839ea494f775"
+    },
+    "pytest-dev__pytest-15468": {
+      "case.json": "d90cec2ef960a5a5869860ad08a7a98f148f8460902b303cc1556f50cb919fdf",
+      "prompt.txt": "2312b1d3824c3a7e34c2f7544c325d321b2cf474f575e40d4a8ca8e8158ca48a",
+      "reference.patch": "ada5863e970db677148e459a34306b886c56f7016db85f1c1610d7259babfd55",
+      "tests.patch": "cb718378d29b6c42679af19fdecd6f2ce0b58a46c75b67a22a0889eaf453dad5",
+      "base.tar.gz": "f4eba83cdb5b6b4e352d5469b8ab351c5417d3e457cf449e1cf89be000c38e16"
+    },
+    "sympy__sympy-31371": {
+      "case.json": "13598c73d01f87bdde679060e41d82b1348f75cd4c3ebc85da0b21f7e567e0ff",
+      "prompt.txt": "36561f9223dd4e0cf3799d8129d962b99ef96815bd742b97d25d5649f7ece7bd",
+      "reference.patch": "ac64827951b949f21db4b19d31538da00ceab4c83db57c6506aadc933b389358",
+      "tests.patch": "87466bb36ee8abba9509dd584a20ef4cdfa1596b9d0753512faf8091c793f7b0",
+      "base.tar.gz": "6aeb37d6bbb3f9b660699d23a3f3d2c75a3148b9a48f2c95a0a6dd9dc76a49d5"
+    },
+    "sympy__sympy-31481": {
+      "case.json": "1a5e9083cd78982769d339091b6c29f47c298fa9bbe7bf92393ef3b5d761ab78",
+      "prompt.txt": "62a5fc91caf174e4fa9993c5b6be26cfb21da8315296a41afd706a702ecbcec2",
+      "reference.patch": "f21cea884954f8419cccf472602d7361b267d542a722036ebfdbe01b75ce4e88",
+      "tests.patch": "fbdf1c2aee28c1209c2ab4dd3be1c6191b1a9066114db91e8a68360c3cc31b1c",
+      "base.tar.gz": "9979e3005bd82debc34880a9898c0f7028d25b799cd12b2eef2d826371acb565"
+    },
+    "takuizum__flexpydcm-15": {
+      "case.json": "c029d3ee3b54c0c9cd1360053fedaaae341a012004f286adfd1031da32051fa4",
+      "prompt.txt": "b426e4f2eff75abc3c1dfcdc43768ffaa08e80554ef88dfd6fda4aa29b6a5782",
+      "reference.patch": "25f82d32dfe518d64cc30c8309fd2d561b9475cc655907479012eaf2bb43b963",
+      "tests.patch": "a09ca99151c66087fa271ecec072f1768e3ffafe9db0ba85f7d18e8b3d525c81",
+      "base.tar.gz": "32b8a63b55ed63de69556db952729e48ac7cd60eb188742de937de527648f496"
+    },
+    "python-attrs__attrs-1675": {
+      "case.json": "a6f135aea274ec09f9fceeb1ef8c70d14665030857a47e5a097b464e0afeebae",
+      "prompt.txt": "30e18fac09e1e1ec132b04bdf9b0e828c1a619eb53aec84c5b46ab4f10c131fd",
+      "reference.patch": "b62d5df2ee0b9e8b0285469601e2883cc64de80189e3a5cde92cd7ce58a20b41",
+      "tests.patch": "3ca2f498c36afb027654c2365709232015af9e0be58be72e82a3f650006ada73",
+      "base.tar.gz": "b9bb6253055fb68e120b0ee57924b50274efb96929224f231ba3e239cf543ede"
+    }
+  },
+  "frozen_utc": "2026-12-03T07:18:31.753765+00:00",
+  "code_sha256": {
+    "run.py": "007c2bf0880e54844beeb218db39e16f52f14333bf3c566a739e7237616b9030",
+    "native_tools.py": "6bac67d96840d1322070adf9d91687fc075d132ac6c001304d11c1e93b9d1075",
+    "commercial_endpoints.py": "fa34ec0044f999385f8f376ceecdfd0fa699e638403bd1d70ea2c50b1de093c4"
+  },
+  "limits": {
+    "input": 140000,
+    "generated": 16000,
+    "per_call_input": 32000,
+    "per_call_generated": 4096,
+    "calls": 25,
+    "wall_seconds": 480,
+    "history_characters": 24000,
+    "observation_characters": 8000
+  }
+}

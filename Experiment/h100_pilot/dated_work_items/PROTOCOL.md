@@ -71,3 +71,24 @@ image is defined in `function_repair.py` and executes with no network.
 Use `run.py --help` for offline baseline and API dispatch arguments.
 Supply provider credentials locally through `--credentials`. An API
 rerun can use a different endpoint revision and produce a different answer.
+
+## Native shell rerun
+
+The rerun uses `--native-tools` with the same eleven coding cases, Docker
+fixtures, grader, reasoning setting, and run limits. The native policy is
+`native-shell-v2`. It provides a declared `run_shell` function on each
+endpoint. It returns associated function results and retains signed model
+metadata during an active exchange. It bounds shell output to 8,000
+characters and restarts the exchange from a compact plain-text transcript
+when the visible history cap is exceeded. The final smoke tests verified
+shell feedback, compaction, and a correct patch submission on all three
+endpoints. The archived development receipts include the initial
+transport and history-compaction failures, which contribute only to
+resource accounting.
+
+Refusals end a run. An unusable provider response retains partial usage and
+is marked incomplete. Each accepted patch is graded again in a clean
+container. The ordered first and second runs support a pairwise descriptive
+comparison. The interface, instructions, and history representation change
+together. Monte Carlo draws use a single named policy and preserve the
+observed input, generated, and acceptance tuple.

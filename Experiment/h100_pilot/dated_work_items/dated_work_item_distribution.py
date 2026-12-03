@@ -18,7 +18,7 @@ MODEL_LABELS = {"gpt-6.2-sol": "GPT-6.2 Sol", "claude-fable-5-2": "Claude Fable 
                 "gemini-4-neon": "Gemini 4 Neon"}
 RELEASE_DATES = {"gpt-6.2-sol": "2026-11-17", "claude-fable-5-2": "2026-11-09",
                  "gemini-4-neon": "2026-11-18"}
-OK_STATES = {"Submitted", "LimitsExceeded", "TimeExceeded", "RepeatedFormatError"}
+OK_STATES = {"Submitted", "LimitsExceeded", "TimeExceeded", "RepeatedFormatError", "ProviderRefusal"}
 CAPPED = {"max_tokens", "MAX_TOKENS"}
 
 
@@ -54,9 +54,9 @@ def usage(path, model):
     return receipts
 
 
-def attempt(root, case, model, ratings):
+def attempt(root, case, model, ratings, *, run_directory="runs"):
     task = case["id"]
-    folder = root / "runs" / f"{task}---{model}"
+    folder = root / run_directory / f"{task}---{model}"
     summary = load(folder / "summary.json")
     if (task, model, case["category"], case["mode"]) != (
             summary["id"], summary["model"], summary["category"], summary["mode"]):
@@ -78,9 +78,20 @@ def attempt(root, case, model, ratings):
         if outcome == "accepted" and (summary.get("test_exit") != 0 or not (folder / "grade/candidate.log").is_file()):
             raise ValueError(f"Missing passing test record in {folder}")
         reason = reason or summary.get("outcome_detail", "")
-        if outcome == "no_submission" and receipts and receipts[-1]["finish_reason"] == "refusal":
+        if outcome == "test_failure" and summary.get("policy"):
+            log = (folder / "grade/candidate.log").read_text().splitlines()
+            failed_checks = [line.strip() for line in log
+                             if line.startswith(("FAILED ", "ERROR ")) or ": error:" in line]
+            reason = " | ".join(failed_checks[:3])[:400] or f"Candidate checks exited {summary.get('test_exit')}"
+            if summary.get("test_exit") == -1:
+                complete, outcome, reason = False, "grader_execution_failure", "Candidate check did not return a usable exit status"
+        if outcome == "scope_violation" and summary.get("policy"):
+            outside = sorted(set(summary["paths"]) - set(case["allowed_paths"]))
+            reason = "Paths outside the grading scope: " + ", ".join(outside)
+        if outcome == "no_submission" and (state == "ProviderRefusal"
+                                            or receipts and receipts[-1]["finish_reason"] == "refusal"):
             outcome, reason = "provider_refusal", "Endpoint returned a refusal on its final call"
-        elif outcome == "no_submission" and state == "RepeatedFormatError":
+        elif outcome == "no_submission" and state == "RepeatedFormatError" and not summary.get("policy"):
             errors = load(folder / "format-errors.json")
             reason = ("Repeated command-format errors. "
                       f"Zero actions in {errors['zero_actions']} responses. "

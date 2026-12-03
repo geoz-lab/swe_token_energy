@@ -53,6 +53,9 @@ class GeminiEndpoint:
 
     def generate(self, payload):
         result = post_json(self.url + ":generateContent", self.headers, payload, timeout=self.generation_timeout)
+        return self.decode(result)
+
+    def decode(self, result):
         usage = result["usageMetadata"]
         candidate = (result.get("candidates") or [{}])[0]
         text = "".join(part.get("text", "") for part in candidate.get("content", {}).get("parts", [])
@@ -80,6 +83,9 @@ class OpenAIEndpoint:
 
     def generate(self, payload):
         result = post_json(self.url, self.headers, payload)
+        return self.decode(result)
+
+    def decode(self, result):
         usage = result["usage"]
         text = "".join(part["text"] for item in result.get("output", [])
                        if item["type"] == "message" for part in item["content"] if part["type"] == "output_text")
@@ -110,6 +116,9 @@ class AnthropicEndpoint:
 
     def generate(self, payload):
         result = post_json(self.url, self.headers, payload, timeout=self.generation_timeout)
+        return self.decode(result)
+
+    def decode(self, result):
         usage = result["usage"]
         text = "".join(part["text"] for part in result["content"] if part["type"] == "text")
         reused = usage.get("cache_read_input_tokens")
