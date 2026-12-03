@@ -50,6 +50,7 @@ MODERN_MODELS = {
 }
 MODERN_ISSUES = ("pytest-dev__pytest-7521", "pytest-dev__pytest-7571")
 ADDITIONAL_MODERN_ISSUES = ("astropy__astropy-13033", "scikit-learn__scikit-learn-10844")
+DEPTH_REPEATS = range(3, 15)
 
 
 def assignments():
@@ -60,6 +61,7 @@ def assignments():
         ("follow_up", FOLLOW_UP, FULLER_COMPARISON, MODELS, REPEATS),
         ("modern_screen", MODERN_ISSUES, MODERN_MODELS, MODERN_MODELS, REPEATS),
         ("modern_expansion", ADDITIONAL_MODERN_ISSUES, MODERN_MODELS, MODERN_MODELS, (1,)),
+        ("modern_depth", MODERN_ISSUES + ADDITIONAL_MODERN_ISSUES, MODERN_MODELS, MODERN_MODELS, DEPTH_REPEATS),
     ):
         for issue in issues:
             task = task_rows[issue]

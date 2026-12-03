@@ -259,3 +259,37 @@ buggy function and docstring. The clean base and reference are checked
 against the published tests before a fresh container grades the submission.
 The screen measures endpoint-native counts and patch grades. Use
 `validate_modern_screen.py` to rerun the pairing and accounting checks.
+
+### Expanded generation-call depth
+
+Use `repeat_panel.py` with the pinned HumanEvalPack Python parquet,
+SWE-bench Verified data, the visible task JSONs, the archived attempt CSV,
+the provider credentials file, and a new output directory. The plan starts
+with one four-task wave per endpoint and suite, then repeats balanced waves
+to meet 50 additional verified generation responses per endpoint and
+cumulative floors of 101 for HumanEvalFix and 31 for SWE-bench Verified.
+Use `summarize_call_depth.py` to reproduce the combined attempt CSV, summary
+JSON, and LaTeX table from the Analysis ZIP. The summary distinguishes
+complete attempts with verified grades from the recorded provider responses in
+incomplete attempts. It also gives the fixed wave separately from subsequent
+repetitions. The December 3 study added 1,580 verified calls across 221 complete
+attempts, and all 14 endpoint configurations reached the three floors.
+
+### V100 compatibility bridge
+
+Use `volta_bridge.sbatch` from a directory containing `fp16_bridge.py`,
+`pilot.py`, and `summarize.py`. The Volta bridge uses the group's
+installed CUDA-enabled `qwen` environment and pinned Qwen2.5-Coder-7B-Instruct
+weights. It checks FP16 execution on the allocated device. The V100 32 GB
+and H100 control use FP16 Transformers 4.52.3, eager attention, and 512-token
+prefill chunks. A fresh KV cache is started for each request. Each device
+runs three serial 32-request blocks with 8,192 input and 1,024 generated
+tokens. The work records NVML energy and first generated-token latency for
+each block. Report this as a separate configuration from the BF16 vLLM panel.
+
+The original jobs, 54525690 and 54525691, used vLLM 0.8.5.post1. The installed
+XFormers package had no CUDA kernels, so the FP16 Transformers jobs replaced
+that configuration. The new V100 job is 54526700 and the H100 control is
+54526701. Use `validate_volta_bridge.py` against the two output directories
+after the runs complete to reconcile counter windows, token shapes, and
+software. Retain the allocation logs for the resource ledger.

@@ -13,8 +13,9 @@ def post_json(url, headers, payload, *, timeout=55):
             return json.load(response)
     except HTTPError as err:
         raise RuntimeError(f"{url} returned HTTP {err.code}") from None
-    except (URLError, TimeoutError, ValueError):
-        raise RuntimeError(f"{url} did not return a usable response") from None
+    except (URLError, TimeoutError, ValueError) as err:
+        cause = err.reason if isinstance(err, URLError) and isinstance(err.reason, BaseException) else err
+        raise RuntimeError(f"{url} did not return a usable response ({type(cause).__name__})") from None
 
 
 def native_counts(input_tokens, output_tokens, cache_read, cache_write, thinking, visible=None):

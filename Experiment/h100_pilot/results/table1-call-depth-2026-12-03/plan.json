@@ -1,0 +1,105 @@
+{
+  "created_utc": "2026-12-03T08:21:15.199118+00:00",
+  "targets_expanded": {
+    "HumanEvalFix": 101,
+    "SWE-bench Verified": 31
+  },
+  "new_target_per_model": 50,
+  "matched_core_waves_per_suite": 1,
+  "max_waves_per_suite": 12,
+  "suites": {
+    "HumanEvalFix": [
+      "Python/0",
+      "Python/1",
+      "Python/2",
+      "Python/3"
+    ],
+    "SWE-bench Verified": [
+      "pytest-dev__pytest-7521",
+      "pytest-dev__pytest-7571",
+      "astropy__astropy-13033",
+      "scikit-learn__scikit-learn-10844"
+    ]
+  },
+  "models": [
+    "gpt-6.2-astra",
+    "gpt-6.2-sol",
+    "gpt-6-astra",
+    "gpt-6-sol",
+    "gpt-5.6-sol",
+    "gpt-5.4",
+    "claude-opus-5-5",
+    "claude-sonnet-5-5",
+    "claude-opus-4-8",
+    "gemini-4-carbon",
+    "gemini-4-neon",
+    "gemini-4-hydrogen",
+    "gemini-3.6-flash",
+    "gemini-3.1-pro-preview"
+  ],
+  "visible_task_sha256": {
+    "pytest-dev__pytest-7521": "ab43a418545a6f26145c024e3c415eab24fadb5997a76956503de0b9d21ffbd6",
+    "pytest-dev__pytest-7571": "585e9d436177a9cfb41996eb206f80d902897f8b66f618daf4c2b82b8b289bd7",
+    "astropy__astropy-13033": "f583c0becb1568e68db3215eeaa2c03e3c84f526a9e94ae22c3807a59bad774b",
+    "scikit-learn__scikit-learn-10844": "87319975da08c2275ef6407ad83836d477c972eba1128fe180ae9c9f99157593"
+  },
+  "historical_attempts_sha256": "72eb3acd73a442e2f1730abf9790491d3a6126c0d22bb0315a6dbdeae82918e4",
+  "historical_calls": {
+    "gpt-6.2-astra": {
+      "HumanEvalFix": 33,
+      "SWE-bench Verified": 54
+    },
+    "gpt-6.2-sol": {
+      "HumanEvalFix": 45,
+      "SWE-bench Verified": 62
+    },
+    "gpt-6-astra": {
+      "HumanEvalFix": 40,
+      "SWE-bench Verified": 37
+    },
+    "gpt-6-sol": {
+      "HumanEvalFix": 47,
+      "SWE-bench Verified": 25
+    },
+    "gpt-5.6-sol": {
+      "HumanEvalFix": 73,
+      "SWE-bench Verified": 115
+    },
+    "gpt-5.4": {
+      "HumanEvalFix": 64,
+      "SWE-bench Verified": 53
+    },
+    "claude-opus-5-5": {
+      "HumanEvalFix": 18,
+      "SWE-bench Verified": 33
+    },
+    "claude-sonnet-5-5": {
+      "HumanEvalFix": 18,
+      "SWE-bench Verified": 40
+    },
+    "claude-opus-4-8": {
+      "HumanEvalFix": 25,
+      "SWE-bench Verified": 47
+    },
+    "gemini-4-carbon": {
+      "HumanEvalFix": 44,
+      "SWE-bench Verified": 63
+    },
+    "gemini-4-neon": {
+      "HumanEvalFix": 49,
+      "SWE-bench Verified": 33
+    },
+    "gemini-4-hydrogen": {
+      "HumanEvalFix": 41,
+      "SWE-bench Verified": 25
+    },
+    "gemini-3.6-flash": {
+      "HumanEvalFix": 117,
+      "SWE-bench Verified": 231
+    },
+    "gemini-3.1-pro-preview": {
+      "HumanEvalFix": 39,
+      "SWE-bench Verified": 138
+    }
+  }
+}

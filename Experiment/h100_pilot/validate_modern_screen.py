@@ -23,7 +23,29 @@ def raw_json(path):
     return json.loads(path.read_text(encoding="utf-8"))
 
 
-def read_attempt(root, model, issue, benchmark, repeat=1):
+def check_native_receipt(row, model, index, label):
+    native = row["native_usage"]
+    provider = MODERN_MODELS[model][0]
+    if provider == "Gemini":
+        input_tokens = native["promptTokenCount"]
+        generated = native["totalTokenCount"] - input_tokens
+    elif provider == "Anthropic":
+        input_tokens = native["input_tokens"] + sum(native.get(key) or 0 for key in
+                                                   ("cache_read_input_tokens", "cache_creation_input_tokens"))
+        generated = native["output_tokens"]
+    else:
+        input_tokens, generated = native["input_tokens"], native["output_tokens"]
+        if input_tokens + generated != native["total_tokens"]:
+            raise ValueError(f"OpenAI total did not reconcile for {label}")
+    version = row["returned_model"]
+    if (row["request"] != index or row["requested_model"] != model or input_tokens != row["input_tokens"]
+            or generated != row["generated_tokens"] or type(input_tokens) is not int or input_tokens <= 0
+            or type(generated) is not int or generated < 0
+            or not isinstance(version, str) or not (version == model or version.startswith(model + "-"))):
+        raise ValueError(f"Native usage or model identity mismatch for {label}, request {index}")
+
+
+def read_attempt(root, model, issue, benchmark, repeat=1, *, registered_stage=None):
     function_task = benchmark == "HumanEvalFix"
     name = f"humaneval-{issue.rsplit('/', 1)[-1]}" if function_task else issue
     attempt = root / f"{model}-{name}"
@@ -40,7 +62,7 @@ def read_attempt(root, model, issue, benchmark, repeat=1):
     if not function_task and summary["repeat"] != repeat:
         raise ValueError(f"Registered repetition mismatch for {attempt.name}")
     if not function_task:
-        stage = "modern_expansion" if issue in ADDITIONAL_MODERN_ISSUES else "modern_screen"
+        stage = registered_stage or ("modern_expansion" if issue in ADDITIONAL_MODERN_ISSUES else "modern_screen")
         if summary["stage"] != stage:
             raise ValueError(f"Registered stage mismatch for {attempt.name}")
     if summary["harness_status"] not in {"Submitted", "LimitsExceeded", "TimeExceeded", "RepeatedFormatError"}:
@@ -51,22 +73,7 @@ def read_attempt(root, model, issue, benchmark, repeat=1):
     if not (len(versions) == 1 and 0 < len(requests) == summary["calls"] <= 40):
         raise ValueError(f"Missing requests or changing model identity for {attempt.name}")
     for index, row in enumerate(requests, 1):
-        native = row["native_usage"]
-        provider = MODERN_MODELS[model][0]
-        if provider == "Gemini":
-            input_tokens = native["promptTokenCount"]
-            generated = native["totalTokenCount"] - input_tokens
-        elif provider == "Anthropic":
-            input_tokens = native["input_tokens"] + sum(native.get(key) or 0 for key in
-                                                       ("cache_read_input_tokens", "cache_creation_input_tokens"))
-            generated = native["output_tokens"]
-        else:
-            input_tokens, generated = native["input_tokens"], native["output_tokens"]
-            if input_tokens + generated != native["total_tokens"]:
-                raise ValueError(f"OpenAI total did not reconcile for {attempt.name}")
-        if (row["request"] != index or row["requested_model"] != model or input_tokens != row["input_tokens"]
-                or generated != row["generated_tokens"]):
-            raise ValueError(f"Native usage mismatch for {attempt.name}, request {index}")
+        check_native_receipt(row, model, index, attempt.name)
     for field in ("input_tokens", "generated_tokens"):
         if summary[field] != sum(row[field] for row in requests):
             raise ValueError(f"Inconsistent attempt totals for {attempt.name}")
