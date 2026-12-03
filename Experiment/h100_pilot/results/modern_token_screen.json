@@ -1,0 +1,245 @@
+{
+  "attempts": [
+    {
+      "benchmark": "SWE-bench Verified",
+      "issue": "pytest-dev__pytest-7521",
+      "model": "gpt-5.6-sol",
+      "returned_model": "gpt-5.6-sol",
+      "grade": "accepted",
+      "policy_status": "Submitted",
+      "calls": 12,
+      "input_tokens": 54906,
+      "generated_tokens": 3490,
+      "native_usage_sha256": "984109ddb672c10a58146f64c89d0437aaf37d9691333166425ccc3895c42ff2"
+    },
+    {
+      "benchmark": "SWE-bench Verified",
+      "issue": "pytest-dev__pytest-7571",
+      "model": "gpt-5.6-sol",
+      "returned_model": "gpt-5.6-sol",
+      "grade": "accepted",
+      "policy_status": "Submitted",
+      "calls": 25,
+      "input_tokens": 97384,
+      "generated_tokens": 9262,
+      "native_usage_sha256": "67830bc7cb1ce6403e096a32ebf8974786c7e9865e2443ea01a966f8ed73d539"
+    },
+    {
+      "benchmark": "SWE-bench Verified",
+      "issue": "pytest-dev__pytest-7521",
+      "model": "claude-opus-5-5",
+      "returned_model": "claude-opus-5-5",
+      "grade": "accepted",
+      "policy_status": "Submitted",
+      "calls": 5,
+      "input_tokens": 21908,
+      "generated_tokens": 828,
+      "native_usage_sha256": "1f95842500ff0a7aa8ade163417d8f5a6436138546d0d0feed81eb5159ebbafb"
+    },
+    {
+      "benchmark": "SWE-bench Verified",
+      "issue": "pytest-dev__pytest-7571",
+      "model": "claude-opus-5-5",
+      "returned_model": "claude-opus-5-5",
+      "grade": "accepted",
+      "policy_status": "Submitted",
+      "calls": 5,
+      "input_tokens": 19049,
+      "generated_tokens": 1055,
+      "native_usage_sha256": "9ff2f2a4d466779b4ed5f13c93e9d2460fc90f80faf1b2ad2b6711130906e14d"
+    },
+    {
+      "benchmark": "SWE-bench Verified",
+      "issue": "pytest-dev__pytest-7521",
+      "model": "claude-sonnet-5-5",
+      "returned_model": "claude-sonnet-5-5",
+      "grade": "accepted",
+      "policy_status": "Submitted",
+      "calls": 6,
+      "input_tokens": 27176,
+      "generated_tokens": 749,
+      "native_usage_sha256": "56f98c6c9572c186d53c9d8ae50845c78dd98087d90ca57d11c45deb4a4c56c1"
+    },
+    {
+      "benchmark": "SWE-bench Verified",
+      "issue": "pytest-dev__pytest-7571",
+      "model": "claude-sonnet-5-5",
+      "returned_model": "claude-sonnet-5-5",
+      "grade": "accepted",
+      "policy_status": "Submitted",
+      "calls": 8,
+      "input_tokens": 45004,
+      "generated_tokens": 2144,
+      "native_usage_sha256": "f2bbd5b33771ac667da69ce7d5f20ade438a573ed93c1e387530218d6c9064df"
+    },
+    {
+      "benchmark": "SWE-bench Verified",
+      "issue": "pytest-dev__pytest-7521",
+      "model": "gemini-4-carbon",
+      "returned_model": "gemini-4-carbon",
+      "grade": "no_patch",
+      "policy_status": "TimeExceeded",
+      "calls": 22,
+      "input_tokens": 65129,
+      "generated_tokens": 2006,
+      "native_usage_sha256": "8f9db108f818434912300d48e89892fd761a3848ed953d6b98cfc9bc23d8dd8b"
+    },
+    {
+      "benchmark": "SWE-bench Verified",
+      "issue": "pytest-dev__pytest-7571",
+      "model": "gemini-4-carbon",
+      "returned_model": "gemini-4-carbon",
+      "grade": "no_patch",
+      "policy_status": "TimeExceeded",
+      "calls": 23,
+      "input_tokens": 52493,
+      "generated_tokens": 1245,
+      "native_usage_sha256": "8cbf0d0f2b7f7950a1db1ee5b76ebd9f88313d29e8f85a437f86793f121284bc"
+    },
+    {
+      "benchmark": "SWE-bench Verified",
+      "issue": "pytest-dev__pytest-7521",
+      "model": "gemini-3.6-flash",
+      "returned_model": "gemini-3.6-flash",
+      "grade": "no_patch",
+      "policy_status": "LimitsExceeded",
+      "calls": 40,
+      "input_tokens": 127080,
+      "generated_tokens": 11608,
+      "native_usage_sha256": "95de36ce8eb51e88e92c8de11e7670ac6b40ae1656d1a9a6734149c9949f1e42"
+    },
+    {
+      "benchmark": "SWE-bench Verified",
+      "issue": "pytest-dev__pytest-7571",
+      "model": "gemini-3.6-flash",
+      "returned_model": "gemini-3.6-flash",
+      "grade": "no_patch",
+      "policy_status": "LimitsExceeded",
+      "calls": 40,
+      "input_tokens": 198978,
+      "generated_tokens": 11361,
+      "native_usage_sha256": "ea8bd3c2ed28ba619a1cce7ea923c00459be070f844d55716109900e608853c6"
+    },
+    {
+      "benchmark": "HumanEvalFix",
+      "issue": "Python/0",
+      "model": "gpt-5.6-sol",
+      "returned_model": "gpt-5.6-sol",
+      "grade": "accepted",
+      "policy_status": "Submitted",
+      "calls": 11,
+      "input_tokens": 23304,
+      "generated_tokens": 5175,
+      "native_usage_sha256": "5a0514c28cf12adfb73ca29f231ed93e907500e679c4558c6d48945ab7e5660c"
+    },
+    {
+      "benchmark": "HumanEvalFix",
+      "issue": "Python/1",
+      "model": "gpt-5.6-sol",
+      "returned_model": "gpt-5.6-sol",
+      "grade": "accepted",
+      "policy_status": "Submitted",
+      "calls": 13,
+      "input_tokens": 30066,
+      "generated_tokens": 4035,
+      "native_usage_sha256": "f0179b689c0d26c823dd96b82744e8fcb5d44c60e1ac97c9452065181bee6b9d"
+    },
+    {
+      "benchmark": "HumanEvalFix",
+      "issue": "Python/0",
+      "model": "claude-opus-5-5",
+      "returned_model": "claude-opus-5-5",
+      "grade": "accepted",
+      "policy_status": "Submitted",
+      "calls": 3,
+      "input_tokens": 7369,
+      "generated_tokens": 317,
+      "native_usage_sha256": "b9144255ce6b19c9c5e40948ab7dcfbbfddb1ae0c3379a04b9c3073dec329aba"
+    },
+    {
+      "benchmark": "HumanEvalFix",
+      "issue": "Python/1",
+      "model": "claude-opus-5-5",
+      "returned_model": "claude-opus-5-5",
+      "grade": "accepted",
+      "policy_status": "Submitted",
+      "calls": 3,
+      "input_tokens": 7454,
+      "generated_tokens": 295,
+      "native_usage_sha256": "1455b8dae7bee23d96dd2649fd701808b38575d347aa3a3bf0cdfdd5776c89aa"
+    },
+    {
+      "benchmark": "HumanEvalFix",
+      "issue": "Python/0",
+      "model": "claude-sonnet-5-5",
+      "returned_model": "claude-sonnet-5-5",
+      "grade": "accepted",
+      "policy_status": "Submitted",
+      "calls": 3,
+      "input_tokens": 7401,
+      "generated_tokens": 341,
+      "native_usage_sha256": "1d3165f4c15cdbec72778db02e1c865f54395b9d164318c3c9d7271a32bfe79d"
+    },
+    {
+      "benchmark": "HumanEvalFix",
+      "issue": "Python/1",
+      "model": "claude-sonnet-5-5",
+      "returned_model": "claude-sonnet-5-5",
+      "grade": "accepted",
+      "policy_status": "Submitted",
+      "calls": 3,
+      "input_tokens": 7481,
+      "generated_tokens": 288,
+      "native_usage_sha256": "628b4ced4fc1698b9cefda9a2b9b2f8d2eafd380ed0c33c13850c1bc9948c938"
+    },
+    {
+      "benchmark": "HumanEvalFix",
+      "issue": "Python/0",
+      "model": "gemini-4-carbon",
+      "returned_model": "gemini-4-carbon",
+      "grade": "accepted",
+      "policy_status": "Submitted",
+      "calls": 10,
+      "input_tokens": 28172,
+      "generated_tokens": 453,
+      "native_usage_sha256": "4786983cb142d1230b90b0f4a2fd5a1e79b785946265bdd10f04b4ff96a3c3af"
+    },
+    {
+      "benchmark": "HumanEvalFix",
+      "issue": "Python/0",
+      "model": "gemini-3.6-flash",
+      "returned_model": "gemini-3.6-flash",
+      "grade": "accepted",
+      "policy_status": "Submitted",
+      "calls": 21,
+      "input_tokens": 62994,
+      "generated_tokens": 6471,
+      "native_usage_sha256": "ab18d0d4941c7e53a82f5084abf3ccd25743a85ec40474f633e851e2407c1a13"
+    },
+    {
+      "benchmark": "HumanEvalFix",
+      "issue": "Python/1",
+      "model": "gemini-3.6-flash",
+      "returned_model": "gemini-3.6-flash",
+      "grade": "accepted",
+      "policy_status": "Submitted",
+      "calls": 24,
+      "input_tokens": 117348,
+      "generated_tokens": 4680,
+      "native_usage_sha256": "89d27c5fd62579f7cfb4e56a19758599667fb476ae8800b4a3df5af376af6f20"
+    }
+  ],
+  "incomplete": [
+    {
+      "benchmark": "HumanEvalFix",
+      "model": "gemini-4-carbon",
+      "issue": "Python/1",
+      "reason": "The endpoint did not return a usable response"
+    }
+  ],
+  "research_native_usage": {
+    "logged_generation_responses": 420,
+    "input_tokens": 1674847,
+    "generated_tokens": 91133
+  }
+}

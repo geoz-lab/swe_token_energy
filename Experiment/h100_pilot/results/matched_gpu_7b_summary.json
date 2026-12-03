@@ -1,0 +1,767 @@
+[
+  {
+    "job_id": "54483028",
+    "device": "NVIDIA A100-SXM4-80GB",
+    "gpu_family": "A100",
+    "node_meter_available": false,
+    "memory_bytes": 85899345920,
+    "power_limit_w": 500.0,
+    "driver": "550.163.01",
+    "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+    "model_revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+    "vllm_version": "0.23.0",
+    "bridge_seeds": [
+      101,
+      202,
+      303
+    ],
+    "bridge_requests": 96,
+    "replay_windows": 36,
+    "replay_design_sha256": "34a5cf0d45afeedee884638be025405689a14d308fced5612504646d90bed7bc",
+    "trace_sha256": {
+      "bridge-101.jsonl": "bfe509a8865971cbdef920c8a4cce89b9e5aada4eb23f6fd20140257a379a0ea",
+      "bridge-202.jsonl": "aafd5bf18ad4aa64f4a7d08a749d15969662dac788632b52c964f4d5a2000e7c",
+      "bridge-303.jsonl": "61cf8ffaaafe9060f0d8bb4e614b3645a37f264c0b3f31e07bd89156d3b2bb5c",
+      "replay.jsonl": "55411848e717bf77d9da3c95be4e2eb7a57f6ff1457abc6fb10b9019c494cc64"
+    },
+    "bridge_gpu_j_per_nominal_token": [
+      0.3962095404733393,
+      0.39803065660251175,
+      0.3980724962024801
+    ],
+    "median_bridge_ttft_s": 0.22184880217537284,
+    "p95_bridge_ttft_s": 0.22802182845771313,
+    "replay_contrasts": {
+      "cold_minus_warm_gpu_j": [
+        {
+          "prompt": 2048,
+          "output": 64,
+          "paired_block_values": [
+            8.501999974250793,
+            79.0259999036789,
+            38.936999917030334
+          ]
+        },
+        {
+          "prompt": 2048,
+          "output": 256,
+          "paired_block_values": [
+            62.026000022888184,
+            78.48900008201599,
+            49.061999917030334
+          ]
+        },
+        {
+          "prompt": 2048,
+          "output": 1024,
+          "paired_block_values": [
+            17.91099989414215,
+            83.86899995803833,
+            51.29699993133545
+          ]
+        },
+        {
+          "prompt": 8192,
+          "output": 64,
+          "paired_block_values": [
+            245.86100006103516,
+            237.52999997138977,
+            237.8199999332428
+          ]
+        },
+        {
+          "prompt": 8192,
+          "output": 256,
+          "paired_block_values": [
+            234.3270000219345,
+            247.10599994659424,
+            242.2700001001358
+          ]
+        },
+        {
+          "prompt": 8192,
+          "output": 1024,
+          "paired_block_values": [
+            302.2890000343323,
+            229.74700009822845,
+            241.45500016212463
+          ]
+        }
+      ],
+      "incremental_gpu_j_per_output_token": [
+        {
+          "prompt": 2048,
+          "cache": "cold",
+          "output_low": 64,
+          "output_high": 256,
+          "paired_block_values": [
+            3.581234375014901,
+            3.4198281249652305,
+            3.3255729166169963
+          ]
+        },
+        {
+          "prompt": 2048,
+          "cache": "cold",
+          "output_low": 256,
+          "output_high": 1024,
+          "paired_block_values": [
+            3.3711158853645125,
+            3.4024609373882413,
+            3.4237200521553555
+          ]
+        },
+        {
+          "prompt": 2048,
+          "cache": "warm",
+          "output_low": 64,
+          "output_high": 256,
+          "paired_block_values": [
+            3.302463541428248,
+            3.4226249990363917,
+            3.2728385416169963
+          ]
+        },
+        {
+          "prompt": 2048,
+          "cache": "warm",
+          "output_low": 256,
+          "output_high": 1024,
+          "paired_block_values": [
+            3.4285572917821505,
+            3.395455729216337,
+            3.420809895886729
+          ]
+        },
+        {
+          "prompt": 8192,
+          "cache": "cold",
+          "output_low": 64,
+          "output_high": 256,
+          "paired_block_values": [
+            3.447989583015442,
+            3.4461458331594863,
+            3.4604479167610407
+          ]
+        },
+        {
+          "prompt": 8192,
+          "cache": "cold",
+          "output_low": 256,
+          "output_high": 1024,
+          "paired_block_values": [
+            3.5420859375347695,
+            3.502087239641696,
+            3.587046875152737
+          ]
+        },
+        {
+          "prompt": 8192,
+          "cache": "warm",
+          "output_low": 64,
+          "output_high": 256,
+          "paired_block_values": [
+            3.508062499885758,
+            3.39627083328863,
+            3.437270832558473
+          ]
+        },
+        {
+          "prompt": 8192,
+          "cache": "warm",
+          "output_low": 256,
+          "output_high": 1024,
+          "paired_block_values": [
+            3.4535937500186265,
+            3.5246901040275893,
+            3.588108072988689
+          ]
+        }
+      ]
+    },
+    "replay_gpu_j": [
+      {
+        "prompt": 2048,
+        "output": 64,
+        "cache": "cold",
+        "median": 279.3140000104904
+      },
+      {
+        "prompt": 2048,
+        "output": 64,
+        "cache": "warm",
+        "median": 242.08700001239777
+      },
+      {
+        "prompt": 2048,
+        "output": 256,
+        "cache": "cold",
+        "median": 935.9210000038147
+      },
+      {
+        "prompt": 2048,
+        "output": 256,
+        "cache": "warm",
+        "median": 870.472000002861
+      },
+      {
+        "prompt": 2048,
+        "output": 1024,
+        "cache": "cold",
+        "median": 3548.9509999752045
+      },
+      {
+        "prompt": 2048,
+        "output": 1024,
+        "cache": "warm",
+        "median": 3497.654000043869
+      },
+      {
+        "prompt": 8192,
+        "output": 64,
+        "cache": "cold",
+        "median": 482.1620000600815
+      },
+      {
+        "prompt": 8192,
+        "output": 64,
+        "cache": "warm",
+        "median": 241.43800008296967
+      },
+      {
+        "prompt": 8192,
+        "output": 256,
+        "cache": "cold",
+        "median": 1144.1759999990463
+      },
+      {
+        "prompt": 8192,
+        "output": 256,
+        "cache": "warm",
+        "median": 905.1889998912811
+      },
+      {
+        "prompt": 8192,
+        "output": 1024,
+        "cache": "cold",
+        "median": 3864.498000025749
+      },
+      {
+        "prompt": 8192,
+        "output": 1024,
+        "cache": "warm",
+        "median": 3600.483999967575
+      }
+    ]
+  },
+  {
+    "job_id": "54483034",
+    "device": "NVIDIA H100 80GB HBM3",
+    "gpu_family": "H100",
+    "node_meter_available": false,
+    "memory_bytes": 85520809984,
+    "power_limit_w": 700.0,
+    "driver": "550.163.01",
+    "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+    "model_revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+    "vllm_version": "0.23.0",
+    "bridge_seeds": [
+      101,
+      202,
+      303
+    ],
+    "bridge_requests": 96,
+    "replay_windows": 36,
+    "replay_design_sha256": "34a5cf0d45afeedee884638be025405689a14d308fced5612504646d90bed7bc",
+    "trace_sha256": {
+      "bridge-101.jsonl": "a36206e2429e089958a4d67a6ec097c58ff62497efde3783f2401755328e388f",
+      "bridge-202.jsonl": "c0f62fba5a63509571e2d6e42d7b718b0958061d261ff71ca8b4a0620c891153",
+      "bridge-303.jsonl": "ef8752ce7bfd620b2cc0db054c00952bc0e84888a81bbbaf7c82ed26e1d04315",
+      "replay.jsonl": "344fef686561d3bae854e9b3626a2d601f7bf73d14aafd692f3215a4133f06b5"
+    },
+    "bridge_gpu_j_per_nominal_token": [
+      0.3245426500106987,
+      0.32721032036675346,
+      0.3275345628525328
+    ],
+    "median_bridge_ttft_s": 0.07851001957897097,
+    "p95_bridge_ttft_s": 0.08239535894244909,
+    "replay_contrasts": {
+      "cold_minus_warm_gpu_j": [
+        {
+          "prompt": 2048,
+          "output": 64,
+          "paired_block_values": [
+            -11.782999992370605,
+            52.90200001001358,
+            55.148999989032745
+          ]
+        },
+        {
+          "prompt": 2048,
+          "output": 256,
+          "paired_block_values": [
+            54.48700004816055,
+            -2.1940000653266907,
+            51.607000052928925
+          ]
+        },
+        {
+          "prompt": 2048,
+          "output": 1024,
+          "paired_block_values": [
+            41.04900002479553,
+            11.675000071525574,
+            46.362999975681305
+          ]
+        },
+        {
+          "prompt": 8192,
+          "output": 64,
+          "paired_block_values": [
+            155.1500000357628,
+            146.7290000319481,
+            143.72299998998642
+          ]
+        },
+        {
+          "prompt": 8192,
+          "output": 256,
+          "paired_block_values": [
+            83.15100002288818,
+            140.9239999651909,
+            159.62099999189377
+          ]
+        },
+        {
+          "prompt": 8192,
+          "output": 1024,
+          "paired_block_values": [
+            119.36900001764297,
+            89.83200007677078,
+            157.60100001096725
+          ]
+        }
+      ],
+      "incremental_gpu_j_per_output_token": [
+        {
+          "prompt": 2048,
+          "cache": "cold",
+          "output_low": 64,
+          "output_high": 256,
+          "paired_block_values": [
+            3.120359375141561,
+            2.587145833298564,
+            2.8261458336686096
+          ]
+        },
+        {
+          "prompt": 2048,
+          "cache": "cold",
+          "output_low": 256,
+          "output_high": 1024,
+          "paired_block_values": [
+            2.7830911458004266,
+            2.788242187583819,
+            2.7879583332687616
+          ]
+        },
+        {
+          "prompt": 2048,
+          "cache": "warm",
+          "output_low": 64,
+          "output_high": 256,
+          "paired_block_values": [
+            2.7752031249304614,
+            2.8741041670242944,
+            2.8445937500024834
+          ]
+        },
+        {
+          "prompt": 2048,
+          "cache": "warm",
+          "output_low": 256,
+          "output_high": 1024,
+          "paired_block_values": [
+            2.800588541664183,
+            2.770183593655626,
+            2.7947864583693445
+          ]
+        },
+        {
+          "prompt": 8192,
+          "cache": "cold",
+          "output_low": 64,
+          "output_high": 256,
+          "paired_block_values": [
+            2.865312499925494,
+            2.847572916497787,
+            2.8776614585270486
+          ]
+        },
+        {
+          "prompt": 8192,
+          "cache": "cold",
+          "output_low": 256,
+          "output_high": 1024,
+          "paired_block_values": [
+            2.8822981770305582,
+            2.88967968756333,
+            2.877145833335817
+          ]
+        },
+        {
+          "prompt": 8192,
+          "cache": "warm",
+          "output_low": 64,
+          "output_high": 256,
+          "paired_block_values": [
+            3.240307291659216,
+            2.8778072918454805,
+            2.794859375183781
+          ]
+        },
+        {
+          "prompt": 8192,
+          "cache": "warm",
+          "output_low": 256,
+          "output_high": 1024,
+          "paired_block_values": [
+            2.8351393228707216,
+            2.95620572908471,
+            2.8797760416443148
+          ]
+        }
+      ]
+    },
+    "replay_gpu_j": [
+      {
+        "prompt": 2048,
+        "output": 64,
+        "cache": "cold",
+        "median": 238.48399996757507
+      },
+      {
+        "prompt": 2048,
+        "output": 64,
+        "cache": "warm",
+        "median": 185.5819999575615
+      },
+      {
+        "prompt": 2048,
+        "output": 256,
+        "cache": "cold",
+        "median": 778.4280000329018
+      },
+      {
+        "prompt": 2048,
+        "output": 256,
+        "cache": "warm",
+        "median": 730.055999994278
+      },
+      {
+        "prompt": 2048,
+        "output": 1024,
+        "cache": "cold",
+        "median": 2915.8420000076294
+      },
+      {
+        "prompt": 2048,
+        "output": 1024,
+        "cache": "warm",
+        "median": 2874.792999982834
+      },
+      {
+        "prompt": 8192,
+        "output": 64,
+        "cache": "cold",
+        "median": 332.47400003671646
+      },
+      {
+        "prompt": 8192,
+        "output": 64,
+        "cache": "warm",
+        "median": 185.74500000476837
+      },
+      {
+        "prompt": 8192,
+        "output": 256,
+        "cache": "cold",
+        "median": 881.1800000071526
+      },
+      {
+        "prompt": 8192,
+        "output": 256,
+        "cache": "warm",
+        "median": 738.2840000391006
+      },
+      {
+        "prompt": 8192,
+        "output": 1024,
+        "cache": "cold",
+        "median": 3095.4169999957085
+      },
+      {
+        "prompt": 8192,
+        "output": 1024,
+        "cache": "warm",
+        "median": 2975.4159999489784
+      }
+    ]
+  },
+  {
+    "job_id": "54483035",
+    "device": "NVIDIA H200",
+    "gpu_family": "H200",
+    "node_meter_available": false,
+    "memory_bytes": 150754820096,
+    "power_limit_w": 700.0,
+    "driver": "550.163.01",
+    "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+    "model_revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+    "vllm_version": "0.23.0",
+    "bridge_seeds": [
+      101,
+      202,
+      303
+    ],
+    "bridge_requests": 96,
+    "replay_windows": 36,
+    "replay_design_sha256": "34a5cf0d45afeedee884638be025405689a14d308fced5612504646d90bed7bc",
+    "trace_sha256": {
+      "bridge-101.jsonl": "b048ece002b34b264ac6f66c3c2f4cfc831d2de88ab1a22ae2baa7367d914ac4",
+      "bridge-202.jsonl": "e51b8344388e25465934bd5574437b90992958846527687913db243f6e99deab",
+      "bridge-303.jsonl": "94e92aeb522b679b94e2b8d292c61062b5ae034af0006ba2bceb563c9a6dfa36",
+      "replay.jsonl": "7c97d3050da58122a1535fe76cd5315cb8fb9f0b0e4752a23aa201e74ca26d1e"
+    },
+    "bridge_gpu_j_per_nominal_token": [
+      0.282707631429528,
+      0.2838746473523012,
+      0.2842835693364678
+    ],
+    "median_bridge_ttft_s": 0.0772822704166174,
+    "p95_bridge_ttft_s": 0.07895302586257458,
+    "replay_contrasts": {
+      "cold_minus_warm_gpu_j": [
+        {
+          "prompt": 2048,
+          "output": 64,
+          "paired_block_values": [
+            11.83899998664856,
+            8.511000156402588,
+            5.446000337600708
+          ]
+        },
+        {
+          "prompt": 2048,
+          "output": 256,
+          "paired_block_values": [
+            53.47200012207031,
+            -46.753000020980835,
+            27.102999925613403
+          ]
+        },
+        {
+          "prompt": 2048,
+          "output": 1024,
+          "paired_block_values": [
+            47.5239999294281,
+            -1.0990002155303955,
+            53.37100005149841
+          ]
+        },
+        {
+          "prompt": 8192,
+          "output": 64,
+          "paired_block_values": [
+            148.5770001411438,
+            45.63000011444092,
+            148.7990002632141
+          ]
+        },
+        {
+          "prompt": 8192,
+          "output": 256,
+          "paired_block_values": [
+            76.53099989891052,
+            89.05599975585938,
+            145.22799968719482
+          ]
+        },
+        {
+          "prompt": 8192,
+          "output": 1024,
+          "paired_block_values": [
+            150.5130000114441,
+            97.60999989509583,
+            95.18699979782104
+          ]
+        }
+      ],
+      "incremental_gpu_j_per_output_token": [
+        {
+          "prompt": 2048,
+          "cache": "cold",
+          "output_low": 64,
+          "output_high": 256,
+          "paired_block_values": [
+            2.59436979268988,
+            2.413010415931543,
+            2.4117083325982094
+          ]
+        },
+        {
+          "prompt": 2048,
+          "cache": "cold",
+          "output_low": 256,
+          "output_high": 1024,
+          "paired_block_values": [
+            2.395128906083604,
+            2.4612356768921018,
+            2.4645664064834514
+          ]
+        },
+        {
+          "prompt": 2048,
+          "cache": "warm",
+          "output_low": 64,
+          "output_high": 256,
+          "paired_block_values": [
+            2.3775312503178916,
+            2.700843750188748,
+            2.2989114597439766
+          ]
+        },
+        {
+          "prompt": 2048,
+          "cache": "warm",
+          "output_low": 256,
+          "output_high": 1024,
+          "paired_block_values": [
+            2.4028736980011067,
+            2.4017903646454215,
+            2.4303632813195386
+          ]
+        },
+        {
+          "prompt": 8192,
+          "cache": "cold",
+          "output_low": 64,
+          "output_high": 256,
+          "paired_block_values": [
+            2.4184166652460894,
+            2.718645832190911,
+            2.7042083318034806
+          ]
+        },
+        {
+          "prompt": 8192,
+          "cache": "cold",
+          "output_low": 256,
+          "output_high": 1024,
+          "paired_block_values": [
+            2.570203125166396,
+            2.4977643229067326,
+            2.433358072924117
+          ]
+        },
+        {
+          "prompt": 8192,
+          "cache": "warm",
+          "output_low": 64,
+          "output_high": 256,
+          "paired_block_values": [
+            2.7936562498410544,
+            2.4924687507251897,
+            2.7228072931369147
+          ]
+        },
+        {
+          "prompt": 8192,
+          "cache": "warm",
+          "output_low": 256,
+          "output_high": 1024,
+          "paired_block_values": [
+            2.4738723958532014,
+            2.4866263018921018,
+            2.498515624863406
+          ]
+        }
+      ]
+    },
+    "replay_gpu_j": [
+      {
+        "prompt": 2048,
+        "output": 64,
+        "cache": "cold",
+        "median": 161.5900001525879
+      },
+      {
+        "prompt": 2048,
+        "output": 64,
+        "cache": "warm",
+        "median": 156.14399981498718
+      },
+      {
+        "prompt": 2048,
+        "output": 256,
+        "cache": "cold",
+        "median": 624.6380000114441
+      },
+      {
+        "prompt": 2048,
+        "output": 256,
+        "cache": "warm",
+        "median": 619.0260000228882
+      },
+      {
+        "prompt": 2048,
+        "output": 1024,
+        "cache": "cold",
+        "median": 2513.5119998455048
+      },
+      {
+        "prompt": 2048,
+        "output": 1024,
+        "cache": "warm",
+        "median": 2464.433000087738
+      },
+      {
+        "prompt": 8192,
+        "output": 64,
+        "cache": "cold",
+        "median": 303.1300001144409
+      },
+      {
+        "prompt": 8192,
+        "output": 64,
+        "cache": "warm",
+        "median": 156.75999999046326
+      },
+      {
+        "prompt": 8192,
+        "output": 256,
+        "cache": "cold",
+        "median": 774.0179998874664
+      },
+      {
+        "prompt": 8192,
+        "output": 256,
+        "cache": "warm",
+        "median": 684.962000131607
+      },
+      {
+        "prompt": 8192,
+        "output": 1024,
+        "cache": "cold",
+        "median": 2692.300999879837
+      },
+      {
+        "prompt": 8192,
+        "output": 1024,
+        "cache": "warm",
+        "median": 2594.690999984741
+      }
+    ]
+  }
+]

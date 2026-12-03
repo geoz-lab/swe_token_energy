@@ -24,7 +24,11 @@ def read_attempt(root, model, issue, benchmark):
     name = f"humaneval-{issue.rsplit('/', 1)[-1]}" if function_task else issue
     attempt = root / f"{model}-{name}"
     work = attempt / "attempt" if function_task else attempt
-    summary = raw_json(attempt / "summary.json")
+    summary_path = attempt / "summary.json"
+    log = root / f"{attempt.name}.log"
+    if not summary_path.exists() and log.exists() and "did not return a usable response" in log.read_text():
+        raise ValueError("The endpoint did not return a usable response")
+    summary = raw_json(summary_path)
     if (summary["model"], summary["issue"], summary["context_characters"]) != (model, issue, 24_000):
         raise ValueError(f"Configuration mismatch for {attempt.name}")
     if summary["harness_status"] not in {"Submitted", "LimitsExceeded", "TimeExceeded", "RepeatedFormatError"}:
