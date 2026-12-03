@@ -36,13 +36,17 @@ def bounded_context(messages, limit):
 
 
 class CommercialAgentModel:
-    def __init__(self, endpoint, output, *, context_characters=None):
+    def __init__(self, endpoint, output, *, context_characters=None, input_limit=INPUT_PER_ATTEMPT,
+                 output_limit=OUTPUT_PER_ATTEMPT, call_limit=40):
         self.endpoint = endpoint
         self.model = endpoint.model
         self.output = output
         self.calls = 0
         self.input_tokens = self.generated_tokens = 0
         self.context_characters = context_characters
+        self.input_limit = input_limit
+        self.output_limit = output_limit
+        self.call_limit = call_limit
 
     def get_template_vars(self):
         return {"model_name": self.model}
@@ -66,7 +70,7 @@ class CommercialAgentModel:
 
     def query(self, messages, **kwargs):
         from minisweagent.models.utils.actions_text import parse_regex_actions
-        if self.calls >= 40:
+        if self.calls >= self.call_limit:
             self.budget_stop("Model-call limit reached")
         if self.context_characters is not None:
             messages = bounded_context(messages, self.context_characters)
@@ -75,7 +79,7 @@ class CommercialAgentModel:
                     for m in messages if m["role"] in ("assistant", "user")]
         # Reserve overhead for provider-reported thinking and framing tokens.
         framing_reserve = 512 if isinstance(self.endpoint, GeminiEndpoint) else 0
-        output_budget = min(PER_CALL_OUTPUT, OUTPUT_PER_ATTEMPT - self.generated_tokens - framing_reserve)
+        output_budget = min(PER_CALL_OUTPUT, self.output_limit - self.generated_tokens - framing_reserve)
         if output_budget < 512:
             self.budget_stop("Cumulative generated-token budget reached")
         payload = self.endpoint.request(system, contents, output_budget)
@@ -83,7 +87,7 @@ class CommercialAgentModel:
         if type(estimate) is not int or estimate <= 0:
             raise ValueError("Token preflight did not return a positive integer count")
         reserve = math.ceil(1.10 * estimate) + 512 if framing_reserve else math.ceil(1.05 * estimate) + 128
-        if reserve > PER_CALL_INPUT or self.input_tokens + reserve > INPUT_PER_ATTEMPT:
+        if reserve > PER_CALL_INPUT or self.input_tokens + reserve > self.input_limit:
             self.budget_stop("Cumulative or per-call input-token budget reached")
 
         self.calls += 1
@@ -105,7 +109,8 @@ class CommercialAgentModel:
         return {"role": "assistant", "content": text, "extra": {"actions": actions, "timestamp": time.time()}}
 
 
-def run_agent(env, endpoint, task, work, *, context_characters=None):
+def run_agent(env, endpoint, task, work, *, context_characters=None, input_limit=INPUT_PER_ATTEMPT,
+              output_limit=OUTPUT_PER_ATTEMPT, call_limit=40, wall_limit=1200):
     from importlib.metadata import version
     from importlib.resources import files
     from minisweagent.agents.default import DefaultAgent
@@ -115,10 +120,11 @@ def run_agent(env, endpoint, task, work, *, context_characters=None):
         raise RuntimeError("Use mini-SWE-agent 2.4.2")
     config = yaml.safe_load(files("minisweagent.config.benchmarks").joinpath("swebench_backticks.yaml").read_text())
     settings = config["agent"]
-    settings.update(step_limit=40, wall_time_limit_seconds=1200, cost_limit=0,
+    settings.update(step_limit=call_limit, wall_time_limit_seconds=wall_limit, cost_limit=0,
                     output_path=work / "trajectory.json")
     with (work / "native-usage.jsonl").open("x", encoding="utf-8") as usage:
-        model = CommercialAgentModel(endpoint, usage, context_characters=context_characters)
+        model = CommercialAgentModel(endpoint, usage, context_characters=context_characters, input_limit=input_limit,
+                                     output_limit=output_limit, call_limit=call_limit)
         outcome = DefaultAgent(model, env, **settings).run(task["problem_statement"])
     submission = outcome.get("submission") or ""
     if submission.strip() and outcome.get("exit_status") == "Submitted":

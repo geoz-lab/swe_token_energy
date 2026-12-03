@@ -34,8 +34,9 @@ def native_counts(input_tokens, output_tokens, cache_read, cache_write, thinking
 
 
 class GeminiEndpoint:
-    def __init__(self, model, key):
+    def __init__(self, model, key, *, generation_timeout=150):
         self.model = model
+        self.generation_timeout = generation_timeout
         self.url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}"
         self.headers = {"x-goog-api-key": key}
 
@@ -51,7 +52,7 @@ class GeminiEndpoint:
         return post_json(self.url + ":countTokens", self.headers, request)["totalTokens"]
 
     def generate(self, payload):
-        result = post_json(self.url + ":generateContent", self.headers, payload, timeout=150)
+        result = post_json(self.url + ":generateContent", self.headers, payload, timeout=self.generation_timeout)
         usage = result["usageMetadata"]
         candidate = (result.get("candidates") or [{}])[0]
         text = "".join(part.get("text", "") for part in candidate.get("content", {}).get("parts", [])
@@ -94,8 +95,9 @@ class OpenAIEndpoint:
 class AnthropicEndpoint:
     url = "https://api.anthropic.com/v1/messages"
 
-    def __init__(self, model, key):
+    def __init__(self, model, key, *, generation_timeout=55):
         self.model = model
+        self.generation_timeout = generation_timeout
         self.headers = {"x-api-key": key, "anthropic-version": "2023-06-01"}
 
     def request(self, system, messages, output_budget):
@@ -107,7 +109,7 @@ class AnthropicEndpoint:
         return post_json(self.url + "/count_tokens", self.headers, count_request)["input_tokens"]
 
     def generate(self, payload):
-        result = post_json(self.url, self.headers, payload)
+        result = post_json(self.url, self.headers, payload, timeout=self.generation_timeout)
         usage = result["usage"]
         text = "".join(part["text"] for part in result["content"] if part["type"] == "text")
         reused = usage.get("cache_read_input_tokens")
