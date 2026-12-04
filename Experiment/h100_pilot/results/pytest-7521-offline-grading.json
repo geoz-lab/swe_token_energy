@@ -1,0 +1,32 @@
+{
+  "dataset_sha256": "a45b1fe4e2f0c8390b2b2938ac83e92ed5979000856808f3679c07812e9e6dcd",
+  "grade_harness": "4.1.0",
+  "issue": "pytest-dev__pytest-7521",
+  "base_commit": "41d211c24a6781843b174379d6d6538f5c17adb9",
+  "task_image": "docker://swebench/sweb.eval.x86_64.pytest-dev_1776_pytest-7521@sha256:2fd3c0b4d923cd4eb81d39c3fe5adfb416753b09ce567a25896acb970cea3cfc",
+  "checks": {
+    "base": {
+      "status": "rejected",
+      "all_markers_present": true,
+      "exit_status": 0,
+      "num_observed": 154,
+      "fail_to_pass_passed": 0,
+      "fail_to_pass_failed": 2,
+      "fail_to_pass_required": 2,
+      "pass_to_pass_passed": 125,
+      "pass_to_pass_required": 125
+    },
+    "reference": {
+      "status": "accepted",
+      "all_markers_present": true,
+      "exit_status": 0,
+      "num_observed": 154,
+      "fail_to_pass_passed": 2,
+      "fail_to_pass_failed": 0,
+      "fail_to_pass_required": 2,
+      "pass_to_pass_passed": 125,
+      "pass_to_pass_required": 125
+    }
+  },
+  "passed": true
+}

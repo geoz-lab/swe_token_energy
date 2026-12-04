@@ -13,3 +13,10 @@ This directory contains the empirical inputs and acquisition methods used by the
 The numerical model reads `exp1_results/exp1_raw.csv` and `final_results/exp2_supply_all_cells.csv` directly. The benchmark uses an 8,192-token prompt and 1,024-token output at concurrency 1 or 64 with prefix caching. The poster's main scenario uses one measured H100/Qwen3-Coder-30B-A3B cell as a **benchmark-equivalent conversion**, not a measurement of commercial-agent serving hardware. Aggregate task records do not include the original full trajectories; rerunning acquisition needs the documented cluster, model access, and external benchmark datasets.
 
 Historical cost simulations, unrelated drafts, duplicate graphics, and cluster logs are omitted from this public release. See the [numerical methods](../AGU_Token/numerical/README.md) and [source audit](../AGU_Token/numerical/SOURCE_AUDIT.md) for the model assumptions and limitations.
+
+## Prospective H100 pilot
+
+The [H100 protocol and scripts](h100_pilot/README.md) register the task split,
+serving controls, metering boundaries and decision criteria. The pilot has its
+own run ledger and result gates. The archived poster inputs remain the evidence
+base for the existing poster scenarios.

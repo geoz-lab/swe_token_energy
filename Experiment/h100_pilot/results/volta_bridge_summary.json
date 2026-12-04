@@ -1,0 +1,262 @@
+[
+  {
+    "device": "Tesla V100-SXM2-32GB",
+    "family": "V100",
+    "driver": "550.163.01",
+    "power_limit_w": 300.0,
+    "job_id": "54526700",
+    "runtime": {
+      "gpu": "Tesla V100-SXM2-32GB",
+      "device_capability": [
+        7,
+        0
+      ],
+      "torch": "2.6.0",
+      "cuda": "12.4",
+      "transformers": "4.52.3",
+      "attention_backend": "eager",
+      "dtype": "float16",
+      "checkpoint": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "prefix_caching": false,
+      "prefill_chunk": 512,
+      "max_num_seqs": 1
+    },
+    "trace_sha256": {
+      "bridge-101": "38f7c17a1f5c8049c48503319279a0b843b656c2041923f1c8d28fa101f98f5c",
+      "bridge-202": "cfb95d75fc67bb6831a5cad344e7870d70a8b712e829dc32949fb91ca90db16f",
+      "bridge-303": "e1c8ec699918adc08cdd6ec709ad5909fc8ac7b9eb3e27cf7230cf6860c7cb17"
+    },
+    "requests": 96,
+    "requests_with_cache_accounting": 96,
+    "median_cached_tokens": 0.0,
+    "gpu_j_per_nominal_token": [
+      1.1508974236382383,
+      1.1557648891872832,
+      1.154896338568793
+    ],
+    "window_ledger": [
+      {
+        "seconds": 1446.194952062,
+        "joules": 339413.4610000001
+      },
+      {
+        "seconds": 1445.219881784,
+        "joules": 340848.93500000006
+      },
+      {
+        "seconds": 1436.279074608,
+        "joules": 340592.7889999999
+      }
+    ],
+    "p50_ttft_ms": 3013.2398965015454,
+    "p95_ttft_ms": 3016.255728001852
+  },
+  {
+    "device": "NVIDIA A100-SXM4-80GB",
+    "family": "A100",
+    "driver": "550.163.01",
+    "power_limit_w": 400.0,
+    "job_id": "54589495",
+    "runtime": {
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "device_capability": [
+        8,
+        0
+      ],
+      "torch": "2.6.0",
+      "cuda": "12.4",
+      "transformers": "4.52.3",
+      "attention_backend": "eager",
+      "dtype": "float16",
+      "checkpoint": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "prefix_caching": false,
+      "prefill_chunk": 512,
+      "max_num_seqs": 1
+    },
+    "trace_sha256": {
+      "bridge-101": "ce4a2bc593a5f81ccd43eeaf5f536148b6d7f58f92fed3db026bc2d513125c0d",
+      "bridge-202": "f8af0ae86aa8a982ae8bff34fd7919689a69dfa6a712b4bf76495bf1c2830227",
+      "bridge-303": "4ef96b6c93bee66ebc38c315e8229796fb2849accc82df0f0d5132a05558ae1e"
+    },
+    "requests": 96,
+    "requests_with_cache_accounting": 96,
+    "median_cached_tokens": 0.0,
+    "gpu_j_per_nominal_token": [
+      0.9117984992132935,
+      0.9114617682562817,
+      0.9125759887695293
+    ],
+    "window_ledger": [
+      {
+        "seconds": 987.868805456,
+        "joules": 268900.3189999908
+      },
+      {
+        "seconds": 986.273181503,
+        "joules": 268801.01299999654
+      },
+      {
+        "seconds": 994.152738727,
+        "joules": 269129.6099999994
+      }
+    ],
+    "p50_ttft_ms": 1315.1610085042194,
+    "p95_ttft_ms": 1316.6244769236073
+  },
+  {
+    "device": "NVIDIA L40S",
+    "family": "L40S",
+    "driver": "550.163.01",
+    "power_limit_w": 350.0,
+    "job_id": "54589499",
+    "runtime": {
+      "gpu": "NVIDIA L40S",
+      "device_capability": [
+        8,
+        9
+      ],
+      "torch": "2.6.0",
+      "cuda": "12.4",
+      "transformers": "4.52.3",
+      "attention_backend": "eager",
+      "dtype": "float16",
+      "checkpoint": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "prefix_caching": false,
+      "prefill_chunk": 512,
+      "max_num_seqs": 1
+    },
+    "trace_sha256": {
+      "bridge-101": "edd2303d3da90bfa5a5431570dd5da2193897ec9834a50d6f1ee81865df20d8a",
+      "bridge-202": "6fdcad1cb08b6a63617375bc9d5010db71d0dd97394103beffdc398ba5ae5adf",
+      "bridge-303": "5fd66c287b9f69248f23d524bdb86e54f8924e391d54b9974faef6d6ce429422"
+    },
+    "requests": 96,
+    "requests_with_cache_accounting": 96,
+    "median_cached_tokens": 0.0,
+    "gpu_j_per_nominal_token": [
+      1.1746648966468962,
+      1.176102098252967,
+      1.1733473985461589
+    ],
+    "window_ledger": [
+      {
+        "seconds": 1139.296188812,
+        "joules": 346422.7739999294
+      },
+      {
+        "seconds": 1139.168902116,
+        "joules": 346846.621999979
+      },
+      {
+        "seconds": 1139.084143014,
+        "joules": 346034.2280000448
+      }
+    ],
+    "p50_ttft_ms": 1847.0798218622804,
+    "p95_ttft_ms": 1849.790939129889
+  },
+  {
+    "device": "NVIDIA H100 80GB HBM3",
+    "family": "H100",
+    "driver": "550.163.01",
+    "power_limit_w": 700.0,
+    "job_id": "54526701",
+    "runtime": {
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "device_capability": [
+        9,
+        0
+      ],
+      "torch": "2.6.0",
+      "cuda": "12.4",
+      "transformers": "4.52.3",
+      "attention_backend": "eager",
+      "dtype": "float16",
+      "checkpoint": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "prefix_caching": false,
+      "prefill_chunk": 512,
+      "max_num_seqs": 1
+    },
+    "trace_sha256": {
+      "bridge-101": "06a2df080f6040a0bcd2be63039e5e2a4105ced2ad76a2b499eb01898417332e",
+      "bridge-202": "58cdda72df16ac84a9b00e7c32a494b08edb2774bb02d28efa066febbbb25028",
+      "bridge-303": "be97c24703396672b9df0c06775cb8407b7cab9c1a1186c80afb22bc8b9f21e4"
+    },
+    "requests": 96,
+    "requests_with_cache_accounting": 96,
+    "median_cached_tokens": 0.0,
+    "gpu_j_per_nominal_token": [
+      0.8475000949436233,
+      0.8458249206543971,
+      0.8452718912760449
+    ],
+    "window_ledger": [
+      {
+        "seconds": 592.307377655,
+        "joules": 249937.94800001383
+      },
+      {
+        "seconds": 592.348449221,
+        "joules": 249443.91900002956
+      },
+      {
+        "seconds": 592.343970222,
+        "joules": 249280.82400000095
+      }
+    ],
+    "p50_ttft_ms": 738.2688000798225,
+    "p95_ttft_ms": 739.5876990631223
+  },
+  {
+    "device": "NVIDIA H200",
+    "family": "H200",
+    "driver": "550.163.01",
+    "power_limit_w": 700.0,
+    "job_id": "54589498",
+    "runtime": {
+      "gpu": "NVIDIA H200",
+      "device_capability": [
+        9,
+        0
+      ],
+      "torch": "2.6.0",
+      "cuda": "12.4",
+      "transformers": "4.52.3",
+      "attention_backend": "eager",
+      "dtype": "float16",
+      "checkpoint": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "prefix_caching": false,
+      "prefill_chunk": 512,
+      "max_num_seqs": 1
+    },
+    "trace_sha256": {
+      "bridge-101": "74e78ada90cfe5d19386f3de854eaa59446fc935060ca76ca510a9a9cb6e284c",
+      "bridge-202": "29e25d6b2f7520668599ca04423c8b4e5ce4484664843d23dcdf7cb0b34d7fc2",
+      "bridge-303": "b457f222095f829f10c2baedb34ddffc9721215babc8b0c2aa08e4964d825bf5"
+    },
+    "requests": 96,
+    "requests_with_cache_accounting": 96,
+    "median_cached_tokens": 0.0,
+    "gpu_j_per_nominal_token": [
+      0.8547411634657086,
+      0.8651176893444144,
+      0.8700732964409528
+    ],
+    "window_ledger": [
+      {
+        "seconds": 531.455427674,
+        "joules": 252073.42599999905
+      },
+      {
+        "seconds": 537.162360396,
+        "joules": 255133.58799993992
+      },
+      {
+        "seconds": 546.239775049,
+        "joules": 256595.05599999428
+      }
+    ],
+    "p50_ttft_ms": 686.1930739833042,
+    "p95_ttft_ms": 688.6371558066458
+  }
+]

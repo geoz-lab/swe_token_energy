@@ -1,0 +1,38 @@
+{
+  "accounting_snapshot_utc": "2026-12-03T22:56:18Z",
+  "scaling": {
+    "board_to_it_assumption": 1.2,
+    "published_srcf_pue": 1.287,
+    "camx_egrid2023_lb_co2e_per_mwh": 429.983
+  },
+  "by_cohort": {
+    "archived": {
+      "started_allocations": 15,
+      "allocated_cpu_core_hours": 45.874722222222225,
+      "allocated_gpu_hours": 4.935555555555555,
+      "observed_gpu_hours": 2.8200771890083947,
+      "observed_gpu_kwh": 1.250129415420029,
+      "estimated_covered_facility_kwh": 1.9306998691746928,
+      "estimated_covered_kg_co2e": 0.3765579258871846
+    },
+    "pilot": {
+      "started_allocations": 40,
+      "allocated_cpu_core_hours": 52.166111111111114,
+      "allocated_gpu_hours": 9.446111111111112,
+      "observed_gpu_hours": 7.8040122313525,
+      "observed_gpu_kwh": 2.540933888055146,
+      "estimated_covered_facility_kwh": 3.9242182967123673,
+      "estimated_covered_kg_co2e": 0.7653677954462249
+    }
+  },
+  "total": {
+    "started_allocations": 55,
+    "allocated_cpu_core_hours": 98.04083333333334,
+    "allocated_gpu_hours": 14.381666666666666,
+    "observed_gpu_hours": 10.624089420360896,
+    "observed_gpu_kwh": 3.791063303475175,
+    "estimated_covered_facility_kwh": 5.85491816588706,
+    "estimated_covered_kg_co2e": 1.1419257213334095
+  },
+  "boundary": "Sherlock allocation-hours and operational emissions estimated for observed GPU windows"
+}

@@ -14,6 +14,16 @@ set -euo pipefail
 SIF="${VLLM_SIF:?set VLLM_SIF to the vllm .sif path (apptainer pull ... docker://vllm/vllm-openai)}"
 HF_HOME="${HF_HOME:-$GROUP_HOME/hf}"
 
+# Slurm pilots stage this exact revision next to the pinned image. Passing its
+# path avoids a second Hub cache lookup in the container.
+if [[ "${1:-}" == serve && -n "${PILOT_MODEL_REVISION:-}" && "${HF_HUB_OFFLINE:-1}" == 1 ]]; then
+  model="${2:?pass the registered model name}"
+  HF_HOME="$(dirname -- "$SIF")/hf"
+  snapshot="$HF_HOME/hub/models--${model//\//--}/snapshots/$PILOT_MODEL_REVISION"
+  [[ -s "$snapshot/config.json" ]] || { printf 'Pinned checkpoint is missing: %s\n' "$snapshot" >&2; exit 1; }
+  set -- serve "$snapshot" --served-model-name "$model" "${@:3}"
+fi
+
 # Bind the storage the job touches into the container. $GROUP_HOME covers the project tree and the
 # HF cache (default under it); also bind scratch spaces when present. Apptainer shares the host
 # network namespace by default, so a server on 127.0.0.1:PORT inside is reachable on the host.

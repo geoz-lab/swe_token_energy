@@ -1,0 +1,1398 @@
+[
+  {
+    "source": "https://github.com/Climate-REF/climate-ref/pull/1085",
+    "title": "Fix: xfail ozone missing obs",
+    "created_at": "2026-12-02T18:20:33Z",
+    "merged_at": "2026-12-03T05:31:52Z",
+    "commits": [
+      {
+        "sha": "7c841fe3e1a7348d1bcf0b2b9a6afd95f7938982",
+        "date": "2026-12-02T17:49:24Z"
+      },
+      {
+        "sha": "f54dd925ba93136f49d2792067af9993c0434a43",
+        "date": "2026-12-02T18:19:33Z"
+      },
+      {
+        "sha": "1487864aa7c2e8f1dbeff786f86e53c536df7d6d",
+        "date": "2026-12-02T18:24:55Z"
+      }
+    ],
+    "linked": [],
+    "selected_cases": [],
+    "screen": "Insufficient compatible grading fixture or scope for this phase"
+  },
+  {
+    "source": "https://github.com/Dodaflop1/weir/pull/29",
+    "title": "LUC-13: design proposal for fixed-point prices (#2)",
+    "created_at": "2026-12-03T01:27:40Z",
+    "merged_at": "2026-12-03T01:32:51Z",
+    "commits": [
+      {
+        "sha": "f67a4e0af68973e5e4935015ba2bf23ec6944920",
+        "date": "2026-12-03T01:27:29Z"
+      }
+    ],
+    "linked": [
+      {
+        "source": "https://github.com/Dodaflop1/weir/issues/2",
+        "created_at": "2026-12-02T06:33:05Z"
+      }
+    ],
+    "selected_cases": [
+      "Dodaflop1__weir-29-design"
+    ],
+    "screen": "Selected for an eligible scoped workflow"
+  },
+  {
+    "source": "https://github.com/Dodaflop1/weir/pull/30",
+    "title": "LUC-14: design proposal for cross-sectional operations (#4)",
+    "created_at": "2026-12-03T01:34:09Z",
+    "merged_at": "2026-12-03T05:59:45Z",
+    "commits": [
+      {
+        "sha": "250400eac104ae49e51b450f5d3ce91b539dd636",
+        "date": "2026-12-03T01:34:00Z"
+      },
+      {
+        "sha": "6ee1aa2c44e0ff032fc2ac7e09e3a79a48660c84",
+        "date": "2026-12-03T05:49:15Z"
+      },
+      {
+        "sha": "966a599caf71ee2fcc72661a453d62b0ef5bc34f",
+        "date": "2026-12-03T05:49:15Z"
+      }
+    ],
+    "linked": [
+      {
+        "source": "https://github.com/Dodaflop1/weir/issues/4",
+        "created_at": "2026-12-02T06:33:09Z"
+      }
+    ],
+    "selected_cases": [
+      "Dodaflop1__weir-30-design"
+    ],
+    "screen": "Selected for an eligible scoped workflow"
+  },
+  {
+    "source": "https://github.com/Dodaflop1/weir/pull/31",
+    "title": "LUC-15: design proposal for a native Rust API (#6)",
+    "created_at": "2026-12-03T01:34:30Z",
+    "merged_at": "2026-12-03T01:49:26Z",
+    "commits": [
+      {
+        "sha": "1dc0f345473a9edc57d7c237034c3d496b6757aa",
+        "date": "2026-12-03T01:34:22Z"
+      },
+      {
+        "sha": "262f90291076e9838a9b9ffa368721a1d30d57b9",
+        "date": "2026-12-03T01:36:10Z"
+      },
+      {
+        "sha": "622a35ae21bdd1c5508a8ec2e336b008c2a7edf5",
+        "date": "2026-12-03T01:36:17Z"
+      }
+    ],
+    "linked": [
+      {
+        "source": "https://github.com/Dodaflop1/weir/issues/6",
+        "created_at": "2026-12-02T06:33:12Z"
+      }
+    ],
+    "selected_cases": [
+      "Dodaflop1__weir-31-design"
+    ],
+    "screen": "Selected for an eligible scoped workflow"
+  },
+  {
+    "source": "https://github.com/IcodeNet/ai-software-factory/pull/7",
+    "title": "Design: stages as data and a plan stage (proposed, ADR 0130)",
+    "created_at": "2026-12-03T05:51:25Z",
+    "merged_at": "2026-12-03T06:20:10Z",
+    "commits": [
+      {
+        "sha": "b6594453ddcbb4bfcad95b543d0855db61294610",
+        "date": "2026-12-03T05:51:22Z"
+      },
+      {
+        "sha": "cc2ca4435660128469a481bccf452ad2997c88ab",
+        "date": "2026-12-03T06:07:55Z"
+      },
+      {
+        "sha": "2e479ccf2db2a41decb7427e990919bd262bbb43",
+        "date": "2026-12-03T06:11:34Z"
+      },
+      {
+        "sha": "7623270ee694f1555e201b8fbe1d50dfd0b70109",
+        "date": "2026-12-03T06:18:14Z"
+      }
+    ],
+    "linked": [],
+    "selected_cases": [
+      "IcodeNet__ai-software-factory-7-design"
+    ],
+    "screen": "Selected for an eligible scoped workflow"
+  },
+  {
+    "source": "https://github.com/MarkusNeusinger/anyplot/pull/17142",
+    "title": "feat(plotly): implement heatmap-correlation",
+    "created_at": "2026-12-03T06:19:06Z",
+    "merged_at": "2026-12-03T06:23:51Z",
+    "commits": [
+      {
+        "sha": "1f85e13a15538b14311f9e8db9d744c1ed87bff0",
+        "date": "2026-12-03T06:18:17Z"
+      },
+      {
+        "sha": "0e6ee9230f77aa30608e417c5fa763959940330b",
+        "date": "2026-12-03T06:18:27Z"
+      },
+      {
+        "sha": "a037dec19137bef0d0952cce6e2980ac9388e71a",
+        "date": "2026-12-03T06:23:15Z"
+      },
+      {
+        "sha": "14732716d5a43060887631b1f769b258df13e933",
+        "date": "2026-12-03T06:23:42Z"
+      }
+    ],
+    "linked": [
+      {
+        "source": "https://github.com/MarkusNeusinger/anyplot/issues/1948",
+        "created_at": "2025-12-25T08:19:17Z"
+      },
+      {
+        "source": "https://github.com/MarkusNeusinger/anyplot/pull/17136",
+        "created_at": "2026-12-03T06:10:45Z"
+      }
+    ],
+    "selected_cases": [],
+    "screen": "Linked public history predates cutoff"
+  },
+  {
+    "source": "https://github.com/MarkusNeusinger/anyplot/pull/17145",
+    "title": "feat(letsplot): implement heatmap-correlation",
+    "created_at": "2026-12-03T06:21:43Z",
+    "merged_at": "2026-12-03T06:25:59Z",
+    "commits": [
+      {
+        "sha": "77828ec3036bcb32c438007efeb1dae41f63bc35",
+        "date": "2026-12-03T06:20:56Z"
+      },
+      {
+        "sha": "8d5052d3f7a8e49ceea894da2e778a6ac59d2581",
+        "date": "2026-12-03T06:21:04Z"
+      },
+      {
+        "sha": "7fb0cc66a94695e30c3eee311fe2b46430d215b5",
+        "date": "2026-12-03T06:25:22Z"
+      },
+      {
+        "sha": "d9f3e6ce7f3b712729afa50a800922d3c42728a8",
+        "date": "2026-12-03T06:25:51Z"
+      }
+    ],
+    "linked": [
+      {
+        "source": "https://github.com/MarkusNeusinger/anyplot/issues/1948",
+        "created_at": "2025-12-25T08:19:17Z"
+      },
+      {
+        "source": "https://github.com/MarkusNeusinger/anyplot/pull/17139",
+        "created_at": "2026-12-03T06:13:48Z"
+      }
+    ],
+    "selected_cases": [],
+    "screen": "Linked public history predates cutoff"
+  },
+  {
+    "source": "https://github.com/PostHog/posthog/pull/144813",
+    "title": "feat(alerts): add a per-alert setting to skip resolve notifications",
+    "created_at": "2026-11-30T17:18:09Z",
+    "merged_at": "2026-12-03T05:53:19Z",
+    "commits": [
+      {
+        "sha": "6761441932124d8a40384ed39b91ac93147f1419",
+        "date": "2026-11-30T17:08:50Z"
+      },
+      {
+        "sha": "0d2535e419329e457ad65bd5c930c5c0743e4ef8",
+        "date": "2026-12-01T00:53:05Z"
+      },
+      {
+        "sha": "584495f77832a966c4553d564d02722cfb987faa",
+        "date": "2026-12-01T01:40:00Z"
+      },
+      {
+        "sha": "f2541909ce4a4bff41a0bc85ab8744f4e4423bb5",
+        "date": "2026-12-01T01:51:51Z"
+      },
+      {
+        "sha": "b67811844dc842f3e67d5879ab6b48f27192eeb7",
+        "date": "2026-12-02T17:33:31Z"
+      },
+      {
+        "sha": "d434c536549d445ead830c51eaa4fd087e064be3",
+        "date": "2026-12-02T23:32:10Z"
+      }
+    ],
+    "linked": [],
+    "selected_cases": [],
+    "screen": "Insufficient compatible grading fixture or scope for this phase"
+  },
+  {
+    "source": "https://github.com/PostHog/posthog/pull/144839",
+    "title": "feat(logs): let logs alerts turn off resolve notifications",
+    "created_at": "2026-11-30T17:43:44Z",
+    "merged_at": "2026-12-03T05:53:21Z",
+    "commits": [
+      {
+        "sha": "8d2a1bbfa557d1ae126a78b5705717243ecd79fe",
+        "date": "2026-11-30T17:34:03Z"
+      },
+      {
+        "sha": "ecef83bf332eaeb632955c316bfea8ee67f07bfd",
+        "date": "2026-11-30T17:49:02Z"
+      },
+      {
+        "sha": "0752713829d6065b9b1c037e930d9686f1e2f23a",
+        "date": "2026-12-01T00:47:14Z"
+      },
+      {
+        "sha": "0a0f5e4c1c6f9e61dfbe48b448fbed1a0a21555b",
+        "date": "2026-12-01T00:57:12Z"
+      },
+      {
+        "sha": "344e609ccf9cb33811b5d8faadb7f24d8602db5c",
+        "date": "2026-12-01T01:46:05Z"
+      },
+      {
+        "sha": "dae675cd8043c7f96712574ba7e6d7a158b04164",
+        "date": "2026-12-01T01:57:00Z"
+      },
+      {
+        "sha": "9fda69f39c87be1a7446ff5967b79227f6b3af51",
+        "date": "2026-12-02T23:53:36Z"
+      }
+    ],
+    "linked": [],
+    "selected_cases": [],
+    "screen": "Insufficient compatible grading fixture or scope for this phase"
+  },
+  {
+    "source": "https://github.com/astropy/astrowidgets/pull/244",
+    "title": "Apply cuts and stretch in the browser instead of resending the image (bqplot)",
+    "created_at": "2026-11-23T18:12:11Z",
+    "merged_at": "2026-12-02T19:28:45Z",
+    "commits": [
+      {
+        "sha": "9220601ddc90f539aa5504deaa8fd542a3ded634",
+        "date": "2026-11-23T18:11:48Z"
+      },
+      {
+        "sha": "6a51b5f89d9d9217ff090e57888a576ff5f46b58",
+        "date": "2026-11-23T18:12:17Z"
+      },
+      {
+        "sha": "16b3e0dc32c81cb0e04cb0d725f8eff8f460d9af",
+        "date": "2026-12-02T18:30:19Z"
+      },
+      {
+        "sha": "21a7ebd9ab38b6933637b91414520645d2f74be9",
+        "date": "2026-12-02T18:30:51Z"
+      },
+      {
+        "sha": "c424ee56e7558f1a5010fd9a15b93e239becfb36",
+        "date": "2026-12-02T19:07:44Z"
+      }
+    ],
+    "linked": [],
+    "selected_cases": [
+      "astropy__astrowidgets-244",
+      "astropy__astrowidgets-244-review"
+    ],
+    "screen": "Selected for an eligible scoped workflow"
+  },
+  {
+    "source": "https://github.com/astropy/astrowidgets/pull/246",
+    "title": "Send the bqplot image at the resolution the screen needs",
+    "created_at": "2026-12-02T17:29:45Z",
+    "merged_at": "2026-12-02T19:30:51Z",
+    "commits": [
+      {
+        "sha": "9220601ddc90f539aa5504deaa8fd542a3ded634",
+        "date": "2026-11-23T18:11:48Z"
+      },
+      {
+        "sha": "6a51b5f89d9d9217ff090e57888a576ff5f46b58",
+        "date": "2026-11-23T18:12:17Z"
+      },
+      {
+        "sha": "16b3e0dc32c81cb0e04cb0d725f8eff8f460d9af",
+        "date": "2026-12-02T18:30:19Z"
+      },
+      {
+        "sha": "21a7ebd9ab38b6933637b91414520645d2f74be9",
+        "date": "2026-12-02T18:30:51Z"
+      },
+      {
+        "sha": "c424ee56e7558f1a5010fd9a15b93e239becfb36",
+        "date": "2026-12-02T19:07:44Z"
+      },
+      {
+        "sha": "bc386c8534cb8abbb216db1798f9f5b72f1c48b5",
+        "date": "2026-12-02T16:35:25Z"
+      },
+      {
+        "sha": "6feefb405e3b253079d872af06e4efdafe755df1",
+        "date": "2026-12-02T17:13:33Z"
+      },
+      {
+        "sha": "d2ed30b81bd524104a5169fb367d55fd404394cd",
+        "date": "2026-12-02T19:08:30Z"
+      }
+    ],
+    "linked": [
+      {
+        "source": "https://github.com/astropy/astrowidgets/pull/244",
+        "created_at": "2026-11-23T18:12:11Z"
+      }
+    ],
+    "selected_cases": [
+      "astropy__astrowidgets-246-review"
+    ],
+    "screen": "Selected for an eligible scoped workflow"
+  },
+  {
+    "source": "https://github.com/btspoony/mstar-factory/pull/10",
+    "title": "docs(iter-4): close promotion — managed runtime spec and ADR (s04)",
+    "created_at": "2026-12-03T05:56:08Z",
+    "merged_at": "2026-12-03T06:17:19Z",
+    "commits": [
+      {
+        "sha": "3016ab2ebcbffb1dacf5e1e2b1c6872b5a68fa96",
+        "date": "2026-12-03T05:55:22Z"
+      },
+      {
+        "sha": "705e21653f18a0904c833cb157d1c8b29c50afb5",
+        "date": "2026-12-03T05:55:30Z"
+      },
+      {
+        "sha": "679e0c4394f167459aa211fca69ccfac90dcb64a",
+        "date": "2026-12-03T06:02:04Z"
+      },
+      {
+        "sha": "814c62f6451e44cb72905a5504b534cf017c6c44",
+        "date": "2026-12-03T06:07:08Z"
+      },
+      {
+        "sha": "56918f8bf319ee930cf0630a957332f1cb66da56",
+        "date": "2026-12-03T06:13:13Z"
+      }
+    ],
+    "linked": [
+      {
+        "source": "https://github.com/btspoony/mstar-factory/pull/9",
+        "created_at": "2026-12-03T05:52:49Z"
+      }
+    ],
+    "selected_cases": [
+      "btspoony__mstar-factory-10-design",
+      "btspoony__mstar-factory-10-review"
+    ],
+    "screen": "Selected for an eligible scoped workflow"
+  },
+  {
+    "source": "https://github.com/embeddedos-org/eDB/pull/245",
+    "title": "fix(kv): keep a value written while an expired key is being removed",
+    "created_at": "2026-11-26T08:13:06Z",
+    "merged_at": "2026-11-27T18:52:41Z",
+    "commits": [
+      {
+        "sha": "743743ca004b5d58770bc4085700887e81939864",
+        "date": "2026-11-26T08:12:51Z"
+      },
+      {
+        "sha": "ec3d804e22c8809aa1cf26c9820b267a5ca17eee",
+        "date": "2026-11-26T15:47:32Z"
+      },
+      {
+        "sha": "215afb29cf25ffc88c0f354695c63dedf45ff1dc",
+        "date": "2026-11-26T15:50:07Z"
+      },
+      {
+        "sha": "63810dbf6e1ec8c7b2b9866719439db2f19b1a94",
+        "date": "2026-11-26T16:17:36Z"
+      }
+    ],
+    "linked": [
+      {
+        "source": "https://github.com/embeddedos-org/eDB/pull/142",
+        "created_at": "2026-11-17T10:06:56Z"
+      },
+      {
+        "source": "https://github.com/embeddedos-org/eDB/pull/231",
+        "created_at": "2026-11-25T19:30:45Z"
+      },
+      {
+        "source": "https://github.com/embeddedos-org/eDB/pull/233",
+        "created_at": "2026-11-25T19:33:34Z"
+      },
+      {
+        "source": "https://github.com/embeddedos-org/eDB/pull/239",
+        "created_at": "2026-11-25T22:58:01Z"
+      },
+      {
+        "source": "https://github.com/embeddedos-org/eDB/pull/243",
+        "created_at": "2026-11-26T07:42:44Z"
+      },
+      {
+        "source": "https://github.com/embeddedos-org/eDB/issues/244",
+        "created_at": "2026-11-26T07:57:53Z"
+      }
+    ],
+    "selected_cases": [
+      "embeddedos-org__eDB-245"
+    ],
+    "screen": "Selected for an eligible scoped workflow"
+  },
+  {
+    "source": "https://github.com/embeddedos-org/eDB/pull/256",
+    "title": "fix(kv): log a failed get_many() cleanup instead of swallowing it",
+    "created_at": "2026-11-30T18:33:55Z",
+    "merged_at": "2026-11-30T19:15:51Z",
+    "commits": [
+      {
+        "sha": "3b181e47b06ee80911fa2464a50512c8999abe69",
+        "date": "2026-11-30T18:33:46Z"
+      }
+    ],
+    "linked": [
+      {
+        "source": "https://github.com/embeddedos-org/eDB/pull/142",
+        "created_at": "2026-11-17T10:06:56Z"
+      },
+      {
+        "source": "https://github.com/embeddedos-org/eDB/pull/237",
+        "created_at": "2026-11-25T22:44:06Z"
+      },
+      {
+        "source": "https://github.com/embeddedos-org/eDB/pull/245",
+        "created_at": "2026-11-26T08:13:06Z"
+      },
+      {
+        "source": "https://github.com/embeddedos-org/eDB/issues/249",
+        "created_at": "2026-11-26T16:18:19Z"
+      },
+      {
+        "source": "https://github.com/embeddedos-org/eDB/pull/251",
+        "created_at": "2026-11-28T12:41:12Z"
+      },
+      {
+        "source": "https://github.com/embeddedos-org/eDB/pull/254",
+        "created_at": "2026-11-29T18:52:55Z"
+      }
+    ],
+    "selected_cases": [
+      "embeddedos-org__eDB-256-review"
+    ],
+    "screen": "Selected for an eligible scoped workflow"
+  },
+  {
+    "source": "https://github.com/embeddedos-org/eDB/pull/257",
+    "title": "refactor(api): define the paging range once and apply it to every paged route",
+    "created_at": "2026-11-30T19:19:58Z",
+    "merged_at": "2026-12-01T18:56:13Z",
+    "commits": [
+      {
+        "sha": "daadf32e5c0f854ccf7395ff579cf57ea7712746",
+        "date": "2026-11-30T19:19:45Z"
+      },
+      {
+        "sha": "ca86eea8a0d0fcd64b1932e8a6abcd4f7bf50761",
+        "date": "2026-11-30T20:35:39Z"
+      }
+    ],
+    "linked": [],
+    "selected_cases": [],
+    "screen": "Insufficient compatible grading fixture or scope for this phase"
+  },
+  {
+    "source": "https://github.com/embeddedos-org/eDB/pull/259",
+    "title": "fix(kv): log a failed get_many() cleanup before ROLLBACK and survive a failing ROLLBACK",
+    "created_at": "2026-11-30T20:16:35Z",
+    "merged_at": "2026-12-01T19:03:47Z",
+    "commits": [
+      {
+        "sha": "bd845c3107b8aea5818abe1fe59e150520b7c470",
+        "date": "2026-11-30T20:16:27Z"
+      },
+      {
+        "sha": "1202cec295d3230ed7ec9fe96f58e46398980f33",
+        "date": "2026-11-30T21:46:21Z"
+      }
+    ],
+    "linked": [],
+    "selected_cases": [
+      "embeddedos-org__eDB-259",
+      "embeddedos-org__eDB-259-review"
+    ],
+    "screen": "Selected for an eligible scoped workflow"
+  },
+  {
+    "source": "https://github.com/embeddedos-org/eDB/pull/277",
+    "title": "feat(kv): page GET /kv/keys with limit and offset, in key order",
+    "created_at": "2026-12-01T20:08:01Z",
+    "merged_at": "2026-12-02T19:11:32Z",
+    "commits": [
+      {
+        "sha": "f3e51f054a5aa29a60957b25d56fbbd35bb78cc1",
+        "date": "2026-12-01T20:07:47Z"
+      },
+      {
+        "sha": "3f380c35482b373f5717534cae69e366b9b4b808",
+        "date": "2026-12-01T21:07:27Z"
+      },
+      {
+        "sha": "bff564296d658de8094548a1d728a0f82011d32b",
+        "date": "2026-12-01T23:51:21Z"
+      },
+      {
+        "sha": "c98eb173f8e6344c83a73cb8a9e000f54cf6edf3",
+        "date": "2026-12-02T03:09:29Z"
+      }
+    ],
+    "linked": [
+      {
+        "source": "https://github.com/embeddedos-org/eDB/pull/142",
+        "created_at": "2026-11-17T10:06:56Z"
+      },
+      {
+        "source": "https://github.com/embeddedos-org/eDB/pull/257",
+        "created_at": "2026-11-30T19:19:58Z"
+      },
+      {
+        "source": "https://github.com/embeddedos-org/eDB/issues/260",
+        "created_at": "2026-11-30T20:38:47Z"
+      }
+    ],
+    "selected_cases": [
+      "embeddedos-org__eDB-277",
+      "embeddedos-org__eDB-277-review"
+    ],
+    "screen": "Selected for an eligible scoped workflow"
+  },
+  {
+    "source": "https://github.com/embeddedos-org/eDB/pull/282",
+    "title": "fix(graph): validate find_nodes() limit/offset and get_edges() direction in the store",
+    "created_at": "2026-12-01T21:30:27Z",
+    "merged_at": "2026-12-02T19:12:42Z",
+    "commits": [
+      {
+        "sha": "4118766c6462cbdda42820a48510be423e01ed83",
+        "date": "2026-12-01T21:30:14Z"
+      },
+      {
+        "sha": "5463950e5dddb148633125d9409a66efb087164c",
+        "date": "2026-12-01T23:46:53Z"
+      },
+      {
+        "sha": "6d02d9dad19428a8e6eda65f3dc3afa0161cae3d",
+        "date": "2026-12-02T02:59:47Z"
+      }
+    ],
+    "linked": [
+      {
+        "source": "https://github.com/embeddedos-org/eDB/pull/142",
+        "created_at": "2026-11-17T10:06:56Z"
+      },
+      {
+        "source": "https://github.com/embeddedos-org/eDB/issues/206",
+        "created_at": "2026-11-24T10:20:55Z"
+      },
+      {
+        "source": "https://github.com/embeddedos-org/eDB/pull/251",
+        "created_at": "2026-11-28T12:41:12Z"
+      },
+      {
+        "source": "https://github.com/embeddedos-org/eDB/pull/277",
+        "created_at": "2026-12-01T20:08:01Z"
+      }
+    ],
+    "selected_cases": [],
+    "screen": "Linked public history predates cutoff"
+  },
+  {
+    "source": "https://github.com/embeddedos-org/eDB/pull/283",
+    "title": "fix(store): check limit and offset in RelationalStore.select() and AuditLogger.get_logs()",
+    "created_at": "2026-12-01T21:54:12Z",
+    "merged_at": "2026-12-02T19:13:27Z",
+    "commits": [
+      {
+        "sha": "2264c9fa4a6a28aea2a2e7aea9b37f2ffe8c1e4a",
+        "date": "2026-12-01T21:49:24Z"
+      },
+      {
+        "sha": "03c0d860caddc39634f3d73edd7c3709858604a2",
+        "date": "2026-12-01T22:47:02Z"
+      },
+      {
+        "sha": "15c2cd143335b1c8bc088924842f6dbf5e9d9c4e",
+        "date": "2026-12-01T23:43:10Z"
+      },
+      {
+        "sha": "dd132cb13ed019a29bdcc53e62701bc3ff67dfd8",
+        "date": "2026-12-02T03:01:46Z"
+      }
+    ],
+    "linked": [],
+    "selected_cases": [],
+    "screen": "Insufficient compatible grading fixture or scope for this phase"
+  },
+  {
+    "source": "https://github.com/embeddedos-org/eDB/pull/292",
+    "title": "fix(engine): discard the connection after a failed ROLLBACK, so later writes are not lost",
+    "created_at": "2026-12-02T03:54:30Z",
+    "merged_at": "2026-12-02T19:09:50Z",
+    "commits": [
+      {
+        "sha": "cf6e01627ccc5a6c6b27eeec47ece153d82a69d8",
+        "date": "2026-12-02T03:54:15Z"
+      },
+      {
+        "sha": "f18dd1b84776ae277e696d1b77630d0629010875",
+        "date": "2026-12-02T07:38:05Z"
+      },
+      {
+        "sha": "35b26e0170adb5086025bcdc275316c314cddd64",
+        "date": "2026-12-02T08:12:14Z"
+      },
+      {
+        "sha": "8f801c2519e1a3ca3a93b769db6271149503c145",
+        "date": "2026-12-02T08:58:32Z"
+      }
+    ],
+    "linked": [
+      {
+        "source": "https://github.com/embeddedos-org/eDB/pull/142",
+        "created_at": "2026-11-17T10:06:56Z"
+      },
+      {
+        "source": "https://github.com/embeddedos-org/eDB/issues/267",
+        "created_at": "2026-12-01T00:12:21Z"
+      },
+      {
+        "source": "https://github.com/embeddedos-org/eDB/issues/291",
+        "created_at": "2026-12-02T03:51:23Z"
+      }
+    ],
+    "selected_cases": [
+      "embeddedos-org__eDB-292",
+      "embeddedos-org__eDB-292-review"
+    ],
+    "screen": "Selected for an eligible scoped workflow"
+  },
+  {
+    "source": "https://github.com/jsugg/ser/pull/213",
+    "title": "docs(adr): propose ADR 0009 for offline ONNX Runtime Int8 medium encoder",
+    "created_at": "2026-12-03T05:58:47Z",
+    "merged_at": "2026-12-03T06:14:58Z",
+    "commits": [
+      {
+        "sha": "1b378a27dc93cc5b97fb026af979cead97016282",
+        "date": "2026-12-03T05:45:29Z"
+      }
+    ],
+    "linked": [],
+    "selected_cases": [
+      "jsugg__ser-213-design"
+    ],
+    "screen": "Selected for an eligible scoped workflow"
+  },
+  {
+    "source": "https://github.com/meichthys/churchit/pull/342",
+    "title": "fix(missions): Place the missionary map pin from an address",
+    "created_at": "2026-12-01T22:06:24Z",
+    "merged_at": "2026-12-03T05:00:43Z",
+    "commits": [
+      {
+        "sha": "d521aa8b22ab0786a6ee9ee68b3c4eeebb2a1cb5",
+        "date": "2026-12-01T22:06:08Z"
+      },
+      {
+        "sha": "3a419b3693447354ca3210deb0d31fb2f417622e",
+        "date": "2026-12-03T04:50:15Z"
+      },
+      {
+        "sha": "753885c872d5447e2a8ff324d552de5474ca38f1",
+        "date": "2026-12-03T04:58:46Z"
+      }
+    ],
+    "linked": [
+      {
+        "source": "https://github.com/meichthys/churchit/issues/296",
+        "created_at": "2026-11-18T19:49:32Z"
+      }
+    ],
+    "selected_cases": [],
+    "screen": "Linked public history predates cutoff"
+  },
+  {
+    "source": "https://github.com/modelscope/evalscope/pull/2275",
+    "title": "fix(perf): honor min_tokens in the Anthropic adapter",
+    "created_at": "2026-12-01T02:48:28Z",
+    "merged_at": "2026-12-03T04:11:41Z",
+    "commits": [
+      {
+        "sha": "5f6f2e5ee94c5642e2c54bab1ef0349e4a4d17ea",
+        "date": "2026-12-01T02:48:13Z"
+      },
+      {
+        "sha": "c391c592407a4912a3ce52fd61421b876f7d65eb",
+        "date": "2026-12-01T03:12:35Z"
+      },
+      {
+        "sha": "a7f83de0202e94aff1edd5c98a302a634812018e",
+        "date": "2026-12-01T03:31:53Z"
+      },
+      {
+        "sha": "421b99d3e228d93aadbb058ea7bbf652d50c381b",
+        "date": "2026-12-03T02:04:19Z"
+      },
+      {
+        "sha": "27ef03f8fc0fc17f903f5e96f10b86b49ef83229",
+        "date": "2026-12-03T03:37:04Z"
+      }
+    ],
+    "linked": [
+      {
+        "source": "https://github.com/modelscope/evalscope/issues/2238",
+        "created_at": "2026-11-27T13:15:14Z"
+      }
+    ],
+    "selected_cases": [
+      "modelscope__evalscope-2275-review"
+    ],
+    "screen": "Selected for an eligible scoped workflow"
+  },
+  {
+    "source": "https://github.com/pytest-dev/pytest/pull/15416",
+    "title": "Do not fail the session when a tmp_path symlink cannot be resolved",
+    "created_at": "2026-11-19T09:22:37Z",
+    "merged_at": "2026-11-27T17:35:34Z",
+    "commits": [
+      {
+        "sha": "e5967d5cab0b822b92b155226a8cf64b1834d48b",
+        "date": "2026-11-19T09:22:21Z"
+      },
+      {
+        "sha": "fe27b0d5932a2c341701252dffb7c8a94b3f7b48",
+        "date": "2026-11-19T09:22:48Z"
+      },
+      {
+        "sha": "6f5db4adf858ab163cf06bebd0085a7edc1847e3",
+        "date": "2026-11-27T15:01:53Z"
+      }
+    ],
+    "linked": [
+      {
+        "source": "https://github.com/pytest-dev/pytest/pull/15174",
+        "created_at": "2026-10-13T19:13:46Z"
+      }
+    ],
+    "selected_cases": [],
+    "screen": "Linked public history predates cutoff"
+  },
+  {
+    "source": "https://github.com/pytest-dev/pytest/pull/15433",
+    "title": "Warn when `monkeypatch.setenv(prepend=...)` hits a set but empty variable, add `empty=`",
+    "created_at": "2026-11-22T22:03:27Z",
+    "merged_at": "2026-11-28T19:31:31Z",
+    "commits": [
+      {
+        "sha": "77522d36c8bae3f2178edfacce44e3219ade4142",
+        "date": "2026-11-22T21:41:27Z"
+      },
+      {
+        "sha": "4d2206481453abebdddb58d3345fae328d847077",
+        "date": "2026-11-26T03:25:44Z"
+      },
+      {
+        "sha": "17f6436745482791497fd7a9b79b0c48de94d377",
+        "date": "2026-11-27T03:15:01Z"
+      }
+    ],
+    "linked": [
+      {
+        "source": "https://github.com/pytest-dev/pytest/issues/15432",
+        "created_at": "2026-11-22T21:58:56Z"
+      }
+    ],
+    "selected_cases": [
+      "pytest-dev__pytest-15433"
+    ],
+    "screen": "Selected for an eligible scoped workflow"
+  },
+  {
+    "source": "https://github.com/pytest-dev/pytest/pull/15439",
+    "title": "fixtures: finalize scope-widened function fixtures on dependency change",
+    "created_at": "2026-11-23T16:34:56Z",
+    "merged_at": "2026-11-24T17:52:44Z",
+    "commits": [
+      {
+        "sha": "a8dc0bec59b2f9699d895a24f4b19d5f217d4b79",
+        "date": "2026-11-23T16:34:44Z"
+      }
+    ],
+    "linked": [
+      {
+        "source": "https://github.com/pytest-dev/pytest/pull/15224",
+        "created_at": "2026-10-19T20:33:22Z"
+      },
+      {
+        "source": "https://github.com/pytest-dev/pytest/issues/15436",
+        "created_at": "2026-11-23T03:25:12Z"
+      }
+    ],
+    "selected_cases": [],
+    "screen": "Linked public history predates cutoff"
+  },
+  {
+    "source": "https://github.com/pytest-dev/pytest/pull/15454",
+    "title": "junitxml: use forward slashes in the testcase file attribute",
+    "created_at": "2026-11-25T03:02:39Z",
+    "merged_at": "2026-11-30T05:59:56Z",
+    "commits": [
+      {
+        "sha": "c06ded0631dff04ce2b13746f76afb014eb1b4e3",
+        "date": "2026-11-25T03:02:08Z"
+      },
+      {
+        "sha": "77def770eaf2697915c2ffd6f77f0ac5b7d11cd2",
+        "date": "2026-11-30T00:39:40Z"
+      }
+    ],
+    "linked": [
+      {
+        "source": "https://github.com/pytest-dev/pytest/issues/15453",
+        "created_at": "2026-11-25T02:19:23Z"
+      }
+    ],
+    "selected_cases": [],
+    "screen": "Offline baseline gate not met. The regression targets Windows paths and Linux test collection lacked xmlschema."
+  },
+  {
+    "source": "https://github.com/pytest-dev/pytest/pull/15458",
+    "title": "Fix two races between cleanups of the same temporary root",
+    "created_at": "2026-11-25T15:22:36Z",
+    "merged_at": "2026-11-27T13:40:00Z",
+    "commits": [
+      {
+        "sha": "a0f85117f6b9ce4f5bc44604301298a74b6ee0a8",
+        "date": "2026-11-23T15:13:05Z"
+      },
+      {
+        "sha": "e8600cffda9fbf54f5fe11bf3ae3abebab73240a",
+        "date": "2026-11-25T15:33:40Z"
+      },
+      {
+        "sha": "3130b57fc7138b972afbbed56cab26a81761486b",
+        "date": "2026-11-25T18:42:25Z"
+      }
+    ],
+    "linked": [
+      {
+        "source": "https://github.com/pytest-dev/pytest/issues/15435",
+        "created_at": "2026-11-22T23:28:23Z"
+      }
+    ],
+    "selected_cases": [],
+    "screen": "Insufficient compatible grading fixture or scope for this phase"
+  },
+  {
+    "source": "https://github.com/pytest-dev/pytest/pull/15468",
+    "title": "Restore logger state after --log-disable",
+    "created_at": "2026-11-27T08:51:05Z",
+    "merged_at": "2026-11-27T17:44:06Z",
+    "commits": [
+      {
+        "sha": "430ba35ae748e85cbd49c426374b722620fe824b",
+        "date": "2026-11-27T08:25:20Z"
+      },
+      {
+        "sha": "73c31dff7af5da8b3d3195d90a4cb481b881afd3",
+        "date": "2026-11-27T08:51:36Z"
+      }
+    ],
+    "linked": [],
+    "selected_cases": [
+      "pytest-dev__pytest-15468"
+    ],
+    "screen": "Selected for an eligible scoped workflow"
+  },
+  {
+    "source": "https://github.com/pytest-dev/pytest/pull/15476",
+    "title": "fix(rewrite): skip assertion rewriting in class bodies",
+    "created_at": "2026-11-28T02:52:17Z",
+    "merged_at": "2026-11-29T14:26:37Z",
+    "commits": [
+      {
+        "sha": "85af947658f1005df1b0f235d1656b11745bc7aa",
+        "date": "2026-11-28T02:52:10Z"
+      },
+      {
+        "sha": "a9b13b48e194c503396a0e5d3f130a586c92d599",
+        "date": "2026-11-28T08:42:57Z"
+      }
+    ],
+    "linked": [
+      {
+        "source": "https://github.com/pytest-dev/pytest/issues/9582",
+        "created_at": "2022-01-31T12:12:40Z"
+      }
+    ],
+    "selected_cases": [],
+    "screen": "Linked public history predates cutoff"
+  },
+  {
+    "source": "https://github.com/pytest-dev/pytest/pull/15482",
+    "title": "Do not import conftest.py twice for paths differing only in case",
+    "created_at": "2026-11-28T10:15:41Z",
+    "merged_at": "2026-11-28T16:44:54Z",
+    "commits": [
+      {
+        "sha": "4aab11fa64c525593378b5178e4e76fdeb678fc3",
+        "date": "2026-11-28T10:08:56Z"
+      }
+    ],
+    "linked": [
+      {
+        "source": "https://github.com/pytest-dev/pytest/pull/6523",
+        "created_at": "2020-01-21T12:34:22Z"
+      },
+      {
+        "source": "https://github.com/pytest-dev/pytest/issues/9765",
+        "created_at": "2022-03-14T10:33:31Z"
+      },
+      {
+        "source": "https://github.com/pytest-dev/pytest/issues/13296",
+        "created_at": "2025-03-14T11:12:41Z"
+      }
+    ],
+    "selected_cases": [],
+    "screen": "Linked public history predates cutoff"
+  },
+  {
+    "source": "https://github.com/pytest-dev/pytest/pull/15486",
+    "title": "approx: don't require abs() for non-numeric values when rel is passed",
+    "created_at": "2026-11-28T13:15:22Z",
+    "merged_at": "2026-11-29T06:18:24Z",
+    "commits": [
+      {
+        "sha": "7944e237804c504619bb22c7f7a3575a30294b43",
+        "date": "2026-11-28T13:08:23Z"
+      }
+    ],
+    "linked": [
+      {
+        "source": "https://github.com/pytest-dev/pytest/pull/14647",
+        "created_at": "2026-06-23T16:52:32Z"
+      },
+      {
+        "source": "https://github.com/pytest-dev/pytest/issues/15412",
+        "created_at": "2026-11-17T13:30:31Z"
+      }
+    ],
+    "selected_cases": [],
+    "screen": "Linked public history predates cutoff"
+  },
+  {
+    "source": "https://github.com/pytest-dev/pytest/pull/15497",
+    "title": "Do not share --basetemp between tests in Pytester.runpytest",
+    "created_at": "2026-11-29T06:32:03Z",
+    "merged_at": "2026-11-29T13:51:24Z",
+    "commits": [
+      {
+        "sha": "d02ef191078f9d84b8dfd0792a0b4061d11a80aa",
+        "date": "2026-11-28T10:21:25Z"
+      },
+      {
+        "sha": "b7cd93c1ab3379a242dcd2a52a840eac5eec90b0",
+        "date": "2026-11-29T09:11:10Z"
+      },
+      {
+        "sha": "6487e0a0a0e38556f586031feb07ea8097232008",
+        "date": "2026-11-29T10:06:38Z"
+      }
+    ],
+    "linked": [
+      {
+        "source": "https://github.com/pytest-dev/pytest/issues/12731",
+        "created_at": "2024-08-21T22:00:28Z"
+      }
+    ],
+    "selected_cases": [],
+    "screen": "Linked public history predates cutoff"
+  },
+  {
+    "source": "https://github.com/python-attrs/attrs/pull/1675",
+    "title": "typing: Add `__call__` to the `attrs.Converter` stubs",
+    "created_at": "2026-12-01T09:13:56Z",
+    "merged_at": "2026-12-01T09:28:03Z",
+    "commits": [
+      {
+        "sha": "67ffe4a5745c5096d1f0d307e38005aba6290d90",
+        "date": "2026-12-01T09:06:26Z"
+      }
+    ],
+    "linked": [
+      {
+        "source": "https://github.com/astral-sh/ty/issues/5156",
+        "created_at": "2026-12-01T07:14:05Z"
+      }
+    ],
+    "selected_cases": [
+      "python-attrs__attrs-1675"
+    ],
+    "screen": "Selected for an eligible scoped workflow"
+  },
+  {
+    "source": "https://github.com/sympy/sympy/pull/31371",
+    "title": "Normalize hypergeometric ratios and cancel removable Gosper endpoints",
+    "created_at": "2026-11-27T07:11:14Z",
+    "merged_at": "2026-12-03T03:53:38Z",
+    "commits": [
+      {
+        "sha": "10c259f0a111589707af92a7d52e146db3a0322d",
+        "date": "2026-11-30T20:09:33Z"
+      },
+      {
+        "sha": "14fb99d75105e742e71333018b710c29b8b0a183",
+        "date": "2026-11-30T20:09:45Z"
+      },
+      {
+        "sha": "4795d4d532974cfe2f483829512d74f953ded308",
+        "date": "2026-11-30T23:36:54Z"
+      },
+      {
+        "sha": "81d55e898738a1da803ce9b5c06df1a52b6fce8f",
+        "date": "2026-12-01T00:10:03Z"
+      },
+      {
+        "sha": "07a2c0a886612c5c4ab02bdde4dcbf308d114206",
+        "date": "2026-12-01T00:17:30Z"
+      },
+      {
+        "sha": "7b27a432dd8cc22f206ccad16d45134e34bcfda8",
+        "date": "2026-12-01T00:25:03Z"
+      },
+      {
+        "sha": "ffa0ce882a17fa0474e62353aa52b87802a34438",
+        "date": "2026-12-01T19:53:36Z"
+      },
+      {
+        "sha": "87139986d4049e4f04588b97f75342a0b5d17d63",
+        "date": "2026-12-01T23:33:58Z"
+      }
+    ],
+    "linked": [],
+    "selected_cases": [
+      "sympy__sympy-31371"
+    ],
+    "screen": "Selected for an eligible scoped workflow"
+  },
+  {
+    "source": "https://github.com/sympy/sympy/pull/31436",
+    "title": "🤖 core: stop star-import from exposing evalf and release modules",
+    "created_at": "2026-11-30T18:36:17Z",
+    "merged_at": "2026-12-03T04:55:04Z",
+    "commits": [
+      {
+        "sha": "001d9a7ff645ce9f32748deb9a8ebfcce93ab82f",
+        "date": "2026-11-30T16:47:20Z"
+      },
+      {
+        "sha": "7b1d682d515f12302d620675629709477e981722",
+        "date": "2026-11-30T16:47:45Z"
+      },
+      {
+        "sha": "b1aeb120047bdbb603fd4526c2e160a3c344202c",
+        "date": "2026-11-30T19:20:47Z"
+      },
+      {
+        "sha": "db489dcd115f6b1b88817f735160c14062195902",
+        "date": "2026-12-01T08:16:22Z"
+      }
+    ],
+    "linked": [
+      {
+        "source": "https://github.com/sympy/sympy/issues/5315",
+        "created_at": "2011-03-18T15:20:07Z"
+      }
+    ],
+    "selected_cases": [],
+    "screen": "Linked public history predates cutoff"
+  },
+  {
+    "source": "https://github.com/sympy/sympy/pull/31471",
+    "title": "save redundant multiplication in each Newton step of `rs_LambertW`",
+    "created_at": "2026-12-02T02:13:04Z",
+    "merged_at": "2026-12-02T21:52:21Z",
+    "commits": [
+      {
+        "sha": "fddfe6d7aa269a324f35c557a0b15de1becb5afe",
+        "date": "2026-12-02T01:01:54Z"
+      },
+      {
+        "sha": "c069ffc1bf57a786f88440ebd4f2294e8e268199",
+        "date": "2026-12-02T14:31:54Z"
+      }
+    ],
+    "linked": [],
+    "selected_cases": [],
+    "screen": "Insufficient compatible grading fixture or scope for this phase"
+  },
+  {
+    "source": "https://github.com/sympy/sympy/pull/31476",
+    "title": "Reorder if-block test to delay expensive assumption inference",
+    "created_at": "2026-12-02T04:04:28Z",
+    "merged_at": "2026-12-03T02:31:23Z",
+    "commits": [
+      {
+        "sha": "05ebefbbf42365200bc7890c2c3aa3169d76a146",
+        "date": "2026-12-02T04:00:46Z"
+      },
+      {
+        "sha": "4e44d13723070492443990437089da5617b41948",
+        "date": "2026-12-02T04:00:54Z"
+      },
+      {
+        "sha": "55b2827fabd77bd29a01c0fb64ba0a404ec6434f",
+        "date": "2026-12-02T04:54:05Z"
+      },
+      {
+        "sha": "a779b8c499559724c10b82465a5269e0825994b0",
+        "date": "2026-12-02T04:54:08Z"
+      },
+      {
+        "sha": "f3105a70351f4a85c3ef2cc49756a8787b9a4e18",
+        "date": "2026-12-02T18:20:32Z"
+      }
+    ],
+    "linked": [
+      {
+        "source": "https://github.com/sympy/sympy/issues/11252",
+        "created_at": "2016-06-18T10:31:13Z"
+      },
+      {
+        "source": "https://github.com/sympy/sympy/issues/24565",
+        "created_at": "2023-01-21T14:43:28Z"
+      }
+    ],
+    "selected_cases": [],
+    "screen": "Linked public history predates cutoff"
+  },
+  {
+    "source": "https://github.com/sympy/sympy/pull/31481",
+    "title": "🤖 external: add __floor__ and __ceil__ to PythonMPQ",
+    "created_at": "2026-12-02T05:10:04Z",
+    "merged_at": "2026-12-03T03:35:23Z",
+    "commits": [
+      {
+        "sha": "fa0b11767922e6e675d3af3d8b49d7ca40459fbd",
+        "date": "2026-12-02T05:09:50Z"
+      },
+      {
+        "sha": "72e92b04251a23b261b685523b8eee1860dd5a5a",
+        "date": "2026-12-02T10:59:08Z"
+      }
+    ],
+    "linked": [
+      {
+        "source": "https://github.com/sympy/sympy/issues/31479",
+        "created_at": "2026-12-02T04:47:20Z"
+      }
+    ],
+    "selected_cases": [
+      "sympy__sympy-31481"
+    ],
+    "screen": "Selected for an eligible scoped workflow"
+  },
+  {
+    "source": "https://github.com/takuizum/flexpydcm/pull/15",
+    "title": "feat(result): item and item-pair fit statistics (item_fit, item_pair_fit)",
+    "created_at": "2026-12-03T06:19:41Z",
+    "merged_at": "2026-12-03T06:25:55Z",
+    "commits": [
+      {
+        "sha": "98052207bc3bebd9ad554c3437b68730e2fb21e2",
+        "date": "2026-12-03T06:19:37Z"
+      }
+    ],
+    "linked": [
+      {
+        "source": "https://github.com/takuizum/flexpydcm/issues/5",
+        "created_at": "2026-12-03T04:34:11Z"
+      },
+      {
+        "source": "https://github.com/takuizum/flexpydcm/issues/8",
+        "created_at": "2026-12-03T04:34:17Z"
+      },
+      {
+        "source": "https://github.com/takuizum/flexpydcm/issues/10",
+        "created_at": "2026-12-03T04:34:22Z"
+      },
+      {
+        "source": "https://github.com/takuizum/flexpydcm/pull/14",
+        "created_at": "2026-12-03T06:12:18Z"
+      }
+    ],
+    "selected_cases": [
+      "takuizum__flexpydcm-15"
+    ],
+    "screen": "Selected for an eligible scoped workflow"
+  },
+  {
+    "source": "https://github.com/tiny-terminal/brain/pull/807",
+    "title": "I undo my own change when it made things worse, and send the cause to whoever can fix it",
+    "created_at": "2026-12-02T17:31:13Z",
+    "merged_at": "2026-12-03T06:15:45Z",
+    "commits": [
+      {
+        "sha": "c0be1730b9d96ba75526914d825f2147750c8f4e",
+        "date": "2026-12-02T17:30:33Z"
+      },
+      {
+        "sha": "ff12ce0ab9fa15603855e632a0ee22b67da6d227",
+        "date": "2026-12-02T19:11:11Z"
+      },
+      {
+        "sha": "edb046bd52db110f100df55f321c8c8a6ab5d03b",
+        "date": "2026-12-02T20:20:57Z"
+      },
+      {
+        "sha": "20384a138f4f9eecbbe8df2f176366e679a06e85",
+        "date": "2026-12-02T20:34:35Z"
+      },
+      {
+        "sha": "e44fdd84fc5ad9e07a75bcb9158fee765a06c600",
+        "date": "2026-12-02T20:34:46Z"
+      },
+      {
+        "sha": "56701f3a8209632e95d5d77e00e224690e23b71a",
+        "date": "2026-12-02T20:54:58Z"
+      },
+      {
+        "sha": "136d702b23ef1a9899b60dc4e2bfce80ab30a65f",
+        "date": "2026-12-02T21:40:06Z"
+      },
+      {
+        "sha": "5f70b4c3194f019d416c3837365ec24724e15d5a",
+        "date": "2026-12-02T21:41:49Z"
+      },
+      {
+        "sha": "5a2a5023b941fe52600b6f906ae1e7ac6f8ae6d2",
+        "date": "2026-12-02T21:42:30Z"
+      },
+      {
+        "sha": "f92e0b1707bb487cc7d3e3cb0994add4bfa98a6b",
+        "date": "2026-12-02T21:43:26Z"
+      },
+      {
+        "sha": "2985b23abad6b93b4b4b810c54301626cb262a9f",
+        "date": "2026-12-02T23:01:30Z"
+      },
+      {
+        "sha": "af65f75902b59ea24862d1b86ad49050da28d8fd",
+        "date": "2026-12-02T23:26:36Z"
+      }
+    ],
+    "linked": [],
+    "selected_cases": [],
+    "screen": "Insufficient compatible grading fixture or scope for this phase"
+  },
+  {
+    "source": "https://github.com/unkn0wn1/skewstone/pull/49",
+    "title": "docs: ADR 0025 multisite delivery plan",
+    "created_at": "2026-12-03T06:01:50Z",
+    "merged_at": "2026-12-03T06:24:08Z",
+    "commits": [
+      {
+        "sha": "efa477cd1cccbb5064f1d314cdc8c63d3fe2ab4d",
+        "date": "2026-12-03T06:01:15Z"
+      }
+    ],
+    "linked": [
+      {
+        "source": "https://github.com/unkn0wn1/skewstone/pull/2",
+        "created_at": "2026-11-22T01:18:22Z"
+      }
+    ],
+    "selected_cases": [
+      "unkn0wn1__skewstone-49-design"
+    ],
+    "screen": "Selected for an eligible scoped workflow"
+  },
+  {
+    "source": "https://github.com/wkentaro/labelme/pull/3220",
+    "title": "docs(adr): record that the Document owns the live Annotation",
+    "created_at": "2026-12-03T02:39:53Z",
+    "merged_at": "2026-12-03T06:17:15Z",
+    "commits": [
+      {
+        "sha": "efcad844193addda26110f7103724c5cfea4d21d",
+        "date": "2026-12-03T02:39:40Z"
+      },
+      {
+        "sha": "06415a64bae7a0d3a166bffd71cd046b12b0087c",
+        "date": "2026-12-03T02:39:40Z"
+      },
+      {
+        "sha": "fe135c910f75d17cb2c241785cabf01deb973ed2",
+        "date": "2026-12-03T02:50:48Z"
+      },
+      {
+        "sha": "72289ea89f918d285c2aaa9bf37cb9e2534a051f",
+        "date": "2026-12-03T03:07:14Z"
+      },
+      {
+        "sha": "aa809a2741b89443ca5245cd279f887404b216a7",
+        "date": "2026-12-03T03:14:01Z"
+      },
+      {
+        "sha": "56b43d0058833f5fba5889da490c4930eddbdf2f",
+        "date": "2026-12-03T04:23:28Z"
+      },
+      {
+        "sha": "934e23b473a4b09edc173c2bc5ab240b23fee774",
+        "date": "2026-12-03T04:24:21Z"
+      },
+      {
+        "sha": "a2e6f572da6c4ea707e7a5b0a2b18587a619edbb",
+        "date": "2026-12-03T04:51:25Z"
+      }
+    ],
+    "linked": [
+      {
+        "source": "https://github.com/wkentaro/labelme/pull/3212",
+        "created_at": "2026-12-01T03:10:50Z"
+      },
+      {
+        "source": "https://github.com/wkentaro/labelme/pull/3214",
+        "created_at": "2026-12-01T12:12:12Z"
+      },
+      {
+        "source": "https://github.com/wkentaro/labelme/pull/3215",
+        "created_at": "2026-12-01T15:01:43Z"
+      },
+      {
+        "source": "https://github.com/wkentaro/labelme/pull/3219",
+        "created_at": "2026-12-03T02:20:42Z"
+      }
+    ],
+    "selected_cases": [
+      "wkentaro__labelme-3220-design"
+    ],
+    "screen": "Selected for an eligible scoped workflow"
+  }
+]

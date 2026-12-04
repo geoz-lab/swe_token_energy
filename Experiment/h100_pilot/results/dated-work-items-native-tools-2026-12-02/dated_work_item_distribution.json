@@ -1,0 +1,5046 @@
+{
+  "public_artifact_cutoff_utc": "2026-11-19T00:00:00Z",
+  "models": {
+    "gpt-6.2-sol": "GPT-6.2 Sol",
+    "claude-fable-5-2": "Claude Fable 5.2",
+    "gemini-4-neon": "Gemini 4 Neon"
+  },
+  "model_release_dates": {
+    "gpt-6.2-sol": "2026-11-17",
+    "claude-fable-5-2": "2026-11-09",
+    "gemini-4-neon": "2026-11-18"
+  },
+  "distinct_source_pulls": 22,
+  "summary": {
+    "tasks": 27,
+    "repos": 13,
+    "assigned": 81,
+    "complete": 79,
+    "accepted": 49,
+    "output_cap_finishes": 2,
+    "outcomes": {
+      "no_submission": 20,
+      "provider_refusal": 8,
+      "incomplete": 2,
+      "accepted": 49,
+      "rubric_failure": 2
+    },
+    "p10_p50_p90": {
+      "input_tokens": [
+        139.6,
+        578.0,
+        51829.8
+      ],
+      "generated_tokens": [
+        341.0,
+        1609.0,
+        5808.2
+      ],
+      "total_tokens": [
+        724.8,
+        4104.0,
+        53352.6
+      ]
+    }
+  },
+  "by_model": {
+    "gpt-6.2-sol": {
+      "tasks": 27,
+      "repos": 13,
+      "assigned": 27,
+      "complete": 26,
+      "accepted": 17,
+      "output_cap_finishes": 0,
+      "outcomes": {
+        "no_submission": 8,
+        "incomplete": 1,
+        "accepted": 17,
+        "rubric_failure": 1
+      },
+      "p10_p50_p90": {
+        "input_tokens": [
+          116.5,
+          453.0,
+          55261.0
+        ],
+        "generated_tokens": [
+          180.5,
+          601.0,
+          1901.0
+        ],
+        "total_tokens": [
+          494.5,
+          818.5,
+          57010.0
+        ]
+      }
+    },
+    "claude-fable-5-2": {
+      "tasks": 27,
+      "repos": 13,
+      "assigned": 27,
+      "complete": 27,
+      "accepted": 17,
+      "output_cap_finishes": 1,
+      "outcomes": {
+        "no_submission": 2,
+        "provider_refusal": 8,
+        "accepted": 17
+      },
+      "p10_p50_p90": {
+        "input_tokens": [
+          187.0,
+          871.0,
+          66836.6
+        ],
+        "generated_tokens": [
+          818.0,
+          1631.0,
+          3616.2
+        ],
+        "total_tokens": [
+          1857.6,
+          4192.0,
+          68268.4
+        ]
+      }
+    },
+    "gemini-4-neon": {
+      "tasks": 27,
+      "repos": 13,
+      "assigned": 27,
+      "complete": 26,
+      "accepted": 15,
+      "output_cap_finishes": 1,
+      "outcomes": {
+        "no_submission": 10,
+        "incomplete": 1,
+        "accepted": 15,
+        "rubric_failure": 1
+      },
+      "p10_p50_p90": {
+        "input_tokens": [
+          144.5,
+          513.0,
+          20723.5
+        ],
+        "generated_tokens": [
+          501.0,
+          3428.5,
+          8371.0
+        ],
+        "total_tokens": [
+          2556.5,
+          6128.0,
+          25541.0
+        ]
+      }
+    }
+  },
+  "by_category": {
+    "New features": {
+      "tasks": 5,
+      "repos": 5,
+      "assigned": 15,
+      "complete": 14,
+      "accepted": 1,
+      "output_cap_finishes": 1,
+      "outcomes": {
+        "no_submission": 11,
+        "provider_refusal": 2,
+        "incomplete": 1,
+        "accepted": 1
+      },
+      "p10_p50_p90": {
+        "input_tokens": [
+          6954.3,
+          19075.5,
+          82079.9
+        ],
+        "generated_tokens": [
+          526.4,
+          1933.0,
+          7240.5
+        ],
+        "total_tokens": [
+          7717.7,
+          25272.5,
+          83785.6
+        ]
+      },
+      "paired": {
+        "tasks": 4,
+        "repos": 4,
+        "assigned": 12,
+        "complete": 12,
+        "accepted": 1,
+        "output_cap_finishes": 0,
+        "outcomes": {
+          "no_submission": 10,
+          "provider_refusal": 1,
+          "accepted": 1
+        },
+        "p10_p50_p90": {
+          "input_tokens": [
+            5506.1,
+            24552.0,
+            85863.3
+          ],
+          "generated_tokens": [
+            506.8,
+            1933.0,
+            4229.3
+          ],
+          "total_tokens": [
+            6091.9,
+            28052.0,
+            87449.2
+          ]
+        }
+      },
+      "repo_bootstrap_95pct_total_median": [
+        19411.0,
+        67063.5
+      ],
+      "by_model": {
+        "gpt-6.2-sol": {
+          "tasks": 5,
+          "repos": 5,
+          "assigned": 5,
+          "complete": 4,
+          "accepted": 0,
+          "output_cap_finishes": 0,
+          "outcomes": {
+            "no_submission": 4,
+            "incomplete": 1
+          },
+          "p10_p50_p90": {
+            "input_tokens": [
+              4479.6,
+              8578.5,
+              51899.1
+            ],
+            "generated_tokens": [
+              421.4,
+              765.0,
+              1797.4
+            ],
+            "total_tokens": [
+              4901.0,
+              9343.5,
+              53696.5
+            ]
+          }
+        },
+        "claude-fable-5-2": {
+          "tasks": 5,
+          "repos": 5,
+          "assigned": 5,
+          "complete": 5,
+          "accepted": 1,
+          "output_cap_finishes": 0,
+          "outcomes": {
+            "no_submission": 2,
+            "provider_refusal": 2,
+            "accepted": 1
+          },
+          "p10_p50_p90": {
+            "input_tokens": [
+              29802.4,
+              61355.0,
+              92980.4
+            ],
+            "generated_tokens": [
+              1540.8,
+              1809.0,
+              2654.6
+            ],
+            "total_tokens": [
+              31961.4,
+              63164.0,
+              94825.0
+            ]
+          }
+        },
+        "gemini-4-neon": {
+          "tasks": 5,
+          "repos": 5,
+          "assigned": 5,
+          "complete": 5,
+          "accepted": 0,
+          "output_cap_finishes": 1,
+          "outcomes": {
+            "no_submission": 5
+          },
+          "p10_p50_p90": {
+            "input_tokens": [
+              13695.4,
+              18816.0,
+              25595.4
+            ],
+            "generated_tokens": [
+              1413.0,
+              4360.0,
+              10809.6
+            ],
+            "total_tokens": [
+              19845.8,
+              21975.0,
+              31905.4
+            ]
+          }
+        }
+      }
+    },
+    "Debugging": {
+      "tasks": 6,
+      "repos": 3,
+      "assigned": 18,
+      "complete": 17,
+      "accepted": 2,
+      "output_cap_finishes": 0,
+      "outcomes": {
+        "no_submission": 9,
+        "provider_refusal": 6,
+        "incomplete": 1,
+        "accepted": 2
+      },
+      "p10_p50_p90": {
+        "input_tokens": [
+          12238.6,
+          23421.0,
+          65246.0
+        ],
+        "generated_tokens": [
+          404.2,
+          1276.0,
+          5924.0
+        ],
+        "total_tokens": [
+          16672.8,
+          24133.0,
+          66754.6
+        ]
+      },
+      "paired": {
+        "tasks": 5,
+        "repos": 3,
+        "assigned": 15,
+        "complete": 15,
+        "accepted": 2,
+        "output_cap_finishes": 0,
+        "outcomes": {
+          "no_submission": 8,
+          "provider_refusal": 5,
+          "accepted": 2
+        },
+        "p10_p50_p90": {
+          "input_tokens": [
+            11830.4,
+            23421.0,
+            55973.2
+          ],
+          "generated_tokens": [
+            402.8,
+            1352.0,
+            6705.0
+          ],
+          "total_tokens": [
+            14922.2,
+            24133.0,
+            57736.2
+          ]
+        }
+      },
+      "repo_bootstrap_95pct_total_median": [
+        22340.0,
+        45362.5
+      ],
+      "by_model": {
+        "gpt-6.2-sol": {
+          "tasks": 6,
+          "repos": 3,
+          "assigned": 6,
+          "complete": 6,
+          "accepted": 2,
+          "output_cap_finishes": 0,
+          "outcomes": {
+            "no_submission": 4,
+            "accepted": 2
+          },
+          "p10_p50_p90": {
+            "input_tokens": [
+              19691.5,
+              49741.5,
+              69167.5
+            ],
+            "generated_tokens": [
+              1228.0,
+              1713.0,
+              3149.5
+            ],
+            "total_tokens": [
+              20919.5,
+              51454.5,
+              72317.0
+            ]
+          }
+        },
+        "claude-fable-5-2": {
+          "tasks": 6,
+          "repos": 3,
+          "assigned": 6,
+          "complete": 6,
+          "accepted": 0,
+          "output_cap_finishes": 0,
+          "outcomes": {
+            "provider_refusal": 6
+          },
+          "p10_p50_p90": {
+            "input_tokens": [
+              21708.0,
+              30301.0,
+              63468.0
+            ],
+            "generated_tokens": [
+              459.5,
+              1018.5,
+              1442.5
+            ],
+            "total_tokens": [
+              23006.0,
+              31242.5,
+              64149.0
+            ]
+          }
+        },
+        "gemini-4-neon": {
+          "tasks": 6,
+          "repos": 3,
+          "assigned": 6,
+          "complete": 5,
+          "accepted": 0,
+          "output_cap_finishes": 0,
+          "outcomes": {
+            "no_submission": 5,
+            "incomplete": 1
+          },
+          "p10_p50_p90": {
+            "input_tokens": [
+              10284.4,
+              13055.0,
+              23018.0
+            ],
+            "generated_tokens": [
+              253.6,
+              407.0,
+              10166.0
+            ],
+            "total_tokens": [
+              10540.8,
+              21322.0,
+              30037.2
+            ]
+          }
+        }
+      }
+    },
+    "Architecture and design": {
+      "tasks": 8,
+      "repos": 6,
+      "assigned": 24,
+      "complete": 24,
+      "accepted": 23,
+      "output_cap_finishes": 1,
+      "outcomes": {
+        "accepted": 23,
+        "rubric_failure": 1
+      },
+      "p10_p50_p90": {
+        "input_tokens": [
+          116.3,
+          145.5,
+          189.0
+        ],
+        "generated_tokens": [
+          597.0,
+          3144.0,
+          5342.3
+        ],
+        "total_tokens": [
+          724.3,
+          3337.0,
+          5495.1
+        ]
+      },
+      "paired": {
+        "tasks": 8,
+        "repos": 6,
+        "assigned": 24,
+        "complete": 24,
+        "accepted": 23,
+        "output_cap_finishes": 1,
+        "outcomes": {
+          "accepted": 23,
+          "rubric_failure": 1
+        },
+        "p10_p50_p90": {
+          "input_tokens": [
+            116.3,
+            145.5,
+            189.0
+          ],
+          "generated_tokens": [
+            597.0,
+            3144.0,
+            5342.3
+          ],
+          "total_tokens": [
+            724.3,
+            3337.0,
+            5495.1
+          ]
+        }
+      },
+      "repo_bootstrap_95pct_total_median": [
+        2790.0,
+        3543.5
+      ],
+      "by_model": {
+        "gpt-6.2-sol": {
+          "tasks": 8,
+          "repos": 6,
+          "assigned": 8,
+          "complete": 8,
+          "accepted": 7,
+          "output_cap_finishes": 0,
+          "outcomes": {
+            "accepted": 7,
+            "rubric_failure": 1
+          },
+          "p10_p50_p90": {
+            "input_tokens": [
+              112.7,
+              117.0,
+              126.3
+            ],
+            "generated_tokens": [
+              536.3,
+              625.5,
+              757.3
+            ],
+            "total_tokens": [
+              657.5,
+              741.0,
+              873.5
+            ]
+          }
+        },
+        "claude-fable-5-2": {
+          "tasks": 8,
+          "repos": 6,
+          "assigned": 8,
+          "complete": 8,
+          "accepted": 8,
+          "output_cap_finishes": 1,
+          "outcomes": {
+            "accepted": 8
+          },
+          "p10_p50_p90": {
+            "input_tokens": [
+              178.0,
+              188.0,
+              201.7
+            ],
+            "generated_tokens": [
+              2956.2,
+              3386.5,
+              5521.5
+            ],
+            "total_tokens": [
+              3151.6,
+              3579.5,
+              5702.8
+            ]
+          }
+        },
+        "gemini-4-neon": {
+          "tasks": 8,
+          "repos": 6,
+          "assigned": 8,
+          "complete": 8,
+          "accepted": 8,
+          "output_cap_finishes": 0,
+          "outcomes": {
+            "accepted": 8
+          },
+          "p10_p50_p90": {
+            "input_tokens": [
+              141.7,
+              145.5,
+              155.9
+            ],
+            "generated_tokens": [
+              2717.8,
+              3428.5,
+              5902.4
+            ],
+            "total_tokens": [
+              2863.2,
+              3583.5,
+              6046.5
+            ]
+          }
+        }
+      }
+    },
+    "Pull request review": {
+      "tasks": 8,
+      "repos": 4,
+      "assigned": 24,
+      "complete": 24,
+      "accepted": 23,
+      "output_cap_finishes": 0,
+      "outcomes": {
+        "accepted": 23,
+        "rubric_failure": 1
+      },
+      "p10_p50_p90": {
+        "input_tokens": [
+          276.6,
+          447.5,
+          1251.9
+        ],
+        "generated_tokens": [
+          179.9,
+          1270.0,
+          4837.2
+        ],
+        "total_tokens": [
+          475.1,
+          1837.0,
+          5182.5
+        ]
+      },
+      "paired": {
+        "tasks": 8,
+        "repos": 4,
+        "assigned": 24,
+        "complete": 24,
+        "accepted": 23,
+        "output_cap_finishes": 0,
+        "outcomes": {
+          "accepted": 23,
+          "rubric_failure": 1
+        },
+        "p10_p50_p90": {
+          "input_tokens": [
+            276.6,
+            447.5,
+            1251.9
+          ],
+          "generated_tokens": [
+            179.9,
+            1270.0,
+            4837.2
+          ],
+          "total_tokens": [
+            475.1,
+            1837.0,
+            5182.5
+          ]
+        }
+      },
+      "repo_bootstrap_95pct_total_median": [
+        1628,
+        2136
+      ],
+      "by_model": {
+        "gpt-6.2-sol": {
+          "tasks": 8,
+          "repos": 4,
+          "assigned": 8,
+          "complete": 8,
+          "accepted": 8,
+          "output_cap_finishes": 0,
+          "outcomes": {
+            "accepted": 8
+          },
+          "p10_p50_p90": {
+            "input_tokens": [
+              250.2,
+              306.0,
+              823.9
+            ],
+            "generated_tokens": [
+              160.8,
+              192.0,
+              331.0
+            ],
+            "total_tokens": [
+              420.8,
+              586.0,
+              1053.0
+            ]
+          }
+        },
+        "claude-fable-5-2": {
+          "tasks": 8,
+          "repos": 4,
+          "assigned": 8,
+          "complete": 8,
+          "accepted": 8,
+          "output_cap_finishes": 0,
+          "outcomes": {
+            "accepted": 8
+          },
+          "p10_p50_p90": {
+            "input_tokens": [
+              410.4,
+              488.5,
+              1294.6
+            ],
+            "generated_tokens": [
+              1011.3,
+              1360.5,
+              2183.2
+            ],
+            "total_tokens": [
+              1670.1,
+              1969.0,
+              3125.9
+            ]
+          }
+        },
+        "gemini-4-neon": {
+          "tasks": 8,
+          "repos": 4,
+          "assigned": 8,
+          "complete": 8,
+          "accepted": 7,
+          "output_cap_finishes": 0,
+          "outcomes": {
+            "accepted": 7,
+            "rubric_failure": 1
+          },
+          "p10_p50_p90": {
+            "input_tokens": [
+              312.4,
+              371.0,
+              966.6
+            ],
+            "generated_tokens": [
+              1497.5,
+              3061.0,
+              6462.5
+            ],
+            "total_tokens": [
+              1918.5,
+              3601.5,
+              7182.7
+            ]
+          }
+        }
+      }
+    }
+  },
+  "paired_task_ids": [
+    "Dodaflop1__weir-29-design",
+    "Dodaflop1__weir-30-design",
+    "Dodaflop1__weir-31-design",
+    "IcodeNet__ai-software-factory-7-design",
+    "astropy__astrowidgets-244",
+    "astropy__astrowidgets-244-review",
+    "astropy__astrowidgets-246-review",
+    "btspoony__mstar-factory-10-design",
+    "btspoony__mstar-factory-10-review",
+    "embeddedos-org__eDB-245",
+    "embeddedos-org__eDB-256-review",
+    "embeddedos-org__eDB-259-review",
+    "embeddedos-org__eDB-277",
+    "embeddedos-org__eDB-277-review",
+    "embeddedos-org__eDB-292",
+    "embeddedos-org__eDB-292-review",
+    "jsugg__ser-213-design",
+    "modelscope__evalscope-2275-review",
+    "pytest-dev__pytest-15468",
+    "python-attrs__attrs-1675",
+    "sympy__sympy-31371",
+    "sympy__sympy-31481",
+    "takuizum__flexpydcm-15",
+    "unkn0wn1__skewstone-49-design",
+    "wkentaro__labelme-3220-design"
+  ],
+  "monte_carlo": {
+    "method": "Within a category, draw a paired task uniformly and one of its three model rows uniformly. For a fixed endpoint, select that endpoint's row. Draw the input, output and outcome jointly. Treat observed caps as policy outcomes and keep model selection fixed per scenario if appropriate.",
+    "sample": [
+      {
+        "id": "astropy__astrowidgets-244",
+        "category": "New features",
+        "repo": "astropy/astrowidgets",
+        "model": "gpt-6.2-sol",
+        "input_tokens": 12375,
+        "generated_tokens": 1033,
+        "total_tokens": 13408,
+        "accepted": false,
+        "outcome": "no_submission",
+        "output_cap_finish": false
+      },
+      {
+        "id": "astropy__astrowidgets-244",
+        "category": "New features",
+        "repo": "astropy/astrowidgets",
+        "model": "claude-fable-5-2",
+        "input_tokens": 61355,
+        "generated_tokens": 1809,
+        "total_tokens": 63164,
+        "accepted": false,
+        "outcome": "no_submission",
+        "output_cap_finish": false
+      },
+      {
+        "id": "astropy__astrowidgets-244",
+        "category": "New features",
+        "repo": "astropy/astrowidgets",
+        "model": "gemini-4-neon",
+        "input_tokens": 18816,
+        "generated_tokens": 595,
+        "total_tokens": 19411,
+        "accepted": false,
+        "outcome": "no_submission",
+        "output_cap_finish": false
+      },
+      {
+        "id": "embeddedos-org__eDB-245",
+        "category": "Debugging",
+        "repo": "embeddedos-org/eDB",
+        "model": "gpt-6.2-sol",
+        "input_tokens": 79631,
+        "generated_tokens": 4362,
+        "total_tokens": 83993,
+        "accepted": false,
+        "outcome": "no_submission",
+        "output_cap_finish": false
+      },
+      {
+        "id": "embeddedos-org__eDB-245",
+        "category": "Debugging",
+        "repo": "embeddedos-org/eDB",
+        "model": "claude-fable-5-2",
+        "input_tokens": 37181,
+        "generated_tokens": 1171,
+        "total_tokens": 38352,
+        "accepted": false,
+        "outcome": "provider_refusal",
+        "output_cap_finish": false
+      },
+      {
+        "id": "embeddedos-org__eDB-245",
+        "category": "Debugging",
+        "repo": "embeddedos-org/eDB",
+        "model": "gemini-4-neon",
+        "input_tokens": 11014,
+        "generated_tokens": 407,
+        "total_tokens": 11421,
+        "accepted": false,
+        "outcome": "no_submission",
+        "output_cap_finish": false
+      },
+      {
+        "id": "embeddedos-org__eDB-277",
+        "category": "New features",
+        "repo": "embeddedos-org/eDB",
+        "model": "gpt-6.2-sol",
+        "input_tokens": 68838,
+        "generated_tokens": 2125,
+        "total_tokens": 70963,
+        "accepted": false,
+        "outcome": "no_submission",
+        "output_cap_finish": false
+      },
+      {
+        "id": "embeddedos-org__eDB-277",
+        "category": "New features",
+        "repo": "embeddedos-org/eDB",
+        "model": "claude-fable-5-2",
+        "input_tokens": 87755,
+        "generated_tokens": 1526,
+        "total_tokens": 89281,
+        "accepted": false,
+        "outcome": "provider_refusal",
+        "output_cap_finish": false
+      },
+      {
+        "id": "embeddedos-org__eDB-277",
+        "category": "New features",
+        "repo": "embeddedos-org/eDB",
+        "model": "gemini-4-neon",
+        "input_tokens": 19335,
+        "generated_tokens": 2640,
+        "total_tokens": 21975,
+        "accepted": false,
+        "outcome": "no_submission",
+        "output_cap_finish": false
+      },
+      {
+        "id": "embeddedos-org__eDB-292",
+        "category": "Debugging",
+        "repo": "embeddedos-org/eDB",
+        "model": "gpt-6.2-sol",
+        "input_tokens": 51818,
+        "generated_tokens": 1561,
+        "total_tokens": 53379,
+        "accepted": false,
+        "outcome": "no_submission",
+        "output_cap_finish": false
+      },
+      {
+        "id": "embeddedos-org__eDB-292",
+        "category": "Debugging",
+        "repo": "embeddedos-org/eDB",
+        "model": "claude-fable-5-2",
+        "input_tokens": 51877,
+        "generated_tokens": 496,
+        "total_tokens": 52373,
+        "accepted": false,
+        "outcome": "provider_refusal",
+        "output_cap_finish": false
+      },
+      {
+        "id": "embeddedos-org__eDB-292",
+        "category": "Debugging",
+        "repo": "embeddedos-org/eDB",
+        "model": "gemini-4-neon",
+        "input_tokens": 13055,
+        "generated_tokens": 8267,
+        "total_tokens": 21322,
+        "accepted": false,
+        "outcome": "no_submission",
+        "output_cap_finish": false
+      },
+      {
+        "id": "pytest-dev__pytest-15468",
+        "category": "Debugging",
+        "repo": "pytest-dev/pytest",
+        "model": "gpt-6.2-sol",
+        "input_tokens": 47665,
+        "generated_tokens": 1865,
+        "total_tokens": 49530,
+        "accepted": true,
+        "outcome": "accepted",
+        "output_cap_finish": false
+      },
+      {
+        "id": "pytest-dev__pytest-15468",
+        "category": "Debugging",
+        "repo": "pytest-dev/pytest",
+        "model": "claude-fable-5-2",
+        "input_tokens": 22524,
+        "generated_tokens": 1609,
+        "total_tokens": 24133,
+        "accepted": false,
+        "outcome": "provider_refusal",
+        "output_cap_finish": false
+      },
+      {
+        "id": "pytest-dev__pytest-15468",
+        "category": "Debugging",
+        "repo": "pytest-dev/pytest",
+        "model": "gemini-4-neon",
+        "input_tokens": 23622,
+        "generated_tokens": 11432,
+        "total_tokens": 35054,
+        "accepted": false,
+        "outcome": "no_submission",
+        "output_cap_finish": false
+      },
+      {
+        "id": "sympy__sympy-31371",
+        "category": "Debugging",
+        "repo": "sympy/sympy",
+        "model": "gpt-6.2-sol",
+        "input_tokens": 18822,
+        "generated_tokens": 1352,
+        "total_tokens": 20174,
+        "accepted": false,
+        "outcome": "no_submission",
+        "output_cap_finish": false
+      },
+      {
+        "id": "sympy__sympy-31371",
+        "category": "Debugging",
+        "repo": "sympy/sympy",
+        "model": "claude-fable-5-2",
+        "input_tokens": 20892,
+        "generated_tokens": 1276,
+        "total_tokens": 22168,
+        "accepted": false,
+        "outcome": "provider_refusal",
+        "output_cap_finish": false
+      },
+      {
+        "id": "sympy__sympy-31371",
+        "category": "Debugging",
+        "repo": "sympy/sympy",
+        "model": "gemini-4-neon",
+        "input_tokens": 22112,
+        "generated_tokens": 400,
+        "total_tokens": 22512,
+        "accepted": false,
+        "outcome": "no_submission",
+        "output_cap_finish": false
+      },
+      {
+        "id": "sympy__sympy-31481",
+        "category": "Debugging",
+        "repo": "sympy/sympy",
+        "model": "gpt-6.2-sol",
+        "input_tokens": 58704,
+        "generated_tokens": 1937,
+        "total_tokens": 60641,
+        "accepted": true,
+        "outcome": "accepted",
+        "output_cap_finish": false
+      },
+      {
+        "id": "sympy__sympy-31481",
+        "category": "Debugging",
+        "repo": "sympy/sympy",
+        "model": "claude-fable-5-2",
+        "input_tokens": 23421,
+        "generated_tokens": 423,
+        "total_tokens": 23844,
+        "accepted": false,
+        "outcome": "provider_refusal",
+        "output_cap_finish": false
+      },
+      {
+        "id": "sympy__sympy-31481",
+        "category": "Debugging",
+        "repo": "sympy/sympy",
+        "model": "gemini-4-neon",
+        "input_tokens": 9798,
+        "generated_tokens": 156,
+        "total_tokens": 9954,
+        "accepted": false,
+        "outcome": "no_submission",
+        "output_cap_finish": false
+      },
+      {
+        "id": "takuizum__flexpydcm-15",
+        "category": "New features",
+        "repo": "takuizum/flexpydcm",
+        "model": "gpt-6.2-sol",
+        "input_tokens": 4782,
+        "generated_tokens": 497,
+        "total_tokens": 5279,
+        "accepted": false,
+        "outcome": "no_submission",
+        "output_cap_finish": false
+      },
+      {
+        "id": "takuizum__flexpydcm-15",
+        "category": "New features",
+        "repo": "takuizum/flexpydcm",
+        "model": "claude-fable-5-2",
+        "input_tokens": 96464,
+        "generated_tokens": 2057,
+        "total_tokens": 98521,
+        "accepted": false,
+        "outcome": "no_submission",
+        "output_cap_finish": false
+      },
+      {
+        "id": "takuizum__flexpydcm-15",
+        "category": "New features",
+        "repo": "takuizum/flexpydcm",
+        "model": "gemini-4-neon",
+        "input_tokens": 29769,
+        "generated_tokens": 4360,
+        "total_tokens": 34129,
+        "accepted": false,
+        "outcome": "no_submission",
+        "output_cap_finish": false
+      },
+      {
+        "id": "Dodaflop1__weir-29-design",
+        "category": "Architecture and design",
+        "repo": "Dodaflop1/weir",
+        "model": "gpt-6.2-sol",
+        "input_tokens": 118,
+        "generated_tokens": 739,
+        "total_tokens": 857,
+        "accepted": true,
+        "outcome": "accepted",
+        "output_cap_finish": false
+      },
+      {
+        "id": "Dodaflop1__weir-29-design",
+        "category": "Architecture and design",
+        "repo": "Dodaflop1/weir",
+        "model": "claude-fable-5-2",
+        "input_tokens": 189,
+        "generated_tokens": 8192,
+        "total_tokens": 8381,
+        "accepted": true,
+        "outcome": "accepted",
+        "output_cap_finish": true
+      },
+      {
+        "id": "Dodaflop1__weir-29-design",
+        "category": "Architecture and design",
+        "repo": "Dodaflop1/weir",
+        "model": "gemini-4-neon",
+        "input_tokens": 149,
+        "generated_tokens": 6244,
+        "total_tokens": 6393,
+        "accepted": true,
+        "outcome": "accepted",
+        "output_cap_finish": false
+      },
+      {
+        "id": "Dodaflop1__weir-30-design",
+        "category": "Architecture and design",
+        "repo": "Dodaflop1/weir",
+        "model": "gpt-6.2-sol",
+        "input_tokens": 113,
+        "generated_tokens": 611,
+        "total_tokens": 724,
+        "accepted": true,
+        "outcome": "accepted",
+        "output_cap_finish": false
+      },
+      {
+        "id": "Dodaflop1__weir-30-design",
+        "category": "Architecture and design",
+        "repo": "Dodaflop1/weir",
+        "model": "claude-fable-5-2",
+        "input_tokens": 178,
+        "generated_tokens": 4377,
+        "total_tokens": 4555,
+        "accepted": true,
+        "outcome": "accepted",
+        "output_cap_finish": false
+      },
+      {
+        "id": "Dodaflop1__weir-30-design",
+        "category": "Architecture and design",
+        "repo": "Dodaflop1/weir",
+        "model": "gemini-4-neon",
+        "input_tokens": 142,
+        "generated_tokens": 5756,
+        "total_tokens": 5898,
+        "accepted": true,
+        "outcome": "accepted",
+        "output_cap_finish": false
+      },
+      {
+        "id": "Dodaflop1__weir-31-design",
+        "category": "Architecture and design",
+        "repo": "Dodaflop1/weir",
+        "model": "gpt-6.2-sol",
+        "input_tokens": 123,
+        "generated_tokens": 560,
+        "total_tokens": 683,
+        "accepted": true,
+        "outcome": "accepted",
+        "output_cap_finish": false
+      },
+      {
+        "id": "Dodaflop1__weir-31-design",
+        "category": "Architecture and design",
+        "repo": "Dodaflop1/weir",
+        "model": "claude-fable-5-2",
+        "input_tokens": 199,
+        "generated_tokens": 3093,
+        "total_tokens": 3292,
+        "accepted": true,
+        "outcome": "accepted",
+        "output_cap_finish": false
+      },
+      {
+        "id": "Dodaflop1__weir-31-design",
+        "category": "Architecture and design",
+        "repo": "Dodaflop1/weir",
+        "model": "gemini-4-neon",
+        "input_tokens": 152,
+        "generated_tokens": 3377,
+        "total_tokens": 3529,
+        "accepted": true,
+        "outcome": "accepted",
+        "output_cap_finish": false
+      },
+      {
+        "id": "IcodeNet__ai-software-factory-7-design",
+        "category": "Architecture and design",
+        "repo": "IcodeNet/ai-software-factory",
+        "model": "gpt-6.2-sol",
+        "input_tokens": 117,
+        "generated_tokens": 481,
+        "total_tokens": 598,
+        "accepted": false,
+        "outcome": "rubric_failure",
+        "output_cap_finish": false
+      },
+      {
+        "id": "IcodeNet__ai-software-factory-7-design",
+        "category": "Architecture and design",
+        "repo": "IcodeNet/ai-software-factory",
+        "model": "claude-fable-5-2",
+        "input_tokens": 187,
+        "generated_tokens": 2637,
+        "total_tokens": 2824,
+        "accepted": true,
+        "outcome": "accepted",
+        "output_cap_finish": false
+      },
+      {
+        "id": "IcodeNet__ai-software-factory-7-design",
+        "category": "Architecture and design",
+        "repo": "IcodeNet/ai-software-factory",
+        "model": "gemini-4-neon",
+        "input_tokens": 145,
+        "generated_tokens": 3408,
+        "total_tokens": 3553,
+        "accepted": true,
+        "outcome": "accepted",
+        "output_cap_finish": false
+      },
+      {
+        "id": "astropy__astrowidgets-244-review",
+        "category": "Pull request review",
+        "repo": "astropy/astrowidgets",
+        "model": "gpt-6.2-sol",
+        "input_tokens": 578,
+        "generated_tokens": 202,
+        "total_tokens": 780,
+        "accepted": true,
+        "outcome": "accepted",
+        "output_cap_finish": false
+      },
+      {
+        "id": "astropy__astrowidgets-244-review",
+        "category": "Pull request review",
+        "repo": "astropy/astrowidgets",
+        "model": "claude-fable-5-2",
+        "input_tokens": 871,
+        "generated_tokens": 1265,
+        "total_tokens": 2136,
+        "accepted": true,
+        "outcome": "accepted",
+        "output_cap_finish": false
+      },
+      {
+        "id": "astropy__astrowidgets-244-review",
+        "category": "Pull request review",
+        "repo": "astropy/astrowidgets",
+        "model": "gemini-4-neon",
+        "input_tokens": 693,
+        "generated_tokens": 2437,
+        "total_tokens": 3130,
+        "accepted": true,
+        "outcome": "accepted",
+        "output_cap_finish": false
+      },
+      {
+        "id": "astropy__astrowidgets-246-review",
+        "category": "Pull request review",
+        "repo": "astropy/astrowidgets",
+        "model": "gpt-6.2-sol",
+        "input_tokens": 1365,
+        "generated_tokens": 325,
+        "total_tokens": 1690,
+        "accepted": true,
+        "outcome": "accepted",
+        "output_cap_finish": false
+      },
+      {
+        "id": "astropy__astrowidgets-246-review",
+        "category": "Pull request review",
+        "repo": "astropy/astrowidgets",
+        "model": "claude-fable-5-2",
+        "input_tokens": 2010,
+        "generated_tokens": 2182,
+        "total_tokens": 4192,
+        "accepted": true,
+        "outcome": "accepted",
+        "output_cap_finish": false
+      },
+      {
+        "id": "astropy__astrowidgets-246-review",
+        "category": "Pull request review",
+        "repo": "astropy/astrowidgets",
+        "model": "gemini-4-neon",
+        "input_tokens": 1605,
+        "generated_tokens": 7502,
+        "total_tokens": 9107,
+        "accepted": true,
+        "outcome": "accepted",
+        "output_cap_finish": false
+      },
+      {
+        "id": "embeddedos-org__eDB-256-review",
+        "category": "Pull request review",
+        "repo": "embeddedos-org/eDB",
+        "model": "gpt-6.2-sol",
+        "input_tokens": 278,
+        "generated_tokens": 168,
+        "total_tokens": 446,
+        "accepted": true,
+        "outcome": "accepted",
+        "output_cap_finish": false
+      },
+      {
+        "id": "embeddedos-org__eDB-256-review",
+        "category": "Pull request review",
+        "repo": "embeddedos-org/eDB",
+        "model": "claude-fable-5-2",
+        "input_tokens": 466,
+        "generated_tokens": 1125,
+        "total_tokens": 1591,
+        "accepted": true,
+        "outcome": "accepted",
+        "output_cap_finish": false
+      },
+      {
+        "id": "embeddedos-org__eDB-256-review",
+        "category": "Pull request review",
+        "repo": "embeddedos-org/eDB",
+        "model": "gemini-4-neon",
+        "input_tokens": 354,
+        "generated_tokens": 2152,
+        "total_tokens": 2506,
+        "accepted": true,
+        "outcome": "accepted",
+        "output_cap_finish": false
+      },
+      {
+        "id": "embeddedos-org__eDB-259-review",
+        "category": "Pull request review",
+        "repo": "embeddedos-org/eDB",
+        "model": "gpt-6.2-sol",
+        "input_tokens": 232,
+        "generated_tokens": 144,
+        "total_tokens": 376,
+        "accepted": true,
+        "outcome": "accepted",
+        "output_cap_finish": false
+      },
+      {
+        "id": "embeddedos-org__eDB-259-review",
+        "category": "Pull request review",
+        "repo": "embeddedos-org/eDB",
+        "model": "claude-fable-5-2",
+        "input_tokens": 367,
+        "generated_tokens": 1631,
+        "total_tokens": 1998,
+        "accepted": true,
+        "outcome": "accepted",
+        "output_cap_finish": false
+      },
+      {
+        "id": "embeddedos-org__eDB-259-review",
+        "category": "Pull request review",
+        "repo": "embeddedos-org/eDB",
+        "model": "gemini-4-neon",
+        "input_tokens": 276,
+        "generated_tokens": 5331,
+        "total_tokens": 5607,
+        "accepted": false,
+        "outcome": "rubric_failure",
+        "output_cap_finish": false
+      },
+      {
+        "id": "embeddedos-org__eDB-277-review",
+        "category": "Pull request review",
+        "repo": "embeddedos-org/eDB",
+        "model": "gpt-6.2-sol",
+        "input_tokens": 328,
+        "generated_tokens": 215,
+        "total_tokens": 543,
+        "accepted": true,
+        "outcome": "accepted",
+        "output_cap_finish": false
+      },
+      {
+        "id": "embeddedos-org__eDB-277-review",
+        "category": "Pull request review",
+        "repo": "embeddedos-org/eDB",
+        "model": "claude-fable-5-2",
+        "input_tokens": 494,
+        "generated_tokens": 1446,
+        "total_tokens": 1940,
+        "accepted": true,
+        "outcome": "accepted",
+        "output_cap_finish": false
+      },
+      {
+        "id": "embeddedos-org__eDB-277-review",
+        "category": "Pull request review",
+        "repo": "embeddedos-org/eDB",
+        "model": "gemini-4-neon",
+        "input_tokens": 388,
+        "generated_tokens": 3685,
+        "total_tokens": 4073,
+        "accepted": true,
+        "outcome": "accepted",
+        "output_cap_finish": false
+      },
+      {
+        "id": "embeddedos-org__eDB-292-review",
+        "category": "Pull request review",
+        "repo": "embeddedos-org/eDB",
+        "model": "gpt-6.2-sol",
+        "input_tokens": 284,
+        "generated_tokens": 345,
+        "total_tokens": 629,
+        "accepted": true,
+        "outcome": "accepted",
+        "output_cap_finish": false
+      },
+      {
+        "id": "embeddedos-org__eDB-292-review",
+        "category": "Pull request review",
+        "repo": "embeddedos-org/eDB",
+        "model": "claude-fable-5-2",
+        "input_tokens": 483,
+        "generated_tokens": 2186,
+        "total_tokens": 2669,
+        "accepted": true,
+        "outcome": "accepted",
+        "output_cap_finish": false
+      },
+      {
+        "id": "embeddedos-org__eDB-292-review",
+        "category": "Pull request review",
+        "repo": "embeddedos-org/eDB",
+        "model": "gemini-4-neon",
+        "input_tokens": 341,
+        "generated_tokens": 6017,
+        "total_tokens": 6358,
+        "accepted": true,
+        "outcome": "accepted",
+        "output_cap_finish": false
+      },
+      {
+        "id": "jsugg__ser-213-design",
+        "category": "Architecture and design",
+        "repo": "jsugg/ser",
+        "model": "gpt-6.2-sol",
+        "input_tokens": 117,
+        "generated_tokens": 640,
+        "total_tokens": 757,
+        "accepted": true,
+        "outcome": "accepted",
+        "output_cap_finish": false
+      },
+      {
+        "id": "jsugg__ser-213-design",
+        "category": "Architecture and design",
+        "repo": "jsugg/ser",
+        "model": "claude-fable-5-2",
+        "input_tokens": 189,
+        "generated_tokens": 3915,
+        "total_tokens": 4104,
+        "accepted": true,
+        "outcome": "accepted",
+        "output_cap_finish": false
+      },
+      {
+        "id": "jsugg__ser-213-design",
+        "category": "Architecture and design",
+        "repo": "jsugg/ser",
+        "model": "gemini-4-neon",
+        "input_tokens": 146,
+        "generated_tokens": 2827,
+        "total_tokens": 2973,
+        "accepted": true,
+        "outcome": "accepted",
+        "output_cap_finish": false
+      },
+      {
+        "id": "wkentaro__labelme-3220-design",
+        "category": "Architecture and design",
+        "repo": "wkentaro/labelme",
+        "model": "gpt-6.2-sol",
+        "input_tokens": 112,
+        "generated_tokens": 800,
+        "total_tokens": 912,
+        "accepted": true,
+        "outcome": "accepted",
+        "output_cap_finish": false
+      },
+      {
+        "id": "wkentaro__labelme-3220-design",
+        "category": "Architecture and design",
+        "repo": "wkentaro/labelme",
+        "model": "claude-fable-5-2",
+        "input_tokens": 178,
+        "generated_tokens": 3356,
+        "total_tokens": 3534,
+        "accepted": true,
+        "outcome": "accepted",
+        "output_cap_finish": false
+      },
+      {
+        "id": "wkentaro__labelme-3220-design",
+        "category": "Architecture and design",
+        "repo": "wkentaro/labelme",
+        "model": "gemini-4-neon",
+        "input_tokens": 141,
+        "generated_tokens": 3931,
+        "total_tokens": 4072,
+        "accepted": true,
+        "outcome": "accepted",
+        "output_cap_finish": false
+      },
+      {
+        "id": "btspoony__mstar-factory-10-design",
+        "category": "Architecture and design",
+        "repo": "btspoony/mstar-factory",
+        "model": "gpt-6.2-sol",
+        "input_tokens": 116,
+        "generated_tokens": 652,
+        "total_tokens": 768,
+        "accepted": true,
+        "outcome": "accepted",
+        "output_cap_finish": false
+      },
+      {
+        "id": "btspoony__mstar-factory-10-design",
+        "category": "Architecture and design",
+        "repo": "btspoony/mstar-factory",
+        "model": "claude-fable-5-2",
+        "input_tokens": 187,
+        "generated_tokens": 3195,
+        "total_tokens": 3382,
+        "accepted": true,
+        "outcome": "accepted",
+        "output_cap_finish": false
+      },
+      {
+        "id": "btspoony__mstar-factory-10-design",
+        "category": "Architecture and design",
+        "repo": "btspoony/mstar-factory",
+        "model": "gemini-4-neon",
+        "input_tokens": 144,
+        "generated_tokens": 2463,
+        "total_tokens": 2607,
+        "accepted": true,
+        "outcome": "accepted",
+        "output_cap_finish": false
+      },
+      {
+        "id": "btspoony__mstar-factory-10-review",
+        "category": "Pull request review",
+        "repo": "btspoony/mstar-factory",
+        "model": "gpt-6.2-sol",
+        "input_tokens": 592,
+        "generated_tokens": 179,
+        "total_tokens": 771,
+        "accepted": true,
+        "outcome": "accepted",
+        "output_cap_finish": false
+      },
+      {
+        "id": "btspoony__mstar-factory-10-review",
+        "category": "Pull request review",
+        "repo": "btspoony/mstar-factory",
+        "model": "claude-fable-5-2",
+        "input_tokens": 988,
+        "generated_tokens": 746,
+        "total_tokens": 1734,
+        "accepted": true,
+        "outcome": "accepted",
+        "output_cap_finish": false
+      },
+      {
+        "id": "btspoony__mstar-factory-10-review",
+        "category": "Pull request review",
+        "repo": "btspoony/mstar-factory",
+        "model": "gemini-4-neon",
+        "input_tokens": 638,
+        "generated_tokens": 990,
+        "total_tokens": 1628,
+        "accepted": true,
+        "outcome": "accepted",
+        "output_cap_finish": false
+      },
+      {
+        "id": "modelscope__evalscope-2275-review",
+        "category": "Pull request review",
+        "repo": "modelscope/evalscope",
+        "model": "gpt-6.2-sol",
+        "input_tokens": 258,
+        "generated_tokens": 182,
+        "total_tokens": 440,
+        "accepted": true,
+        "outcome": "accepted",
+        "output_cap_finish": false
+      },
+      {
+        "id": "modelscope__evalscope-2275-review",
+        "category": "Pull request review",
+        "repo": "modelscope/evalscope",
+        "model": "claude-fable-5-2",
+        "input_tokens": 429,
+        "generated_tokens": 1275,
+        "total_tokens": 1704,
+        "accepted": true,
+        "outcome": "accepted",
+        "output_cap_finish": false
+      },
+      {
+        "id": "modelscope__evalscope-2275-review",
+        "category": "Pull request review",
+        "repo": "modelscope/evalscope",
+        "model": "gemini-4-neon",
+        "input_tokens": 328,
+        "generated_tokens": 1715,
+        "total_tokens": 2043,
+        "accepted": true,
+        "outcome": "accepted",
+        "output_cap_finish": false
+      },
+      {
+        "id": "unkn0wn1__skewstone-49-design",
+        "category": "Architecture and design",
+        "repo": "unkn0wn1/skewstone",
+        "model": "gpt-6.2-sol",
+        "input_tokens": 134,
+        "generated_tokens": 591,
+        "total_tokens": 725,
+        "accepted": true,
+        "outcome": "accepted",
+        "output_cap_finish": false
+      },
+      {
+        "id": "unkn0wn1__skewstone-49-design",
+        "category": "Architecture and design",
+        "repo": "unkn0wn1/skewstone",
+        "model": "claude-fable-5-2",
+        "input_tokens": 208,
+        "generated_tokens": 3417,
+        "total_tokens": 3625,
+        "accepted": true,
+        "outcome": "accepted",
+        "output_cap_finish": false
+      },
+      {
+        "id": "unkn0wn1__skewstone-49-design",
+        "category": "Architecture and design",
+        "repo": "unkn0wn1/skewstone",
+        "model": "gemini-4-neon",
+        "input_tokens": 165,
+        "generated_tokens": 3449,
+        "total_tokens": 3614,
+        "accepted": true,
+        "outcome": "accepted",
+        "output_cap_finish": false
+      },
+      {
+        "id": "python-attrs__attrs-1675",
+        "category": "New features",
+        "repo": "python-attrs/attrs",
+        "model": "gpt-6.2-sol",
+        "input_tokens": 4350,
+        "generated_tokens": 389,
+        "total_tokens": 4739,
+        "accepted": false,
+        "outcome": "no_submission",
+        "output_cap_finish": false
+      },
+      {
+        "id": "python-attrs__attrs-1675",
+        "category": "New features",
+        "repo": "python-attrs/attrs",
+        "model": "claude-fable-5-2",
+        "input_tokens": 50293,
+        "generated_tokens": 3053,
+        "total_tokens": 53346,
+        "accepted": true,
+        "outcome": "accepted",
+        "output_cap_finish": false
+      },
+      {
+        "id": "python-attrs__attrs-1675",
+        "category": "New features",
+        "repo": "python-attrs/attrs",
+        "model": "gemini-4-neon",
+        "input_tokens": 12023,
+        "generated_tokens": 8475,
+        "total_tokens": 20498,
+        "accepted": false,
+        "outcome": "no_submission",
+        "output_cap_finish": false
+      }
+    ]
+  },
+  "resource_ledger": {
+    "calls_with_usage": 375,
+    "input_tokens": 1144287,
+    "generated_tokens": 279001
+  },
+  "tool_interface_comparison": {
+    "pairs": 29,
+    "fenced-shell-v1": {
+      "tasks": 11,
+      "repos": 6,
+      "assigned": 33,
+      "complete": 31,
+      "accepted": 3,
+      "output_cap_finishes": 1,
+      "outcomes": {
+        "no_submission": 20,
+        "provider_refusal": 8,
+        "incomplete": 2,
+        "accepted": 3
+      },
+      "p10_p50_p90": {
+        "input_tokens": [
+          11014.0,
+          22524.0,
+          75059.0
+        ],
+        "generated_tokens": [
+          407.0,
+          1561.0,
+          8267.0
+        ],
+        "total_tokens": [
+          11421.0,
+          24133.0,
+          75925.0
+        ]
+      },
+      "failure_groups": {
+        "tool_format": 18,
+        "policy_limit": 2,
+        "provider_refusal": 8,
+        "incomplete": 2,
+        "accepted": 3
+      },
+      "tasks_with_acceptance": 3,
+      "matched": {
+        "tasks": 11,
+        "repos": 6,
+        "assigned": 29,
+        "complete": 29,
+        "accepted": 3,
+        "output_cap_finishes": 1,
+        "outcomes": {
+          "no_submission": 18,
+          "provider_refusal": 8,
+          "accepted": 3
+        },
+        "p10_p50_p90": {
+          "input_tokens": [
+            11821.2,
+            23421.0,
+            75973.4
+          ],
+          "generated_tokens": [
+            419.8,
+            1561.0,
+            8308.6
+          ],
+          "total_tokens": [
+            13010.6,
+            28570.0,
+            77538.6
+          ]
+        }
+      }
+    },
+    "native-shell-v2": {
+      "tasks": 11,
+      "repos": 6,
+      "assigned": 33,
+      "complete": 30,
+      "accepted": 5,
+      "output_cap_finishes": 0,
+      "outcomes": {
+        "no_submission": 21,
+        "test_failure": 3,
+        "incomplete": 3,
+        "scope_violation": 1,
+        "accepted": 5
+      },
+      "p10_p50_p90": {
+        "input_tokens": [
+          42994.6,
+          109955.5,
+          136793.8
+        ],
+        "generated_tokens": [
+          1729.2,
+          2629.0,
+          4546.4
+        ],
+        "total_tokens": [
+          46285.9,
+          112113.5,
+          140373.8
+        ]
+      },
+      "failure_groups": {
+        "policy_limit": 20,
+        "test_failure": 3,
+        "incomplete": 3,
+        "scope_violation": 1,
+        "accepted": 5,
+        "wall_limit": 1
+      },
+      "tasks_with_acceptance": 3,
+      "matched": {
+        "tasks": 11,
+        "repos": 6,
+        "assigned": 29,
+        "complete": 29,
+        "accepted": 5,
+        "output_cap_finishes": 0,
+        "outcomes": {
+          "no_submission": 21,
+          "test_failure": 2,
+          "scope_violation": 1,
+          "accepted": 5
+        },
+        "p10_p50_p90": {
+          "input_tokens": [
+            42890.4,
+            113060.0,
+            136873.6
+          ],
+          "generated_tokens": [
+            1725.4,
+            2629.0,
+            4868.8
+          ],
+          "total_tokens": [
+            45073.2,
+            114953.0,
+            140606.6
+          ]
+        }
+      }
+    },
+    "median_paired_delta": {
+      "input_tokens": 63021,
+      "generated_tokens": 1040,
+      "total_tokens": 70636
+    },
+    "new_acceptances": 2,
+    "lost_acceptances": 0,
+    "by_model": {
+      "gpt-6.2-sol": {
+        "pairs": 10,
+        "fenced-shell-v1": {
+          "tasks": 11,
+          "repos": 6,
+          "assigned": 11,
+          "complete": 10,
+          "accepted": 2,
+          "output_cap_finishes": 0,
+          "outcomes": {
+            "no_submission": 8,
+            "incomplete": 1,
+            "accepted": 2
+          },
+          "p10_p50_p90": {
+            "input_tokens": [
+              4738.8,
+              34113.0,
+              69917.3
+            ],
+            "generated_tokens": [
+              486.2,
+              1456.5,
+              2348.7
+            ],
+            "total_tokens": [
+              5225.0,
+              35597.5,
+              72266.0
+            ]
+          },
+          "failure_groups": {
+            "tool_format": 8,
+            "incomplete": 1,
+            "accepted": 2
+          },
+          "tasks_with_acceptance": 2,
+          "matched": {
+            "tasks": 10,
+            "repos": 6,
+            "assigned": 10,
+            "complete": 10,
+            "accepted": 2,
+            "output_cap_finishes": 0,
+            "outcomes": {
+              "no_submission": 8,
+              "accepted": 2
+            },
+            "p10_p50_p90": {
+              "input_tokens": [
+                4738.8,
+                34113.0,
+                69917.3
+              ],
+              "generated_tokens": [
+                486.2,
+                1456.5,
+                2348.7
+              ],
+              "total_tokens": [
+                5225.0,
+                35597.5,
+                72266.0
+              ]
+            }
+          }
+        },
+        "native-shell-v2": {
+          "tasks": 11,
+          "repos": 6,
+          "assigned": 11,
+          "complete": 11,
+          "accepted": 2,
+          "output_cap_finishes": 0,
+          "outcomes": {
+            "no_submission": 8,
+            "test_failure": 1,
+            "accepted": 2
+          },
+          "p10_p50_p90": {
+            "input_tokens": [
+              46157.0,
+              88539.0,
+              113060.0
+            ],
+            "generated_tokens": [
+              1733.0,
+              2423.0,
+              2748.0
+            ],
+            "total_tokens": [
+              48143.0,
+              90272.0,
+              114953.0
+            ]
+          },
+          "failure_groups": {
+            "policy_limit": 8,
+            "test_failure": 1,
+            "accepted": 2
+          },
+          "tasks_with_acceptance": 2,
+          "matched": {
+            "tasks": 10,
+            "repos": 6,
+            "assigned": 10,
+            "complete": 10,
+            "accepted": 2,
+            "output_cap_finishes": 0,
+            "outcomes": {
+              "no_submission": 8,
+              "accepted": 2
+            },
+            "p10_p50_p90": {
+              "input_tokens": [
+                76282.7,
+                90671.5,
+                114479.5
+              ],
+              "generated_tokens": [
+                1680.0,
+                2204.5,
+                2704.8
+              ],
+              "total_tokens": [
+                78370.4,
+                92912.0,
+                116446.1
+              ]
+            }
+          }
+        },
+        "median_paired_delta": {
+          "input_tokens": 48700.0,
+          "generated_tokens": 487.5,
+          "total_tokens": 49187.5
+        },
+        "new_acceptances": 0,
+        "lost_acceptances": 0
+      },
+      "claude-fable-5-2": {
+        "pairs": 11,
+        "fenced-shell-v1": {
+          "tasks": 11,
+          "repos": 6,
+          "assigned": 11,
+          "complete": 11,
+          "accepted": 1,
+          "output_cap_finishes": 0,
+          "outcomes": {
+            "no_submission": 2,
+            "provider_refusal": 8,
+            "accepted": 1
+          },
+          "p10_p50_p90": {
+            "input_tokens": [
+              20892.0,
+              50293.0,
+              87755.0
+            ],
+            "generated_tokens": [
+              496.0,
+              1526.0,
+              2057.0
+            ],
+            "total_tokens": [
+              22168.0,
+              52373.0,
+              89281.0
+            ]
+          },
+          "failure_groups": {
+            "policy_limit": 2,
+            "provider_refusal": 8,
+            "accepted": 1
+          },
+          "tasks_with_acceptance": 1,
+          "matched": {
+            "tasks": 11,
+            "repos": 6,
+            "assigned": 11,
+            "complete": 11,
+            "accepted": 1,
+            "output_cap_finishes": 0,
+            "outcomes": {
+              "no_submission": 2,
+              "provider_refusal": 8,
+              "accepted": 1
+            },
+            "p10_p50_p90": {
+              "input_tokens": [
+                20892.0,
+                50293.0,
+                87755.0
+              ],
+              "generated_tokens": [
+                496.0,
+                1526.0,
+                2057.0
+              ],
+              "total_tokens": [
+                22168.0,
+                52373.0,
+                89281.0
+              ]
+            }
+          }
+        },
+        "native-shell-v2": {
+          "tasks": 11,
+          "repos": 6,
+          "assigned": 11,
+          "complete": 11,
+          "accepted": 3,
+          "output_cap_finishes": 0,
+          "outcomes": {
+            "no_submission": 5,
+            "test_failure": 2,
+            "scope_violation": 1,
+            "accepted": 3
+          },
+          "p10_p50_p90": {
+            "input_tokens": [
+              16042.0,
+              120872.0,
+              137512.0
+            ],
+            "generated_tokens": [
+              1695.0,
+              3214.0,
+              9750.0
+            ],
+            "total_tokens": [
+              17737.0,
+              128320.0,
+              143077.0
+            ]
+          },
+          "failure_groups": {
+            "policy_limit": 5,
+            "test_failure": 2,
+            "scope_violation": 1,
+            "accepted": 3
+          },
+          "tasks_with_acceptance": 3,
+          "matched": {
+            "tasks": 11,
+            "repos": 6,
+            "assigned": 11,
+            "complete": 11,
+            "accepted": 3,
+            "output_cap_finishes": 0,
+            "outcomes": {
+              "no_submission": 5,
+              "test_failure": 2,
+              "scope_violation": 1,
+              "accepted": 3
+            },
+            "p10_p50_p90": {
+              "input_tokens": [
+                16042.0,
+                120872.0,
+                137512.0
+              ],
+              "generated_tokens": [
+                1695.0,
+                3214.0,
+                9750.0
+              ],
+              "total_tokens": [
+                17737.0,
+                128320.0,
+                143077.0
+              ]
+            }
+          }
+        },
+        "median_paired_delta": {
+          "input_tokens": 33117,
+          "generated_tokens": 1407,
+          "total_tokens": 39039
+        },
+        "new_acceptances": 2,
+        "lost_acceptances": 0
+      },
+      "gemini-4-neon": {
+        "pairs": 8,
+        "fenced-shell-v1": {
+          "tasks": 11,
+          "repos": 6,
+          "assigned": 11,
+          "complete": 10,
+          "accepted": 0,
+          "output_cap_finishes": 1,
+          "outcomes": {
+            "no_submission": 10,
+            "incomplete": 1
+          },
+          "p10_p50_p90": {
+            "input_tokens": [
+              10892.4,
+              17510.0,
+              24236.7
+            ],
+            "generated_tokens": [
+              375.6,
+              3500.0,
+              11525.4
+            ],
+            "total_tokens": [
+              11274.3,
+              21648.5,
+              34221.5
+            ]
+          },
+          "failure_groups": {
+            "tool_format": 10,
+            "incomplete": 1
+          },
+          "tasks_with_acceptance": 0,
+          "matched": {
+            "tasks": 8,
+            "repos": 6,
+            "assigned": 8,
+            "complete": 8,
+            "accepted": 0,
+            "output_cap_finishes": 1,
+            "outcomes": {
+              "no_submission": 8
+            },
+            "p10_p50_p90": {
+              "input_tokens": [
+                11720.3,
+                17510.0,
+                25466.1
+              ],
+              "generated_tokens": [
+                404.9,
+                6313.5,
+                11712.2
+              ],
+              "total_tokens": [
+                17014.0,
+                21917.0,
+                34406.5
+              ]
+            }
+          }
+        },
+        "native-shell-v2": {
+          "tasks": 11,
+          "repos": 6,
+          "assigned": 11,
+          "complete": 8,
+          "accepted": 0,
+          "output_cap_finishes": 0,
+          "outcomes": {
+            "no_submission": 8,
+            "incomplete": 3
+          },
+          "p10_p50_p90": {
+            "input_tokens": [
+              102698.2,
+              130701.5,
+              137327.5
+            ],
+            "generated_tokens": [
+              1804.5,
+              2437.0,
+              3818.0
+            ],
+            "total_tokens": [
+              104831.7,
+              133520.0,
+              140705.0
+            ]
+          },
+          "failure_groups": {
+            "policy_limit": 7,
+            "incomplete": 3,
+            "wall_limit": 1
+          },
+          "tasks_with_acceptance": 0,
+          "matched": {
+            "tasks": 8,
+            "repos": 6,
+            "assigned": 8,
+            "complete": 8,
+            "accepted": 0,
+            "output_cap_finishes": 0,
+            "outcomes": {
+              "no_submission": 8
+            },
+            "p10_p50_p90": {
+              "input_tokens": [
+                102698.2,
+                130701.5,
+                137327.5
+              ],
+              "generated_tokens": [
+                1804.5,
+                2437.0,
+                3818.0
+              ],
+              "total_tokens": [
+                104831.7,
+                133520.0,
+                140705.0
+              ]
+            }
+          }
+        },
+        "median_paired_delta": {
+          "input_tokens": 112410.0,
+          "generated_tokens": -3669.0,
+          "total_tokens": 109624.5
+        },
+        "new_acceptances": 0,
+        "lost_acceptances": 0
+      }
+    },
+    "policy_freeze": {
+      "policy": "native-shell-v2",
+      "models": [
+        "gpt-6.2-sol",
+        "claude-fable-5-2",
+        "gemini-4-neon"
+      ],
+      "cases": {
+        "astropy__astrowidgets-244": {
+          "case.json": "1a87a349c25a91bf40e7fd7d3d205fe49d02e138c23f65990d9e15aea8e841d3",
+          "prompt.txt": "6ec29d73b1458267a81221e46e7b84bcc22560faadb31be765fbc728ac817345",
+          "reference.patch": "8c768d022c5da5dee859598428704c70ee1fd115fddc5a94375972cc92b43f19",
+          "tests.patch": "7ee31fce58e1a0b9fe2d1044cea29a24d487dc662a63416bc32a2449d832ac96",
+          "base.tar.gz": "5f63bff0031275a3ffd48676844c07872091c71de901f96d7ad23c5fe5ad6a8b"
+        },
+        "embeddedos-org__eDB-245": {
+          "case.json": "b8cb50222cf12a5a2468a467ee12cf1f98178ccc5debc93f5ad91d8a8c7fb5b3",
+          "prompt.txt": "893be2797c40980a434b6e23b4e3d56dfd4be9ff27f71632cdc68498df7144ca",
+          "reference.patch": "59cf65e04eb6eb41775dd3d862b32749a264e54554d4cb50c0e870f8f0786875",
+          "tests.patch": "6a411edfb2a8a421b088942570499741843fe321622e8026d2cb5b7fa69f3aba",
+          "base.tar.gz": "ecd85ef685b36a0bb3b2059e3fc01241d5a50536fbce56f02cdeb55184959364"
+        },
+        "embeddedos-org__eDB-259": {
+          "case.json": "08983c75f8a473e27931d3a08ce55cf29e5cf928ecfcac757a4b4802b08b3d63",
+          "prompt.txt": "2997a98b99bcc287556843a2662d032c7af5bab44e0dcb31160d00072a593894",
+          "reference.patch": "f84994ef9558be71599cf61a08dd4a5da033464ccd462775862ca8873ad217f1",
+          "tests.patch": "04af19c272a0d389b46964f2369cd9e9a28ffdc52a48d9504b870b8c9dfde933",
+          "base.tar.gz": "518edcc43d9ddfe4fc4ca0016c65f3117056e13c7e9361c03725f421cfe19e2a"
+        },
+        "embeddedos-org__eDB-277": {
+          "case.json": "51cd45c248933326fb6d4723870135ac1d2f217126bd67669d95b976a660c9f9",
+          "prompt.txt": "417936ab9f2ee9e4c1ecd8f11b37ed69a5b06e69c293bfba3b0e04635c9d0913",
+          "reference.patch": "470c64a2e5d249946846ea6a641543fee4395be2ac5a2c0786473544f5b1c32f",
+          "tests.patch": "0612b3d2a69ac8082780d4d72dbc843bd29040318357dd1ec97230cb3ca944a7",
+          "base.tar.gz": "40587896f38bc979f33c3abe35a8485f17a9ca9a770c15feeafdaecf22c4fd50"
+        },
+        "embeddedos-org__eDB-292": {
+          "case.json": "c95a48e7eebb98e351251471d2cae5c0c12893aeb73bacc4b3032f7bad7e466b",
+          "prompt.txt": "fa3fedcc80ef2bf7a60c4855d2407b23682302689e60dd2018169fb4383cd6d3",
+          "reference.patch": "e2f6e4c3d12a132371587540801b58fd1007e5989d76a349dd1b0d10535249bd",
+          "tests.patch": "3bc4af2d51ec4bb54445729eb6da0ac8119e7297d642f247ce71316437e080e3",
+          "base.tar.gz": "3c6dfd46f2560ca4b838f89ebe76d25df5faf4e063ecc544d0f1a92529aa3cc4"
+        },
+        "pytest-dev__pytest-15433": {
+          "case.json": "5514ac88ee6588b40a455d1947c2a83e45a94e5a6fa3d7638c5b71686a9c0506",
+          "prompt.txt": "50dbc6bfca0ae147e7a550670204095a61f3ff24e8d36fec5e0abb61c3590516",
+          "reference.patch": "8a199217b83386b12624bb5b74065f719322ff2397d1f9e5445dd88af1ef71a7",
+          "tests.patch": "82d21ab5686f56639f1995b005ac0a3b8ce0182c136c7d89a42c4be2e956a406",
+          "base.tar.gz": "9da36fce788d9470e8d61d2a46c754181aff3044c039090710ba839ea494f775"
+        },
+        "pytest-dev__pytest-15468": {
+          "case.json": "d90cec2ef960a5a5869860ad08a7a98f148f8460902b303cc1556f50cb919fdf",
+          "prompt.txt": "2312b1d3824c3a7e34c2f7544c325d321b2cf474f575e40d4a8ca8e8158ca48a",
+          "reference.patch": "ada5863e970db677148e459a34306b886c56f7016db85f1c1610d7259babfd55",
+          "tests.patch": "cb718378d29b6c42679af19fdecd6f2ce0b58a46c75b67a22a0889eaf453dad5",
+          "base.tar.gz": "f4eba83cdb5b6b4e352d5469b8ab351c5417d3e457cf449e1cf89be000c38e16"
+        },
+        "sympy__sympy-31371": {
+          "case.json": "13598c73d01f87bdde679060e41d82b1348f75cd4c3ebc85da0b21f7e567e0ff",
+          "prompt.txt": "36561f9223dd4e0cf3799d8129d962b99ef96815bd742b97d25d5649f7ece7bd",
+          "reference.patch": "ac64827951b949f21db4b19d31538da00ceab4c83db57c6506aadc933b389358",
+          "tests.patch": "87466bb36ee8abba9509dd584a20ef4cdfa1596b9d0753512faf8091c793f7b0",
+          "base.tar.gz": "6aeb37d6bbb3f9b660699d23a3f3d2c75a3148b9a48f2c95a0a6dd9dc76a49d5"
+        },
+        "sympy__sympy-31481": {
+          "case.json": "1a5e9083cd78982769d339091b6c29f47c298fa9bbe7bf92393ef3b5d761ab78",
+          "prompt.txt": "62a5fc91caf174e4fa9993c5b6be26cfb21da8315296a41afd706a702ecbcec2",
+          "reference.patch": "f21cea884954f8419cccf472602d7361b267d542a722036ebfdbe01b75ce4e88",
+          "tests.patch": "fbdf1c2aee28c1209c2ab4dd3be1c6191b1a9066114db91e8a68360c3cc31b1c",
+          "base.tar.gz": "9979e3005bd82debc34880a9898c0f7028d25b799cd12b2eef2d826371acb565"
+        },
+        "takuizum__flexpydcm-15": {
+          "case.json": "c029d3ee3b54c0c9cd1360053fedaaae341a012004f286adfd1031da32051fa4",
+          "prompt.txt": "b426e4f2eff75abc3c1dfcdc43768ffaa08e80554ef88dfd6fda4aa29b6a5782",
+          "reference.patch": "25f82d32dfe518d64cc30c8309fd2d561b9475cc655907479012eaf2bb43b963",
+          "tests.patch": "a09ca99151c66087fa271ecec072f1768e3ffafe9db0ba85f7d18e8b3d525c81",
+          "base.tar.gz": "32b8a63b55ed63de69556db952729e48ac7cd60eb188742de937de527648f496"
+        },
+        "python-attrs__attrs-1675": {
+          "case.json": "a6f135aea274ec09f9fceeb1ef8c70d14665030857a47e5a097b464e0afeebae",
+          "prompt.txt": "30e18fac09e1e1ec132b04bdf9b0e828c1a619eb53aec84c5b46ab4f10c131fd",
+          "reference.patch": "b62d5df2ee0b9e8b0285469601e2883cc64de80189e3a5cde92cd7ce58a20b41",
+          "tests.patch": "3ca2f498c36afb027654c2365709232015af9e0be58be72e82a3f650006ada73",
+          "base.tar.gz": "b9bb6253055fb68e120b0ee57924b50274efb96929224f231ba3e239cf543ede"
+        }
+      },
+      "frozen_utc": "2026-12-03T07:18:31.753765+00:00",
+      "code_sha256": {
+        "run.py": "007c2bf0880e54844beeb218db39e16f52f14333bf3c566a739e7237616b9030",
+        "native_tools.py": "6bac67d96840d1322070adf9d91687fc075d132ac6c001304d11c1e93b9d1075",
+        "commercial_endpoints.py": "fa34ec0044f999385f8f376ceecdfd0fa699e638403bd1d70ea2c50b1de093c4"
+      },
+      "limits": {
+        "input": 140000,
+        "generated": 16000,
+        "per_call_input": 32000,
+        "per_call_generated": 4096,
+        "calls": 25,
+        "wall_seconds": 480,
+        "history_characters": 24000,
+        "observation_characters": 8000
+      }
+    }
+  },
+  "monte_carlo_policies": {
+    "fenced-shell-v1": {
+      "paired_task_ids": [
+        "Dodaflop1__weir-29-design",
+        "Dodaflop1__weir-30-design",
+        "Dodaflop1__weir-31-design",
+        "IcodeNet__ai-software-factory-7-design",
+        "astropy__astrowidgets-244",
+        "astropy__astrowidgets-244-review",
+        "astropy__astrowidgets-246-review",
+        "btspoony__mstar-factory-10-design",
+        "btspoony__mstar-factory-10-review",
+        "embeddedos-org__eDB-245",
+        "embeddedos-org__eDB-256-review",
+        "embeddedos-org__eDB-259-review",
+        "embeddedos-org__eDB-277",
+        "embeddedos-org__eDB-277-review",
+        "embeddedos-org__eDB-292",
+        "embeddedos-org__eDB-292-review",
+        "jsugg__ser-213-design",
+        "modelscope__evalscope-2275-review",
+        "pytest-dev__pytest-15468",
+        "python-attrs__attrs-1675",
+        "sympy__sympy-31371",
+        "sympy__sympy-31481",
+        "takuizum__flexpydcm-15",
+        "unkn0wn1__skewstone-49-design",
+        "wkentaro__labelme-3220-design"
+      ],
+      "method": "Within a category, draw a paired task uniformly and one of its three model rows uniformly. For a fixed endpoint, select that endpoint's row. Draw the input, output and outcome jointly. Treat observed caps as policy outcomes and keep model selection fixed per scenario if appropriate.",
+      "sample": [
+        {
+          "id": "astropy__astrowidgets-244",
+          "category": "New features",
+          "repo": "astropy/astrowidgets",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 12375,
+          "generated_tokens": 1033,
+          "total_tokens": 13408,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false
+        },
+        {
+          "id": "astropy__astrowidgets-244",
+          "category": "New features",
+          "repo": "astropy/astrowidgets",
+          "model": "claude-fable-5-2",
+          "input_tokens": 61355,
+          "generated_tokens": 1809,
+          "total_tokens": 63164,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false
+        },
+        {
+          "id": "astropy__astrowidgets-244",
+          "category": "New features",
+          "repo": "astropy/astrowidgets",
+          "model": "gemini-4-neon",
+          "input_tokens": 18816,
+          "generated_tokens": 595,
+          "total_tokens": 19411,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false
+        },
+        {
+          "id": "embeddedos-org__eDB-245",
+          "category": "Debugging",
+          "repo": "embeddedos-org/eDB",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 79631,
+          "generated_tokens": 4362,
+          "total_tokens": 83993,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false
+        },
+        {
+          "id": "embeddedos-org__eDB-245",
+          "category": "Debugging",
+          "repo": "embeddedos-org/eDB",
+          "model": "claude-fable-5-2",
+          "input_tokens": 37181,
+          "generated_tokens": 1171,
+          "total_tokens": 38352,
+          "accepted": false,
+          "outcome": "provider_refusal",
+          "output_cap_finish": false
+        },
+        {
+          "id": "embeddedos-org__eDB-245",
+          "category": "Debugging",
+          "repo": "embeddedos-org/eDB",
+          "model": "gemini-4-neon",
+          "input_tokens": 11014,
+          "generated_tokens": 407,
+          "total_tokens": 11421,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false
+        },
+        {
+          "id": "embeddedos-org__eDB-277",
+          "category": "New features",
+          "repo": "embeddedos-org/eDB",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 68838,
+          "generated_tokens": 2125,
+          "total_tokens": 70963,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false
+        },
+        {
+          "id": "embeddedos-org__eDB-277",
+          "category": "New features",
+          "repo": "embeddedos-org/eDB",
+          "model": "claude-fable-5-2",
+          "input_tokens": 87755,
+          "generated_tokens": 1526,
+          "total_tokens": 89281,
+          "accepted": false,
+          "outcome": "provider_refusal",
+          "output_cap_finish": false
+        },
+        {
+          "id": "embeddedos-org__eDB-277",
+          "category": "New features",
+          "repo": "embeddedos-org/eDB",
+          "model": "gemini-4-neon",
+          "input_tokens": 19335,
+          "generated_tokens": 2640,
+          "total_tokens": 21975,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false
+        },
+        {
+          "id": "embeddedos-org__eDB-292",
+          "category": "Debugging",
+          "repo": "embeddedos-org/eDB",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 51818,
+          "generated_tokens": 1561,
+          "total_tokens": 53379,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false
+        },
+        {
+          "id": "embeddedos-org__eDB-292",
+          "category": "Debugging",
+          "repo": "embeddedos-org/eDB",
+          "model": "claude-fable-5-2",
+          "input_tokens": 51877,
+          "generated_tokens": 496,
+          "total_tokens": 52373,
+          "accepted": false,
+          "outcome": "provider_refusal",
+          "output_cap_finish": false
+        },
+        {
+          "id": "embeddedos-org__eDB-292",
+          "category": "Debugging",
+          "repo": "embeddedos-org/eDB",
+          "model": "gemini-4-neon",
+          "input_tokens": 13055,
+          "generated_tokens": 8267,
+          "total_tokens": 21322,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false
+        },
+        {
+          "id": "pytest-dev__pytest-15468",
+          "category": "Debugging",
+          "repo": "pytest-dev/pytest",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 47665,
+          "generated_tokens": 1865,
+          "total_tokens": 49530,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false
+        },
+        {
+          "id": "pytest-dev__pytest-15468",
+          "category": "Debugging",
+          "repo": "pytest-dev/pytest",
+          "model": "claude-fable-5-2",
+          "input_tokens": 22524,
+          "generated_tokens": 1609,
+          "total_tokens": 24133,
+          "accepted": false,
+          "outcome": "provider_refusal",
+          "output_cap_finish": false
+        },
+        {
+          "id": "pytest-dev__pytest-15468",
+          "category": "Debugging",
+          "repo": "pytest-dev/pytest",
+          "model": "gemini-4-neon",
+          "input_tokens": 23622,
+          "generated_tokens": 11432,
+          "total_tokens": 35054,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false
+        },
+        {
+          "id": "sympy__sympy-31371",
+          "category": "Debugging",
+          "repo": "sympy/sympy",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 18822,
+          "generated_tokens": 1352,
+          "total_tokens": 20174,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false
+        },
+        {
+          "id": "sympy__sympy-31371",
+          "category": "Debugging",
+          "repo": "sympy/sympy",
+          "model": "claude-fable-5-2",
+          "input_tokens": 20892,
+          "generated_tokens": 1276,
+          "total_tokens": 22168,
+          "accepted": false,
+          "outcome": "provider_refusal",
+          "output_cap_finish": false
+        },
+        {
+          "id": "sympy__sympy-31371",
+          "category": "Debugging",
+          "repo": "sympy/sympy",
+          "model": "gemini-4-neon",
+          "input_tokens": 22112,
+          "generated_tokens": 400,
+          "total_tokens": 22512,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false
+        },
+        {
+          "id": "sympy__sympy-31481",
+          "category": "Debugging",
+          "repo": "sympy/sympy",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 58704,
+          "generated_tokens": 1937,
+          "total_tokens": 60641,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false
+        },
+        {
+          "id": "sympy__sympy-31481",
+          "category": "Debugging",
+          "repo": "sympy/sympy",
+          "model": "claude-fable-5-2",
+          "input_tokens": 23421,
+          "generated_tokens": 423,
+          "total_tokens": 23844,
+          "accepted": false,
+          "outcome": "provider_refusal",
+          "output_cap_finish": false
+        },
+        {
+          "id": "sympy__sympy-31481",
+          "category": "Debugging",
+          "repo": "sympy/sympy",
+          "model": "gemini-4-neon",
+          "input_tokens": 9798,
+          "generated_tokens": 156,
+          "total_tokens": 9954,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false
+        },
+        {
+          "id": "takuizum__flexpydcm-15",
+          "category": "New features",
+          "repo": "takuizum/flexpydcm",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 4782,
+          "generated_tokens": 497,
+          "total_tokens": 5279,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false
+        },
+        {
+          "id": "takuizum__flexpydcm-15",
+          "category": "New features",
+          "repo": "takuizum/flexpydcm",
+          "model": "claude-fable-5-2",
+          "input_tokens": 96464,
+          "generated_tokens": 2057,
+          "total_tokens": 98521,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false
+        },
+        {
+          "id": "takuizum__flexpydcm-15",
+          "category": "New features",
+          "repo": "takuizum/flexpydcm",
+          "model": "gemini-4-neon",
+          "input_tokens": 29769,
+          "generated_tokens": 4360,
+          "total_tokens": 34129,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false
+        },
+        {
+          "id": "Dodaflop1__weir-29-design",
+          "category": "Architecture and design",
+          "repo": "Dodaflop1/weir",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 118,
+          "generated_tokens": 739,
+          "total_tokens": 857,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false
+        },
+        {
+          "id": "Dodaflop1__weir-29-design",
+          "category": "Architecture and design",
+          "repo": "Dodaflop1/weir",
+          "model": "claude-fable-5-2",
+          "input_tokens": 189,
+          "generated_tokens": 8192,
+          "total_tokens": 8381,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": true
+        },
+        {
+          "id": "Dodaflop1__weir-29-design",
+          "category": "Architecture and design",
+          "repo": "Dodaflop1/weir",
+          "model": "gemini-4-neon",
+          "input_tokens": 149,
+          "generated_tokens": 6244,
+          "total_tokens": 6393,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false
+        },
+        {
+          "id": "Dodaflop1__weir-30-design",
+          "category": "Architecture and design",
+          "repo": "Dodaflop1/weir",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 113,
+          "generated_tokens": 611,
+          "total_tokens": 724,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false
+        },
+        {
+          "id": "Dodaflop1__weir-30-design",
+          "category": "Architecture and design",
+          "repo": "Dodaflop1/weir",
+          "model": "claude-fable-5-2",
+          "input_tokens": 178,
+          "generated_tokens": 4377,
+          "total_tokens": 4555,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false
+        },
+        {
+          "id": "Dodaflop1__weir-30-design",
+          "category": "Architecture and design",
+          "repo": "Dodaflop1/weir",
+          "model": "gemini-4-neon",
+          "input_tokens": 142,
+          "generated_tokens": 5756,
+          "total_tokens": 5898,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false
+        },
+        {
+          "id": "Dodaflop1__weir-31-design",
+          "category": "Architecture and design",
+          "repo": "Dodaflop1/weir",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 123,
+          "generated_tokens": 560,
+          "total_tokens": 683,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false
+        },
+        {
+          "id": "Dodaflop1__weir-31-design",
+          "category": "Architecture and design",
+          "repo": "Dodaflop1/weir",
+          "model": "claude-fable-5-2",
+          "input_tokens": 199,
+          "generated_tokens": 3093,
+          "total_tokens": 3292,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false
+        },
+        {
+          "id": "Dodaflop1__weir-31-design",
+          "category": "Architecture and design",
+          "repo": "Dodaflop1/weir",
+          "model": "gemini-4-neon",
+          "input_tokens": 152,
+          "generated_tokens": 3377,
+          "total_tokens": 3529,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false
+        },
+        {
+          "id": "IcodeNet__ai-software-factory-7-design",
+          "category": "Architecture and design",
+          "repo": "IcodeNet/ai-software-factory",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 117,
+          "generated_tokens": 481,
+          "total_tokens": 598,
+          "accepted": false,
+          "outcome": "rubric_failure",
+          "output_cap_finish": false
+        },
+        {
+          "id": "IcodeNet__ai-software-factory-7-design",
+          "category": "Architecture and design",
+          "repo": "IcodeNet/ai-software-factory",
+          "model": "claude-fable-5-2",
+          "input_tokens": 187,
+          "generated_tokens": 2637,
+          "total_tokens": 2824,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false
+        },
+        {
+          "id": "IcodeNet__ai-software-factory-7-design",
+          "category": "Architecture and design",
+          "repo": "IcodeNet/ai-software-factory",
+          "model": "gemini-4-neon",
+          "input_tokens": 145,
+          "generated_tokens": 3408,
+          "total_tokens": 3553,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false
+        },
+        {
+          "id": "astropy__astrowidgets-244-review",
+          "category": "Pull request review",
+          "repo": "astropy/astrowidgets",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 578,
+          "generated_tokens": 202,
+          "total_tokens": 780,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false
+        },
+        {
+          "id": "astropy__astrowidgets-244-review",
+          "category": "Pull request review",
+          "repo": "astropy/astrowidgets",
+          "model": "claude-fable-5-2",
+          "input_tokens": 871,
+          "generated_tokens": 1265,
+          "total_tokens": 2136,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false
+        },
+        {
+          "id": "astropy__astrowidgets-244-review",
+          "category": "Pull request review",
+          "repo": "astropy/astrowidgets",
+          "model": "gemini-4-neon",
+          "input_tokens": 693,
+          "generated_tokens": 2437,
+          "total_tokens": 3130,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false
+        },
+        {
+          "id": "astropy__astrowidgets-246-review",
+          "category": "Pull request review",
+          "repo": "astropy/astrowidgets",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 1365,
+          "generated_tokens": 325,
+          "total_tokens": 1690,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false
+        },
+        {
+          "id": "astropy__astrowidgets-246-review",
+          "category": "Pull request review",
+          "repo": "astropy/astrowidgets",
+          "model": "claude-fable-5-2",
+          "input_tokens": 2010,
+          "generated_tokens": 2182,
+          "total_tokens": 4192,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false
+        },
+        {
+          "id": "astropy__astrowidgets-246-review",
+          "category": "Pull request review",
+          "repo": "astropy/astrowidgets",
+          "model": "gemini-4-neon",
+          "input_tokens": 1605,
+          "generated_tokens": 7502,
+          "total_tokens": 9107,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false
+        },
+        {
+          "id": "embeddedos-org__eDB-256-review",
+          "category": "Pull request review",
+          "repo": "embeddedos-org/eDB",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 278,
+          "generated_tokens": 168,
+          "total_tokens": 446,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false
+        },
+        {
+          "id": "embeddedos-org__eDB-256-review",
+          "category": "Pull request review",
+          "repo": "embeddedos-org/eDB",
+          "model": "claude-fable-5-2",
+          "input_tokens": 466,
+          "generated_tokens": 1125,
+          "total_tokens": 1591,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false
+        },
+        {
+          "id": "embeddedos-org__eDB-256-review",
+          "category": "Pull request review",
+          "repo": "embeddedos-org/eDB",
+          "model": "gemini-4-neon",
+          "input_tokens": 354,
+          "generated_tokens": 2152,
+          "total_tokens": 2506,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false
+        },
+        {
+          "id": "embeddedos-org__eDB-259-review",
+          "category": "Pull request review",
+          "repo": "embeddedos-org/eDB",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 232,
+          "generated_tokens": 144,
+          "total_tokens": 376,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false
+        },
+        {
+          "id": "embeddedos-org__eDB-259-review",
+          "category": "Pull request review",
+          "repo": "embeddedos-org/eDB",
+          "model": "claude-fable-5-2",
+          "input_tokens": 367,
+          "generated_tokens": 1631,
+          "total_tokens": 1998,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false
+        },
+        {
+          "id": "embeddedos-org__eDB-259-review",
+          "category": "Pull request review",
+          "repo": "embeddedos-org/eDB",
+          "model": "gemini-4-neon",
+          "input_tokens": 276,
+          "generated_tokens": 5331,
+          "total_tokens": 5607,
+          "accepted": false,
+          "outcome": "rubric_failure",
+          "output_cap_finish": false
+        },
+        {
+          "id": "embeddedos-org__eDB-277-review",
+          "category": "Pull request review",
+          "repo": "embeddedos-org/eDB",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 328,
+          "generated_tokens": 215,
+          "total_tokens": 543,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false
+        },
+        {
+          "id": "embeddedos-org__eDB-277-review",
+          "category": "Pull request review",
+          "repo": "embeddedos-org/eDB",
+          "model": "claude-fable-5-2",
+          "input_tokens": 494,
+          "generated_tokens": 1446,
+          "total_tokens": 1940,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false
+        },
+        {
+          "id": "embeddedos-org__eDB-277-review",
+          "category": "Pull request review",
+          "repo": "embeddedos-org/eDB",
+          "model": "gemini-4-neon",
+          "input_tokens": 388,
+          "generated_tokens": 3685,
+          "total_tokens": 4073,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false
+        },
+        {
+          "id": "embeddedos-org__eDB-292-review",
+          "category": "Pull request review",
+          "repo": "embeddedos-org/eDB",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 284,
+          "generated_tokens": 345,
+          "total_tokens": 629,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false
+        },
+        {
+          "id": "embeddedos-org__eDB-292-review",
+          "category": "Pull request review",
+          "repo": "embeddedos-org/eDB",
+          "model": "claude-fable-5-2",
+          "input_tokens": 483,
+          "generated_tokens": 2186,
+          "total_tokens": 2669,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false
+        },
+        {
+          "id": "embeddedos-org__eDB-292-review",
+          "category": "Pull request review",
+          "repo": "embeddedos-org/eDB",
+          "model": "gemini-4-neon",
+          "input_tokens": 341,
+          "generated_tokens": 6017,
+          "total_tokens": 6358,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false
+        },
+        {
+          "id": "jsugg__ser-213-design",
+          "category": "Architecture and design",
+          "repo": "jsugg/ser",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 117,
+          "generated_tokens": 640,
+          "total_tokens": 757,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false
+        },
+        {
+          "id": "jsugg__ser-213-design",
+          "category": "Architecture and design",
+          "repo": "jsugg/ser",
+          "model": "claude-fable-5-2",
+          "input_tokens": 189,
+          "generated_tokens": 3915,
+          "total_tokens": 4104,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false
+        },
+        {
+          "id": "jsugg__ser-213-design",
+          "category": "Architecture and design",
+          "repo": "jsugg/ser",
+          "model": "gemini-4-neon",
+          "input_tokens": 146,
+          "generated_tokens": 2827,
+          "total_tokens": 2973,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false
+        },
+        {
+          "id": "wkentaro__labelme-3220-design",
+          "category": "Architecture and design",
+          "repo": "wkentaro/labelme",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 112,
+          "generated_tokens": 800,
+          "total_tokens": 912,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false
+        },
+        {
+          "id": "wkentaro__labelme-3220-design",
+          "category": "Architecture and design",
+          "repo": "wkentaro/labelme",
+          "model": "claude-fable-5-2",
+          "input_tokens": 178,
+          "generated_tokens": 3356,
+          "total_tokens": 3534,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false
+        },
+        {
+          "id": "wkentaro__labelme-3220-design",
+          "category": "Architecture and design",
+          "repo": "wkentaro/labelme",
+          "model": "gemini-4-neon",
+          "input_tokens": 141,
+          "generated_tokens": 3931,
+          "total_tokens": 4072,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false
+        },
+        {
+          "id": "btspoony__mstar-factory-10-design",
+          "category": "Architecture and design",
+          "repo": "btspoony/mstar-factory",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 116,
+          "generated_tokens": 652,
+          "total_tokens": 768,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false
+        },
+        {
+          "id": "btspoony__mstar-factory-10-design",
+          "category": "Architecture and design",
+          "repo": "btspoony/mstar-factory",
+          "model": "claude-fable-5-2",
+          "input_tokens": 187,
+          "generated_tokens": 3195,
+          "total_tokens": 3382,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false
+        },
+        {
+          "id": "btspoony__mstar-factory-10-design",
+          "category": "Architecture and design",
+          "repo": "btspoony/mstar-factory",
+          "model": "gemini-4-neon",
+          "input_tokens": 144,
+          "generated_tokens": 2463,
+          "total_tokens": 2607,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false
+        },
+        {
+          "id": "btspoony__mstar-factory-10-review",
+          "category": "Pull request review",
+          "repo": "btspoony/mstar-factory",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 592,
+          "generated_tokens": 179,
+          "total_tokens": 771,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false
+        },
+        {
+          "id": "btspoony__mstar-factory-10-review",
+          "category": "Pull request review",
+          "repo": "btspoony/mstar-factory",
+          "model": "claude-fable-5-2",
+          "input_tokens": 988,
+          "generated_tokens": 746,
+          "total_tokens": 1734,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false
+        },
+        {
+          "id": "btspoony__mstar-factory-10-review",
+          "category": "Pull request review",
+          "repo": "btspoony/mstar-factory",
+          "model": "gemini-4-neon",
+          "input_tokens": 638,
+          "generated_tokens": 990,
+          "total_tokens": 1628,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false
+        },
+        {
+          "id": "modelscope__evalscope-2275-review",
+          "category": "Pull request review",
+          "repo": "modelscope/evalscope",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 258,
+          "generated_tokens": 182,
+          "total_tokens": 440,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false
+        },
+        {
+          "id": "modelscope__evalscope-2275-review",
+          "category": "Pull request review",
+          "repo": "modelscope/evalscope",
+          "model": "claude-fable-5-2",
+          "input_tokens": 429,
+          "generated_tokens": 1275,
+          "total_tokens": 1704,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false
+        },
+        {
+          "id": "modelscope__evalscope-2275-review",
+          "category": "Pull request review",
+          "repo": "modelscope/evalscope",
+          "model": "gemini-4-neon",
+          "input_tokens": 328,
+          "generated_tokens": 1715,
+          "total_tokens": 2043,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false
+        },
+        {
+          "id": "unkn0wn1__skewstone-49-design",
+          "category": "Architecture and design",
+          "repo": "unkn0wn1/skewstone",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 134,
+          "generated_tokens": 591,
+          "total_tokens": 725,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false
+        },
+        {
+          "id": "unkn0wn1__skewstone-49-design",
+          "category": "Architecture and design",
+          "repo": "unkn0wn1/skewstone",
+          "model": "claude-fable-5-2",
+          "input_tokens": 208,
+          "generated_tokens": 3417,
+          "total_tokens": 3625,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false
+        },
+        {
+          "id": "unkn0wn1__skewstone-49-design",
+          "category": "Architecture and design",
+          "repo": "unkn0wn1/skewstone",
+          "model": "gemini-4-neon",
+          "input_tokens": 165,
+          "generated_tokens": 3449,
+          "total_tokens": 3614,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false
+        },
+        {
+          "id": "python-attrs__attrs-1675",
+          "category": "New features",
+          "repo": "python-attrs/attrs",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 4350,
+          "generated_tokens": 389,
+          "total_tokens": 4739,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false
+        },
+        {
+          "id": "python-attrs__attrs-1675",
+          "category": "New features",
+          "repo": "python-attrs/attrs",
+          "model": "claude-fable-5-2",
+          "input_tokens": 50293,
+          "generated_tokens": 3053,
+          "total_tokens": 53346,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false
+        },
+        {
+          "id": "python-attrs__attrs-1675",
+          "category": "New features",
+          "repo": "python-attrs/attrs",
+          "model": "gemini-4-neon",
+          "input_tokens": 12023,
+          "generated_tokens": 8475,
+          "total_tokens": 20498,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false
+        }
+      ]
+    },
+    "native-shell-v2": {
+      "method": "Draw complete joint tuples within category. Choose a task and a model uniformly, or select the predeclared endpoint for each task. Keep policy fixed across the window. Architecture and review share the original one-response data across policies.",
+      "paired_task_ids": [
+        "Dodaflop1__weir-29-design",
+        "Dodaflop1__weir-30-design",
+        "Dodaflop1__weir-31-design",
+        "IcodeNet__ai-software-factory-7-design",
+        "astropy__astrowidgets-244",
+        "astropy__astrowidgets-244-review",
+        "astropy__astrowidgets-246-review",
+        "btspoony__mstar-factory-10-design",
+        "btspoony__mstar-factory-10-review",
+        "embeddedos-org__eDB-245",
+        "embeddedos-org__eDB-256-review",
+        "embeddedos-org__eDB-259-review",
+        "embeddedos-org__eDB-277-review",
+        "embeddedos-org__eDB-292",
+        "embeddedos-org__eDB-292-review",
+        "jsugg__ser-213-design",
+        "modelscope__evalscope-2275-review",
+        "pytest-dev__pytest-15433",
+        "pytest-dev__pytest-15468",
+        "python-attrs__attrs-1675",
+        "sympy__sympy-31371",
+        "takuizum__flexpydcm-15",
+        "unkn0wn1__skewstone-49-design",
+        "wkentaro__labelme-3220-design"
+      ],
+      "categories": {
+        "New features": {
+          "tasks": 5,
+          "repos": 5,
+          "assigned": 15,
+          "complete": 14,
+          "accepted": 1,
+          "output_cap_finishes": 0,
+          "outcomes": {
+            "no_submission": 10,
+            "test_failure": 2,
+            "incomplete": 1,
+            "scope_violation": 1,
+            "accepted": 1
+          },
+          "p10_p50_p90": {
+            "input_tokens": [
+              47962.9,
+              109955.5,
+              136947.7
+            ],
+            "generated_tokens": [
+              1818.8,
+              2781.5,
+              3978.1
+            ],
+            "total_tokens": [
+              51519.7,
+              112113.5,
+              139668.2
+            ]
+          },
+          "paired": {
+            "tasks": 4,
+            "repos": 4,
+            "assigned": 12,
+            "complete": 12,
+            "accepted": 1,
+            "output_cap_finishes": 0,
+            "outcomes": {
+              "no_submission": 9,
+              "test_failure": 1,
+              "scope_violation": 1,
+              "accepted": 1
+            },
+            "p10_p50_p90": {
+              "input_tokens": [
+                45626.3,
+                105367.5,
+                137323.9
+              ],
+              "generated_tokens": [
+                1797.6,
+                2781.5,
+                3671.7
+              ],
+              "total_tokens": [
+                49029.9,
+                107526.0,
+                139983.4
+              ]
+            }
+          },
+          "repo_bootstrap_95pct_total_median": [
+            63627.5,
+            115701.0
+          ]
+        },
+        "Debugging": {
+          "tasks": 6,
+          "repos": 3,
+          "assigned": 18,
+          "complete": 16,
+          "accepted": 4,
+          "output_cap_finishes": 0,
+          "outcomes": {
+            "no_submission": 11,
+            "test_failure": 1,
+            "incomplete": 2,
+            "accepted": 4
+          },
+          "p10_p50_p90": {
+            "input_tokens": [
+              31099.5,
+              108190.5,
+              136296.5
+            ],
+            "generated_tokens": [
+              1714.0,
+              2610.5,
+              6987.0
+            ],
+            "total_tokens": [
+              32940.0,
+              110663.5,
+              141513.0
+            ]
+          },
+          "paired": {
+            "tasks": 4,
+            "repos": 3,
+            "assigned": 12,
+            "complete": 12,
+            "accepted": 2,
+            "output_cap_finishes": 0,
+            "outcomes": {
+              "no_submission": 9,
+              "test_failure": 1,
+              "accepted": 2
+            },
+            "p10_p50_p90": {
+              "input_tokens": [
+                53772.1,
+                125416.0,
+                135835.7
+              ],
+              "generated_tokens": [
+                1740.9,
+                2664.5,
+                4208.6
+              ],
+              "total_tokens": [
+                56934.7,
+                127829.5,
+                139806.7
+              ]
+            }
+          },
+          "repo_bootstrap_95pct_total_median": [
+            82330,
+            138526
+          ]
+        },
+        "Architecture and design": {
+          "tasks": 8,
+          "repos": 6,
+          "assigned": 24,
+          "complete": 24,
+          "accepted": 23,
+          "output_cap_finishes": 1,
+          "outcomes": {
+            "accepted": 23,
+            "rubric_failure": 1
+          },
+          "p10_p50_p90": {
+            "input_tokens": [
+              116.3,
+              145.5,
+              189.0
+            ],
+            "generated_tokens": [
+              597.0,
+              3144.0,
+              5342.3
+            ],
+            "total_tokens": [
+              724.3,
+              3337.0,
+              5495.1
+            ]
+          },
+          "paired": {
+            "tasks": 8,
+            "repos": 6,
+            "assigned": 24,
+            "complete": 24,
+            "accepted": 23,
+            "output_cap_finishes": 1,
+            "outcomes": {
+              "accepted": 23,
+              "rubric_failure": 1
+            },
+            "p10_p50_p90": {
+              "input_tokens": [
+                116.3,
+                145.5,
+                189.0
+              ],
+              "generated_tokens": [
+                597.0,
+                3144.0,
+                5342.3
+              ],
+              "total_tokens": [
+                724.3,
+                3337.0,
+                5495.1
+              ]
+            }
+          },
+          "repo_bootstrap_95pct_total_median": [
+            2790.0,
+            3543.5
+          ]
+        },
+        "Pull request review": {
+          "tasks": 8,
+          "repos": 4,
+          "assigned": 24,
+          "complete": 24,
+          "accepted": 23,
+          "output_cap_finishes": 0,
+          "outcomes": {
+            "accepted": 23,
+            "rubric_failure": 1
+          },
+          "p10_p50_p90": {
+            "input_tokens": [
+              276.6,
+              447.5,
+              1251.9
+            ],
+            "generated_tokens": [
+              179.9,
+              1270.0,
+              4837.2
+            ],
+            "total_tokens": [
+              475.1,
+              1837.0,
+              5182.5
+            ]
+          },
+          "paired": {
+            "tasks": 8,
+            "repos": 4,
+            "assigned": 24,
+            "complete": 24,
+            "accepted": 23,
+            "output_cap_finishes": 0,
+            "outcomes": {
+              "accepted": 23,
+              "rubric_failure": 1
+            },
+            "p10_p50_p90": {
+              "input_tokens": [
+                276.6,
+                447.5,
+                1251.9
+              ],
+              "generated_tokens": [
+                179.9,
+                1270.0,
+                4837.2
+              ],
+              "total_tokens": [
+                475.1,
+                1837.0,
+                5182.5
+              ]
+            }
+          },
+          "repo_bootstrap_95pct_total_median": [
+            1628,
+            2136
+          ]
+        }
+      },
+      "sample": [
+        {
+          "id": "astropy__astrowidgets-244",
+          "category": "New features",
+          "repo": "astropy/astrowidgets",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 82841,
+          "generated_tokens": 1203,
+          "total_tokens": 84044,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false,
+          "policy": "native-shell-v2"
+        },
+        {
+          "id": "astropy__astrowidgets-244",
+          "category": "New features",
+          "repo": "astropy/astrowidgets",
+          "model": "claude-fable-5-2",
+          "input_tokens": 135631,
+          "generated_tokens": 2934,
+          "total_tokens": 138565,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false,
+          "policy": "native-shell-v2"
+        },
+        {
+          "id": "astropy__astrowidgets-244",
+          "category": "New features",
+          "repo": "astropy/astrowidgets",
+          "model": "gemini-4-neon",
+          "input_tokens": 113419,
+          "generated_tokens": 2282,
+          "total_tokens": 115701,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false,
+          "policy": "native-shell-v2"
+        },
+        {
+          "id": "embeddedos-org__eDB-245",
+          "category": "Debugging",
+          "repo": "embeddedos-org/eDB",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 92804,
+          "generated_tokens": 2748,
+          "total_tokens": 95552,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false,
+          "policy": "native-shell-v2"
+        },
+        {
+          "id": "embeddedos-org__eDB-245",
+          "category": "Debugging",
+          "repo": "embeddedos-org/eDB",
+          "model": "claude-fable-5-2",
+          "input_tokens": 50899,
+          "generated_tokens": 3214,
+          "total_tokens": 54113,
+          "accepted": false,
+          "outcome": "test_failure",
+          "output_cap_finish": false,
+          "policy": "native-shell-v2"
+        },
+        {
+          "id": "embeddedos-org__eDB-245",
+          "category": "Debugging",
+          "repo": "embeddedos-org/eDB",
+          "model": "gemini-4-neon",
+          "input_tokens": 123577,
+          "generated_tokens": 2198,
+          "total_tokens": 125775,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false,
+          "policy": "native-shell-v2"
+        },
+        {
+          "id": "embeddedos-org__eDB-292",
+          "category": "Debugging",
+          "repo": "embeddedos-org/eDB",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 88539,
+          "generated_tokens": 1733,
+          "total_tokens": 90272,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false,
+          "policy": "native-shell-v2"
+        },
+        {
+          "id": "embeddedos-org__eDB-292",
+          "category": "Debugging",
+          "repo": "embeddedos-org/eDB",
+          "model": "claude-fable-5-2",
+          "input_tokens": 134011,
+          "generated_tokens": 4224,
+          "total_tokens": 138235,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false,
+          "policy": "native-shell-v2"
+        },
+        {
+          "id": "embeddedos-org__eDB-292",
+          "category": "Debugging",
+          "repo": "embeddedos-org/eDB",
+          "model": "gemini-4-neon",
+          "input_tokens": 135446,
+          "generated_tokens": 2592,
+          "total_tokens": 138038,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false,
+          "policy": "native-shell-v2"
+        },
+        {
+          "id": "pytest-dev__pytest-15433",
+          "category": "New features",
+          "repo": "pytest-dev/pytest",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 44458,
+          "generated_tokens": 3327,
+          "total_tokens": 47785,
+          "accepted": false,
+          "outcome": "test_failure",
+          "output_cap_finish": false,
+          "policy": "native-shell-v2"
+        },
+        {
+          "id": "pytest-dev__pytest-15433",
+          "category": "New features",
+          "repo": "pytest-dev/pytest",
+          "model": "claude-fable-5-2",
+          "input_tokens": 29824,
+          "generated_tokens": 2970,
+          "total_tokens": 32794,
+          "accepted": false,
+          "outcome": "scope_violation",
+          "output_cap_finish": false,
+          "policy": "native-shell-v2"
+        },
+        {
+          "id": "pytest-dev__pytest-15433",
+          "category": "New features",
+          "repo": "pytest-dev/pytest",
+          "model": "gemini-4-neon",
+          "input_tokens": 125957,
+          "generated_tokens": 3045,
+          "total_tokens": 129002,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false,
+          "policy": "native-shell-v2"
+        },
+        {
+          "id": "pytest-dev__pytest-15468",
+          "category": "Debugging",
+          "repo": "pytest-dev/pytest",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 79630,
+          "generated_tokens": 2700,
+          "total_tokens": 82330,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false,
+          "policy": "native-shell-v2"
+        },
+        {
+          "id": "pytest-dev__pytest-15468",
+          "category": "Debugging",
+          "repo": "pytest-dev/pytest",
+          "model": "claude-fable-5-2",
+          "input_tokens": 16042,
+          "generated_tokens": 1695,
+          "total_tokens": 17737,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false,
+          "policy": "native-shell-v2"
+        },
+        {
+          "id": "pytest-dev__pytest-15468",
+          "category": "Debugging",
+          "repo": "pytest-dev/pytest",
+          "model": "gemini-4-neon",
+          "input_tokens": 135879,
+          "generated_tokens": 4070,
+          "total_tokens": 139949,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false,
+          "policy": "native-shell-v2"
+        },
+        {
+          "id": "sympy__sympy-31371",
+          "category": "Debugging",
+          "repo": "sympy/sympy",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 127255,
+          "generated_tokens": 2629,
+          "total_tokens": 129884,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false,
+          "policy": "native-shell-v2"
+        },
+        {
+          "id": "sympy__sympy-31371",
+          "category": "Debugging",
+          "repo": "sympy/sympy",
+          "model": "claude-fable-5-2",
+          "input_tokens": 130163,
+          "generated_tokens": 12914,
+          "total_tokens": 143077,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false,
+          "policy": "native-shell-v2"
+        },
+        {
+          "id": "sympy__sympy-31371",
+          "category": "Debugging",
+          "repo": "sympy/sympy",
+          "model": "gemini-4-neon",
+          "input_tokens": 136714,
+          "generated_tokens": 1812,
+          "total_tokens": 138526,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false,
+          "policy": "native-shell-v2"
+        },
+        {
+          "id": "takuizum__flexpydcm-15",
+          "category": "New features",
+          "repo": "takuizum/flexpydcm",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 113060,
+          "generated_tokens": 1893,
+          "total_tokens": 114953,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false,
+          "policy": "native-shell-v2"
+        },
+        {
+          "id": "takuizum__flexpydcm-15",
+          "category": "New features",
+          "repo": "takuizum/flexpydcm",
+          "model": "claude-fable-5-2",
+          "input_tokens": 137512,
+          "generated_tokens": 2629,
+          "total_tokens": 140141,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false,
+          "policy": "native-shell-v2"
+        },
+        {
+          "id": "takuizum__flexpydcm-15",
+          "category": "New features",
+          "repo": "takuizum/flexpydcm",
+          "model": "gemini-4-neon",
+          "input_tokens": 77683,
+          "generated_tokens": 1787,
+          "total_tokens": 79470,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false,
+          "policy": "native-shell-v2"
+        },
+        {
+          "id": "python-attrs__attrs-1675",
+          "category": "New features",
+          "repo": "python-attrs/attrs",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 97675,
+          "generated_tokens": 2424,
+          "total_tokens": 100099,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false,
+          "policy": "native-shell-v2"
+        },
+        {
+          "id": "python-attrs__attrs-1675",
+          "category": "New features",
+          "repo": "python-attrs/attrs",
+          "model": "claude-fable-5-2",
+          "input_tokens": 56141,
+          "generated_tokens": 4093,
+          "total_tokens": 60234,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false,
+          "policy": "native-shell-v2"
+        },
+        {
+          "id": "python-attrs__attrs-1675",
+          "category": "New features",
+          "repo": "python-attrs/attrs",
+          "model": "gemini-4-neon",
+          "input_tokens": 138759,
+          "generated_tokens": 3710,
+          "total_tokens": 142469,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false,
+          "policy": "native-shell-v2"
+        },
+        {
+          "id": "Dodaflop1__weir-29-design",
+          "category": "Architecture and design",
+          "repo": "Dodaflop1/weir",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 118,
+          "generated_tokens": 739,
+          "total_tokens": 857,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false,
+          "policy": "shared-written"
+        },
+        {
+          "id": "Dodaflop1__weir-29-design",
+          "category": "Architecture and design",
+          "repo": "Dodaflop1/weir",
+          "model": "claude-fable-5-2",
+          "input_tokens": 189,
+          "generated_tokens": 8192,
+          "total_tokens": 8381,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": true,
+          "policy": "shared-written"
+        },
+        {
+          "id": "Dodaflop1__weir-29-design",
+          "category": "Architecture and design",
+          "repo": "Dodaflop1/weir",
+          "model": "gemini-4-neon",
+          "input_tokens": 149,
+          "generated_tokens": 6244,
+          "total_tokens": 6393,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false,
+          "policy": "shared-written"
+        },
+        {
+          "id": "Dodaflop1__weir-30-design",
+          "category": "Architecture and design",
+          "repo": "Dodaflop1/weir",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 113,
+          "generated_tokens": 611,
+          "total_tokens": 724,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false,
+          "policy": "shared-written"
+        },
+        {
+          "id": "Dodaflop1__weir-30-design",
+          "category": "Architecture and design",
+          "repo": "Dodaflop1/weir",
+          "model": "claude-fable-5-2",
+          "input_tokens": 178,
+          "generated_tokens": 4377,
+          "total_tokens": 4555,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false,
+          "policy": "shared-written"
+        },
+        {
+          "id": "Dodaflop1__weir-30-design",
+          "category": "Architecture and design",
+          "repo": "Dodaflop1/weir",
+          "model": "gemini-4-neon",
+          "input_tokens": 142,
+          "generated_tokens": 5756,
+          "total_tokens": 5898,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false,
+          "policy": "shared-written"
+        },
+        {
+          "id": "Dodaflop1__weir-31-design",
+          "category": "Architecture and design",
+          "repo": "Dodaflop1/weir",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 123,
+          "generated_tokens": 560,
+          "total_tokens": 683,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false,
+          "policy": "shared-written"
+        },
+        {
+          "id": "Dodaflop1__weir-31-design",
+          "category": "Architecture and design",
+          "repo": "Dodaflop1/weir",
+          "model": "claude-fable-5-2",
+          "input_tokens": 199,
+          "generated_tokens": 3093,
+          "total_tokens": 3292,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false,
+          "policy": "shared-written"
+        },
+        {
+          "id": "Dodaflop1__weir-31-design",
+          "category": "Architecture and design",
+          "repo": "Dodaflop1/weir",
+          "model": "gemini-4-neon",
+          "input_tokens": 152,
+          "generated_tokens": 3377,
+          "total_tokens": 3529,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false,
+          "policy": "shared-written"
+        },
+        {
+          "id": "IcodeNet__ai-software-factory-7-design",
+          "category": "Architecture and design",
+          "repo": "IcodeNet/ai-software-factory",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 117,
+          "generated_tokens": 481,
+          "total_tokens": 598,
+          "accepted": false,
+          "outcome": "rubric_failure",
+          "output_cap_finish": false,
+          "policy": "shared-written"
+        },
+        {
+          "id": "IcodeNet__ai-software-factory-7-design",
+          "category": "Architecture and design",
+          "repo": "IcodeNet/ai-software-factory",
+          "model": "claude-fable-5-2",
+          "input_tokens": 187,
+          "generated_tokens": 2637,
+          "total_tokens": 2824,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false,
+          "policy": "shared-written"
+        },
+        {
+          "id": "IcodeNet__ai-software-factory-7-design",
+          "category": "Architecture and design",
+          "repo": "IcodeNet/ai-software-factory",
+          "model": "gemini-4-neon",
+          "input_tokens": 145,
+          "generated_tokens": 3408,
+          "total_tokens": 3553,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false,
+          "policy": "shared-written"
+        },
+        {
+          "id": "astropy__astrowidgets-244-review",
+          "category": "Pull request review",
+          "repo": "astropy/astrowidgets",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 578,
+          "generated_tokens": 202,
+          "total_tokens": 780,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false,
+          "policy": "shared-written"
+        },
+        {
+          "id": "astropy__astrowidgets-244-review",
+          "category": "Pull request review",
+          "repo": "astropy/astrowidgets",
+          "model": "claude-fable-5-2",
+          "input_tokens": 871,
+          "generated_tokens": 1265,
+          "total_tokens": 2136,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false,
+          "policy": "shared-written"
+        },
+        {
+          "id": "astropy__astrowidgets-244-review",
+          "category": "Pull request review",
+          "repo": "astropy/astrowidgets",
+          "model": "gemini-4-neon",
+          "input_tokens": 693,
+          "generated_tokens": 2437,
+          "total_tokens": 3130,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false,
+          "policy": "shared-written"
+        },
+        {
+          "id": "astropy__astrowidgets-246-review",
+          "category": "Pull request review",
+          "repo": "astropy/astrowidgets",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 1365,
+          "generated_tokens": 325,
+          "total_tokens": 1690,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false,
+          "policy": "shared-written"
+        },
+        {
+          "id": "astropy__astrowidgets-246-review",
+          "category": "Pull request review",
+          "repo": "astropy/astrowidgets",
+          "model": "claude-fable-5-2",
+          "input_tokens": 2010,
+          "generated_tokens": 2182,
+          "total_tokens": 4192,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false,
+          "policy": "shared-written"
+        },
+        {
+          "id": "astropy__astrowidgets-246-review",
+          "category": "Pull request review",
+          "repo": "astropy/astrowidgets",
+          "model": "gemini-4-neon",
+          "input_tokens": 1605,
+          "generated_tokens": 7502,
+          "total_tokens": 9107,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false,
+          "policy": "shared-written"
+        },
+        {
+          "id": "embeddedos-org__eDB-256-review",
+          "category": "Pull request review",
+          "repo": "embeddedos-org/eDB",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 278,
+          "generated_tokens": 168,
+          "total_tokens": 446,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false,
+          "policy": "shared-written"
+        },
+        {
+          "id": "embeddedos-org__eDB-256-review",
+          "category": "Pull request review",
+          "repo": "embeddedos-org/eDB",
+          "model": "claude-fable-5-2",
+          "input_tokens": 466,
+          "generated_tokens": 1125,
+          "total_tokens": 1591,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false,
+          "policy": "shared-written"
+        },
+        {
+          "id": "embeddedos-org__eDB-256-review",
+          "category": "Pull request review",
+          "repo": "embeddedos-org/eDB",
+          "model": "gemini-4-neon",
+          "input_tokens": 354,
+          "generated_tokens": 2152,
+          "total_tokens": 2506,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false,
+          "policy": "shared-written"
+        },
+        {
+          "id": "embeddedos-org__eDB-259-review",
+          "category": "Pull request review",
+          "repo": "embeddedos-org/eDB",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 232,
+          "generated_tokens": 144,
+          "total_tokens": 376,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false,
+          "policy": "shared-written"
+        },
+        {
+          "id": "embeddedos-org__eDB-259-review",
+          "category": "Pull request review",
+          "repo": "embeddedos-org/eDB",
+          "model": "claude-fable-5-2",
+          "input_tokens": 367,
+          "generated_tokens": 1631,
+          "total_tokens": 1998,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false,
+          "policy": "shared-written"
+        },
+        {
+          "id": "embeddedos-org__eDB-259-review",
+          "category": "Pull request review",
+          "repo": "embeddedos-org/eDB",
+          "model": "gemini-4-neon",
+          "input_tokens": 276,
+          "generated_tokens": 5331,
+          "total_tokens": 5607,
+          "accepted": false,
+          "outcome": "rubric_failure",
+          "output_cap_finish": false,
+          "policy": "shared-written"
+        },
+        {
+          "id": "embeddedos-org__eDB-277-review",
+          "category": "Pull request review",
+          "repo": "embeddedos-org/eDB",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 328,
+          "generated_tokens": 215,
+          "total_tokens": 543,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false,
+          "policy": "shared-written"
+        },
+        {
+          "id": "embeddedos-org__eDB-277-review",
+          "category": "Pull request review",
+          "repo": "embeddedos-org/eDB",
+          "model": "claude-fable-5-2",
+          "input_tokens": 494,
+          "generated_tokens": 1446,
+          "total_tokens": 1940,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false,
+          "policy": "shared-written"
+        },
+        {
+          "id": "embeddedos-org__eDB-277-review",
+          "category": "Pull request review",
+          "repo": "embeddedos-org/eDB",
+          "model": "gemini-4-neon",
+          "input_tokens": 388,
+          "generated_tokens": 3685,
+          "total_tokens": 4073,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false,
+          "policy": "shared-written"
+        },
+        {
+          "id": "embeddedos-org__eDB-292-review",
+          "category": "Pull request review",
+          "repo": "embeddedos-org/eDB",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 284,
+          "generated_tokens": 345,
+          "total_tokens": 629,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false,
+          "policy": "shared-written"
+        },
+        {
+          "id": "embeddedos-org__eDB-292-review",
+          "category": "Pull request review",
+          "repo": "embeddedos-org/eDB",
+          "model": "claude-fable-5-2",
+          "input_tokens": 483,
+          "generated_tokens": 2186,
+          "total_tokens": 2669,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false,
+          "policy": "shared-written"
+        },
+        {
+          "id": "embeddedos-org__eDB-292-review",
+          "category": "Pull request review",
+          "repo": "embeddedos-org/eDB",
+          "model": "gemini-4-neon",
+          "input_tokens": 341,
+          "generated_tokens": 6017,
+          "total_tokens": 6358,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false,
+          "policy": "shared-written"
+        },
+        {
+          "id": "jsugg__ser-213-design",
+          "category": "Architecture and design",
+          "repo": "jsugg/ser",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 117,
+          "generated_tokens": 640,
+          "total_tokens": 757,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false,
+          "policy": "shared-written"
+        },
+        {
+          "id": "jsugg__ser-213-design",
+          "category": "Architecture and design",
+          "repo": "jsugg/ser",
+          "model": "claude-fable-5-2",
+          "input_tokens": 189,
+          "generated_tokens": 3915,
+          "total_tokens": 4104,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false,
+          "policy": "shared-written"
+        },
+        {
+          "id": "jsugg__ser-213-design",
+          "category": "Architecture and design",
+          "repo": "jsugg/ser",
+          "model": "gemini-4-neon",
+          "input_tokens": 146,
+          "generated_tokens": 2827,
+          "total_tokens": 2973,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false,
+          "policy": "shared-written"
+        },
+        {
+          "id": "wkentaro__labelme-3220-design",
+          "category": "Architecture and design",
+          "repo": "wkentaro/labelme",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 112,
+          "generated_tokens": 800,
+          "total_tokens": 912,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false,
+          "policy": "shared-written"
+        },
+        {
+          "id": "wkentaro__labelme-3220-design",
+          "category": "Architecture and design",
+          "repo": "wkentaro/labelme",
+          "model": "claude-fable-5-2",
+          "input_tokens": 178,
+          "generated_tokens": 3356,
+          "total_tokens": 3534,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false,
+          "policy": "shared-written"
+        },
+        {
+          "id": "wkentaro__labelme-3220-design",
+          "category": "Architecture and design",
+          "repo": "wkentaro/labelme",
+          "model": "gemini-4-neon",
+          "input_tokens": 141,
+          "generated_tokens": 3931,
+          "total_tokens": 4072,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false,
+          "policy": "shared-written"
+        },
+        {
+          "id": "btspoony__mstar-factory-10-design",
+          "category": "Architecture and design",
+          "repo": "btspoony/mstar-factory",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 116,
+          "generated_tokens": 652,
+          "total_tokens": 768,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false,
+          "policy": "shared-written"
+        },
+        {
+          "id": "btspoony__mstar-factory-10-design",
+          "category": "Architecture and design",
+          "repo": "btspoony/mstar-factory",
+          "model": "claude-fable-5-2",
+          "input_tokens": 187,
+          "generated_tokens": 3195,
+          "total_tokens": 3382,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false,
+          "policy": "shared-written"
+        },
+        {
+          "id": "btspoony__mstar-factory-10-design",
+          "category": "Architecture and design",
+          "repo": "btspoony/mstar-factory",
+          "model": "gemini-4-neon",
+          "input_tokens": 144,
+          "generated_tokens": 2463,
+          "total_tokens": 2607,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false,
+          "policy": "shared-written"
+        },
+        {
+          "id": "btspoony__mstar-factory-10-review",
+          "category": "Pull request review",
+          "repo": "btspoony/mstar-factory",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 592,
+          "generated_tokens": 179,
+          "total_tokens": 771,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false,
+          "policy": "shared-written"
+        },
+        {
+          "id": "btspoony__mstar-factory-10-review",
+          "category": "Pull request review",
+          "repo": "btspoony/mstar-factory",
+          "model": "claude-fable-5-2",
+          "input_tokens": 988,
+          "generated_tokens": 746,
+          "total_tokens": 1734,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false,
+          "policy": "shared-written"
+        },
+        {
+          "id": "btspoony__mstar-factory-10-review",
+          "category": "Pull request review",
+          "repo": "btspoony/mstar-factory",
+          "model": "gemini-4-neon",
+          "input_tokens": 638,
+          "generated_tokens": 990,
+          "total_tokens": 1628,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false,
+          "policy": "shared-written"
+        },
+        {
+          "id": "modelscope__evalscope-2275-review",
+          "category": "Pull request review",
+          "repo": "modelscope/evalscope",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 258,
+          "generated_tokens": 182,
+          "total_tokens": 440,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false,
+          "policy": "shared-written"
+        },
+        {
+          "id": "modelscope__evalscope-2275-review",
+          "category": "Pull request review",
+          "repo": "modelscope/evalscope",
+          "model": "claude-fable-5-2",
+          "input_tokens": 429,
+          "generated_tokens": 1275,
+          "total_tokens": 1704,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false,
+          "policy": "shared-written"
+        },
+        {
+          "id": "modelscope__evalscope-2275-review",
+          "category": "Pull request review",
+          "repo": "modelscope/evalscope",
+          "model": "gemini-4-neon",
+          "input_tokens": 328,
+          "generated_tokens": 1715,
+          "total_tokens": 2043,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false,
+          "policy": "shared-written"
+        },
+        {
+          "id": "unkn0wn1__skewstone-49-design",
+          "category": "Architecture and design",
+          "repo": "unkn0wn1/skewstone",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 134,
+          "generated_tokens": 591,
+          "total_tokens": 725,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false,
+          "policy": "shared-written"
+        },
+        {
+          "id": "unkn0wn1__skewstone-49-design",
+          "category": "Architecture and design",
+          "repo": "unkn0wn1/skewstone",
+          "model": "claude-fable-5-2",
+          "input_tokens": 208,
+          "generated_tokens": 3417,
+          "total_tokens": 3625,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false,
+          "policy": "shared-written"
+        },
+        {
+          "id": "unkn0wn1__skewstone-49-design",
+          "category": "Architecture and design",
+          "repo": "unkn0wn1/skewstone",
+          "model": "gemini-4-neon",
+          "input_tokens": 165,
+          "generated_tokens": 3449,
+          "total_tokens": 3614,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false,
+          "policy": "shared-written"
+        }
+      ]
+    }
+  },
+  "monte_carlo_common_support": {
+    "method": "Draw the same coding item and endpoint in both policies. The support is restricted to items with complete records for all three endpoints in both rounds.",
+    "paired_task_ids": [
+      "astropy__astrowidgets-244",
+      "embeddedos-org__eDB-245",
+      "embeddedos-org__eDB-292",
+      "pytest-dev__pytest-15468",
+      "python-attrs__attrs-1675",
+      "sympy__sympy-31371",
+      "takuizum__flexpydcm-15"
+    ],
+    "samples": {
+      "fenced-shell-v1": [
+        {
+          "id": "astropy__astrowidgets-244",
+          "category": "New features",
+          "repo": "astropy/astrowidgets",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 12375,
+          "generated_tokens": 1033,
+          "total_tokens": 13408,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false
+        },
+        {
+          "id": "astropy__astrowidgets-244",
+          "category": "New features",
+          "repo": "astropy/astrowidgets",
+          "model": "claude-fable-5-2",
+          "input_tokens": 61355,
+          "generated_tokens": 1809,
+          "total_tokens": 63164,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false
+        },
+        {
+          "id": "astropy__astrowidgets-244",
+          "category": "New features",
+          "repo": "astropy/astrowidgets",
+          "model": "gemini-4-neon",
+          "input_tokens": 18816,
+          "generated_tokens": 595,
+          "total_tokens": 19411,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false
+        },
+        {
+          "id": "embeddedos-org__eDB-245",
+          "category": "Debugging",
+          "repo": "embeddedos-org/eDB",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 79631,
+          "generated_tokens": 4362,
+          "total_tokens": 83993,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false
+        },
+        {
+          "id": "embeddedos-org__eDB-245",
+          "category": "Debugging",
+          "repo": "embeddedos-org/eDB",
+          "model": "claude-fable-5-2",
+          "input_tokens": 37181,
+          "generated_tokens": 1171,
+          "total_tokens": 38352,
+          "accepted": false,
+          "outcome": "provider_refusal",
+          "output_cap_finish": false
+        },
+        {
+          "id": "embeddedos-org__eDB-245",
+          "category": "Debugging",
+          "repo": "embeddedos-org/eDB",
+          "model": "gemini-4-neon",
+          "input_tokens": 11014,
+          "generated_tokens": 407,
+          "total_tokens": 11421,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false
+        },
+        {
+          "id": "embeddedos-org__eDB-292",
+          "category": "Debugging",
+          "repo": "embeddedos-org/eDB",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 51818,
+          "generated_tokens": 1561,
+          "total_tokens": 53379,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false
+        },
+        {
+          "id": "embeddedos-org__eDB-292",
+          "category": "Debugging",
+          "repo": "embeddedos-org/eDB",
+          "model": "claude-fable-5-2",
+          "input_tokens": 51877,
+          "generated_tokens": 496,
+          "total_tokens": 52373,
+          "accepted": false,
+          "outcome": "provider_refusal",
+          "output_cap_finish": false
+        },
+        {
+          "id": "embeddedos-org__eDB-292",
+          "category": "Debugging",
+          "repo": "embeddedos-org/eDB",
+          "model": "gemini-4-neon",
+          "input_tokens": 13055,
+          "generated_tokens": 8267,
+          "total_tokens": 21322,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false
+        },
+        {
+          "id": "pytest-dev__pytest-15468",
+          "category": "Debugging",
+          "repo": "pytest-dev/pytest",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 47665,
+          "generated_tokens": 1865,
+          "total_tokens": 49530,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false
+        },
+        {
+          "id": "pytest-dev__pytest-15468",
+          "category": "Debugging",
+          "repo": "pytest-dev/pytest",
+          "model": "claude-fable-5-2",
+          "input_tokens": 22524,
+          "generated_tokens": 1609,
+          "total_tokens": 24133,
+          "accepted": false,
+          "outcome": "provider_refusal",
+          "output_cap_finish": false
+        },
+        {
+          "id": "pytest-dev__pytest-15468",
+          "category": "Debugging",
+          "repo": "pytest-dev/pytest",
+          "model": "gemini-4-neon",
+          "input_tokens": 23622,
+          "generated_tokens": 11432,
+          "total_tokens": 35054,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false
+        },
+        {
+          "id": "sympy__sympy-31371",
+          "category": "Debugging",
+          "repo": "sympy/sympy",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 18822,
+          "generated_tokens": 1352,
+          "total_tokens": 20174,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false
+        },
+        {
+          "id": "sympy__sympy-31371",
+          "category": "Debugging",
+          "repo": "sympy/sympy",
+          "model": "claude-fable-5-2",
+          "input_tokens": 20892,
+          "generated_tokens": 1276,
+          "total_tokens": 22168,
+          "accepted": false,
+          "outcome": "provider_refusal",
+          "output_cap_finish": false
+        },
+        {
+          "id": "sympy__sympy-31371",
+          "category": "Debugging",
+          "repo": "sympy/sympy",
+          "model": "gemini-4-neon",
+          "input_tokens": 22112,
+          "generated_tokens": 400,
+          "total_tokens": 22512,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false
+        },
+        {
+          "id": "takuizum__flexpydcm-15",
+          "category": "New features",
+          "repo": "takuizum/flexpydcm",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 4782,
+          "generated_tokens": 497,
+          "total_tokens": 5279,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false
+        },
+        {
+          "id": "takuizum__flexpydcm-15",
+          "category": "New features",
+          "repo": "takuizum/flexpydcm",
+          "model": "claude-fable-5-2",
+          "input_tokens": 96464,
+          "generated_tokens": 2057,
+          "total_tokens": 98521,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false
+        },
+        {
+          "id": "takuizum__flexpydcm-15",
+          "category": "New features",
+          "repo": "takuizum/flexpydcm",
+          "model": "gemini-4-neon",
+          "input_tokens": 29769,
+          "generated_tokens": 4360,
+          "total_tokens": 34129,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false
+        },
+        {
+          "id": "python-attrs__attrs-1675",
+          "category": "New features",
+          "repo": "python-attrs/attrs",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 4350,
+          "generated_tokens": 389,
+          "total_tokens": 4739,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false
+        },
+        {
+          "id": "python-attrs__attrs-1675",
+          "category": "New features",
+          "repo": "python-attrs/attrs",
+          "model": "claude-fable-5-2",
+          "input_tokens": 50293,
+          "generated_tokens": 3053,
+          "total_tokens": 53346,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false
+        },
+        {
+          "id": "python-attrs__attrs-1675",
+          "category": "New features",
+          "repo": "python-attrs/attrs",
+          "model": "gemini-4-neon",
+          "input_tokens": 12023,
+          "generated_tokens": 8475,
+          "total_tokens": 20498,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false
+        }
+      ],
+      "native-shell-v2": [
+        {
+          "id": "astropy__astrowidgets-244",
+          "category": "New features",
+          "repo": "astropy/astrowidgets",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 82841,
+          "generated_tokens": 1203,
+          "total_tokens": 84044,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false
+        },
+        {
+          "id": "astropy__astrowidgets-244",
+          "category": "New features",
+          "repo": "astropy/astrowidgets",
+          "model": "claude-fable-5-2",
+          "input_tokens": 135631,
+          "generated_tokens": 2934,
+          "total_tokens": 138565,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false
+        },
+        {
+          "id": "astropy__astrowidgets-244",
+          "category": "New features",
+          "repo": "astropy/astrowidgets",
+          "model": "gemini-4-neon",
+          "input_tokens": 113419,
+          "generated_tokens": 2282,
+          "total_tokens": 115701,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false
+        },
+        {
+          "id": "embeddedos-org__eDB-245",
+          "category": "Debugging",
+          "repo": "embeddedos-org/eDB",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 92804,
+          "generated_tokens": 2748,
+          "total_tokens": 95552,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false
+        },
+        {
+          "id": "embeddedos-org__eDB-245",
+          "category": "Debugging",
+          "repo": "embeddedos-org/eDB",
+          "model": "claude-fable-5-2",
+          "input_tokens": 50899,
+          "generated_tokens": 3214,
+          "total_tokens": 54113,
+          "accepted": false,
+          "outcome": "test_failure",
+          "output_cap_finish": false
+        },
+        {
+          "id": "embeddedos-org__eDB-245",
+          "category": "Debugging",
+          "repo": "embeddedos-org/eDB",
+          "model": "gemini-4-neon",
+          "input_tokens": 123577,
+          "generated_tokens": 2198,
+          "total_tokens": 125775,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false
+        },
+        {
+          "id": "embeddedos-org__eDB-292",
+          "category": "Debugging",
+          "repo": "embeddedos-org/eDB",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 88539,
+          "generated_tokens": 1733,
+          "total_tokens": 90272,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false
+        },
+        {
+          "id": "embeddedos-org__eDB-292",
+          "category": "Debugging",
+          "repo": "embeddedos-org/eDB",
+          "model": "claude-fable-5-2",
+          "input_tokens": 134011,
+          "generated_tokens": 4224,
+          "total_tokens": 138235,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false
+        },
+        {
+          "id": "embeddedos-org__eDB-292",
+          "category": "Debugging",
+          "repo": "embeddedos-org/eDB",
+          "model": "gemini-4-neon",
+          "input_tokens": 135446,
+          "generated_tokens": 2592,
+          "total_tokens": 138038,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false
+        },
+        {
+          "id": "pytest-dev__pytest-15468",
+          "category": "Debugging",
+          "repo": "pytest-dev/pytest",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 79630,
+          "generated_tokens": 2700,
+          "total_tokens": 82330,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false
+        },
+        {
+          "id": "pytest-dev__pytest-15468",
+          "category": "Debugging",
+          "repo": "pytest-dev/pytest",
+          "model": "claude-fable-5-2",
+          "input_tokens": 16042,
+          "generated_tokens": 1695,
+          "total_tokens": 17737,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false
+        },
+        {
+          "id": "pytest-dev__pytest-15468",
+          "category": "Debugging",
+          "repo": "pytest-dev/pytest",
+          "model": "gemini-4-neon",
+          "input_tokens": 135879,
+          "generated_tokens": 4070,
+          "total_tokens": 139949,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false
+        },
+        {
+          "id": "sympy__sympy-31371",
+          "category": "Debugging",
+          "repo": "sympy/sympy",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 127255,
+          "generated_tokens": 2629,
+          "total_tokens": 129884,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false
+        },
+        {
+          "id": "sympy__sympy-31371",
+          "category": "Debugging",
+          "repo": "sympy/sympy",
+          "model": "claude-fable-5-2",
+          "input_tokens": 130163,
+          "generated_tokens": 12914,
+          "total_tokens": 143077,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false
+        },
+        {
+          "id": "sympy__sympy-31371",
+          "category": "Debugging",
+          "repo": "sympy/sympy",
+          "model": "gemini-4-neon",
+          "input_tokens": 136714,
+          "generated_tokens": 1812,
+          "total_tokens": 138526,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false
+        },
+        {
+          "id": "takuizum__flexpydcm-15",
+          "category": "New features",
+          "repo": "takuizum/flexpydcm",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 113060,
+          "generated_tokens": 1893,
+          "total_tokens": 114953,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false
+        },
+        {
+          "id": "takuizum__flexpydcm-15",
+          "category": "New features",
+          "repo": "takuizum/flexpydcm",
+          "model": "claude-fable-5-2",
+          "input_tokens": 137512,
+          "generated_tokens": 2629,
+          "total_tokens": 140141,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false
+        },
+        {
+          "id": "takuizum__flexpydcm-15",
+          "category": "New features",
+          "repo": "takuizum/flexpydcm",
+          "model": "gemini-4-neon",
+          "input_tokens": 77683,
+          "generated_tokens": 1787,
+          "total_tokens": 79470,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false
+        },
+        {
+          "id": "python-attrs__attrs-1675",
+          "category": "New features",
+          "repo": "python-attrs/attrs",
+          "model": "gpt-6.2-sol",
+          "input_tokens": 97675,
+          "generated_tokens": 2424,
+          "total_tokens": 100099,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false
+        },
+        {
+          "id": "python-attrs__attrs-1675",
+          "category": "New features",
+          "repo": "python-attrs/attrs",
+          "model": "claude-fable-5-2",
+          "input_tokens": 56141,
+          "generated_tokens": 4093,
+          "total_tokens": 60234,
+          "accepted": true,
+          "outcome": "accepted",
+          "output_cap_finish": false
+        },
+        {
+          "id": "python-attrs__attrs-1675",
+          "category": "New features",
+          "repo": "python-attrs/attrs",
+          "model": "gemini-4-neon",
+          "input_tokens": 138759,
+          "generated_tokens": 3710,
+          "total_tokens": 142469,
+          "accepted": false,
+          "outcome": "no_submission",
+          "output_cap_finish": false
+        }
+      ]
+    }
+  },
+  "tool_interface_resource_ledger": {
+    "calls_with_usage": 750,
+    "input_tokens": 3471271,
+    "generated_tokens": 116943
+  }
+}

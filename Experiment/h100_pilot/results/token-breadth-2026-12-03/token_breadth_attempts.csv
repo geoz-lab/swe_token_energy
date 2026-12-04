@@ -1,0 +1,505 @@
+model,benchmark,issue,returned_model,grade,policy_status,calls,input_tokens,generated_tokens,total_tokens,reason,native_usage_sha256
+claude-opus-4-8,HumanEvalFix,Python/0,claude-opus-4-8,accepted,Submitted,5,13625,431,14056,,5c8a67d3d90cb29b13c5b9f16405ee36ac883172b1ae1171865969e6b5d78e2c
+claude-opus-4-8,HumanEvalFix,Python/1,claude-opus-4-8,accepted,Submitted,4,10250,359,10609,,1fcc6d2881ac3450070b28da09ee263f2f9aba02a78bf9478cce6c398e40ac4a
+claude-opus-4-8,HumanEvalFix,Python/100,claude-opus-4-8,accepted,Submitted,4,10171,337,10508,,e2a7367b4c7f45f571ed868c28a1a5c7638957e0db84d92835bec08611584641
+claude-opus-4-8,HumanEvalFix,Python/108,claude-opus-4-8,accepted,Submitted,4,10338,515,10853,,b1e1623d612a60eca5829f9a9a9ee07cbe0dabd3fac479cf5be91feabb634f0b
+claude-opus-4-8,HumanEvalFix,Python/115,claude-opus-4-8,accepted,Submitted,4,10877,420,11297,,3c066454c3840bd2fb2afe603b72e49de45c76b587aa399212b88a7fa5dd4895
+claude-opus-4-8,HumanEvalFix,Python/12,claude-opus-4-8,accepted,Submitted,4,10284,338,10622,,08705b8828ec3428c6e75d474c33cbca6ded2ef4badca7cd7401a4ab43a0c1c1
+claude-opus-4-8,HumanEvalFix,Python/120,claude-opus-4-8,accepted,Submitted,8,25050,1487,26537,,b6ce19d0bce4b5e30e050bf4b4928834f7b1756329308038f01aa7473e439e1a
+claude-opus-4-8,HumanEvalFix,Python/128,claude-opus-4-8,accepted,Submitted,5,13695,486,14181,,a9c87abff9c27856f4646913e7dd1933d5dd59ac23c2bb43319d766a8698f41a
+claude-opus-4-8,HumanEvalFix,Python/137,claude-opus-4-8,accepted,Submitted,4,10960,382,11342,,6d9e6027fd2a96bb57f80e0379fded4736c56891c05979e314a5c3855e26268e
+claude-opus-4-8,HumanEvalFix,Python/148,claude-opus-4-8,accepted,Submitted,3,8052,263,8315,,3e299c7053d2acdd6c4ec4bc2310aa665861dd8449ac8338a8c5aa45b905439c
+claude-opus-4-8,HumanEvalFix,Python/160,,,,,,,,[Errno 2] No such file or directory: '/private/tmp/token-breadth.ONU0KD/run/function/claude-opus-4-8-humaneval-160/summary.json',
+claude-opus-4-8,HumanEvalFix,Python/2,claude-opus-4-8,accepted,Submitted,4,9833,290,10123,,f954d5abb490a0c8d3115783339dfbbb00e2e0ab30d970d72981c60e9f8b8c36
+claude-opus-4-8,HumanEvalFix,Python/20,claude-opus-4-8,accepted,Submitted,4,10672,376,11048,,9696ab2260e4310808efc7479f31785e934454668b994b0c513ec7a39cfe31ba
+claude-opus-4-8,HumanEvalFix,Python/3,claude-opus-4-8,accepted,Submitted,3,7196,260,7456,,6d8810fcb18e5bf5e095a9ec20d5c6a10a7329542267eabc275f6126232ea690
+claude-opus-4-8,HumanEvalFix,Python/31,claude-opus-4-8,accepted,Submitted,16,60188,3401,63589,,5d70e2cb3b6869d7ce4dcd76fe4da19e223a17ed277114b24a6f8e4b1ee948fb
+claude-opus-4-8,HumanEvalFix,Python/4,claude-opus-4-8,accepted,Submitted,4,10343,320,10663,,5c6eb78d3b47486d51c744513aa48dea021ad92c6a82c43958f9e27b4d29d223
+claude-opus-4-8,HumanEvalFix,Python/45,claude-opus-4-8,accepted,Submitted,4,9540,332,9872,,6a06b8dcec11ce607aa6370a1b113609977ca3c5504042ba6720b0d78069bd06
+claude-opus-4-8,HumanEvalFix,Python/52,claude-opus-4-8,accepted,Submitted,8,24039,1095,25134,,bd17313feea17c01342ef696dd4ce676a80f01ca79cd93c2758c7273d7a56dfb
+claude-opus-4-8,HumanEvalFix,Python/60,claude-opus-4-8,accepted,Submitted,4,9711,338,10049,,0e77b5b66afc03b2094e6ccb8e113fe7ef583df586bac96e7fdedaed2f831847
+claude-opus-4-8,HumanEvalFix,Python/67,claude-opus-4-8,accepted,Submitted,4,10999,296,11295,,cb1f5a79437af9d823fbee229850aba7273401813dec504898d5c71cd6017542
+claude-opus-4-8,HumanEvalFix,Python/73,claude-opus-4-8,accepted,Submitted,5,13606,443,14049,,b5733f2fca1cca203e0352fffc9d017a6a18e694084590b9a577f91f22809b43
+claude-opus-4-8,HumanEvalFix,Python/79,claude-opus-4-8,accepted,Submitted,4,10231,263,10494,,ef1f516b7c981ca098c7c19d5d6c98970a0fff9b5c480eb438b7de71faae4661
+claude-opus-4-8,HumanEvalFix,Python/85,claude-opus-4-8,accepted,Submitted,4,9787,332,10119,,c4ed114cba08ffe1d134f455eb38307d8080a6e511cc89148a56009b2139330f
+claude-opus-4-8,HumanEvalFix,Python/93,claude-opus-4-8,accepted,Submitted,14,53047,2787,55834,,d977c25570208fe5062f8cc9b2f3d96c249a4ca7fdb144e91f1f97c2ebd75102
+claude-opus-4-8,SWE-bench Verified,astropy__astropy-13033,claude-opus-4-8,rejected,Submitted,17,113652,10367,124019,,b0ef4c834a16593ca847880b4adc5131ba6428004adb3e0eb71d8a4c9a174535
+claude-opus-4-8,SWE-bench Verified,astropy__astropy-14539,claude-opus-4-8,accepted,Submitted,7,35262,1002,36264,,2dcc21e4db9693acead878ee228a8b25e0caa265cd518c75720928abaf46a318
+claude-opus-4-8,SWE-bench Verified,matplotlib__matplotlib-20859,claude-opus-4-8,accepted,Submitted,13,53906,1067,54973,,a33756d34ebc231e10895ed4eef3b790aa9a56efbd241577c4bb5920e884eb85
+claude-opus-4-8,SWE-bench Verified,pylint-dev__pylint-4604,,,,,,,,Independent grade missing for claude-opus-4-8-pylint-dev__pylint-4604,
+claude-opus-4-8,SWE-bench Verified,pylint-dev__pylint-8898,claude-opus-4-8,rejected,Submitted,13,91932,4119,96051,,9afdb8d107fb39578dae2c4923f5e0f484b9f7805c3595d7200b838880a79eca
+claude-opus-4-8,SWE-bench Verified,pytest-dev__pytest-7521,claude-opus-4-8,accepted,Submitted,8,38282,862,39144,,94e90f781f9f5c282b91a48a107774e675dbaf14bd3c666b9fcd1d2efe0b17d7
+claude-opus-4-8,SWE-bench Verified,pytest-dev__pytest-7571,claude-opus-4-8,accepted,Submitted,8,33561,2844,36405,,9389d666004e008fa470c3edd8ba7b747c73e86f1f2c9de34e76560390869a60
+claude-opus-4-8,SWE-bench Verified,scikit-learn__scikit-learn-10844,claude-opus-4-8,accepted,Submitted,4,13389,333,13722,,d23c92f72f96277c244ce4cdfc7053f9a1082d9abed8966645ef02ddcc6a9df7
+claude-opus-4-8,SWE-bench Verified,scikit-learn__scikit-learn-25747,,,,,,,,Independent grade missing for claude-opus-4-8-scikit-learn__scikit-learn-25747,
+claude-opus-4-8,SWE-bench Verified,sphinx-doc__sphinx-8548,claude-opus-4-8,no_patch,LimitsExceeded,33,242002,12300,254302,,0bb7dafafcf2e85f214dced903e0d6d63fcc7034f4432e91675c169d2451eb5b
+claude-opus-4-8,SWE-bench Verified,sympy__sympy-13798,claude-opus-4-8,accepted,Submitted,9,38036,1506,39542,,54137b429e8db6d6179a3fc004319e7ffb02e2400dd1032ba79b8f34d3e73d0a
+claude-opus-4-8,SWE-bench Verified,sympy__sympy-21379,claude-opus-4-8,no_patch,LimitsExceeded,32,240408,9493,249901,,6fbbd55db97baa5303b6c150835b34af513ee3a9933e1f67061633da6812aa54
+claude-opus-5-5,HumanEvalFix,Python/0,claude-opus-5-5,accepted,Submitted,3,7396,316,7712,,625cbaec192a4cd80c049aefbd6f1b1321c69ecff77446d37b9088714ea6f3ef
+claude-opus-5-5,HumanEvalFix,Python/1,claude-opus-5-5,accepted,Submitted,3,7445,424,7869,,df5633d1b195f781b20702757cd7aef15c4fb40e233a4417782d2af5c7f30c53
+claude-opus-5-5,HumanEvalFix,Python/100,claude-opus-5-5,accepted,Submitted,3,7250,500,7750,,86b41a023db94588f93a1edd7e75fdeb4a2f384c88c9682f9883917f5cd79f4c
+claude-opus-5-5,HumanEvalFix,Python/108,claude-opus-5-5,accepted,Submitted,3,7503,520,8023,,07fd0f9dd7eeb0ad42959357a3c693a10533ae206ec35fc0fb8baae497ef12b9
+claude-opus-5-5,HumanEvalFix,Python/115,claude-opus-5-5,accepted,Submitted,3,7877,484,8361,,30841b25ea136a105af36f63d604e002c14bfb3bb42e88114f425ad33367e81e
+claude-opus-5-5,HumanEvalFix,Python/12,claude-opus-5-5,accepted,Submitted,3,7271,304,7575,,cb9ed1701f3b6b56c3f673b3e074e4a976b56d5867cbd31c5c2b08bf74a04afe
+claude-opus-5-5,HumanEvalFix,Python/120,claude-opus-5-5,accepted,Submitted,7,24745,2453,27198,,98a71d9f4dedaba2836becb2492777d9bfc7b7c41a2ebb83e6ce4b37dae77105
+claude-opus-5-5,HumanEvalFix,Python/128,claude-opus-5-5,accepted,Submitted,3,7482,397,7879,,3e09d84ef7913b0b4f139618568b2eb8d7fa0b3ad1935646fb7349cb5afd5d27
+claude-opus-5-5,HumanEvalFix,Python/137,claude-opus-5-5,accepted,Submitted,3,7660,421,8081,,4bd1e27cd3866745a5dcfee1327dae0eca356b96f895e42763db9afd3feb3b59
+claude-opus-5-5,HumanEvalFix,Python/148,claude-opus-5-5,accepted,Submitted,3,8120,493,8613,,8d84d7c9d03401b66c1f81915b554799469ab90c7f8b579a06059e7f21009bea
+claude-opus-5-5,HumanEvalFix,Python/160,,,,,,,,[Errno 2] No such file or directory: '/private/tmp/token-breadth.ONU0KD/run/function/claude-opus-5-5-humaneval-160/summary.json',
+claude-opus-5-5,HumanEvalFix,Python/2,claude-opus-5-5,accepted,Submitted,3,7083,320,7403,,a4bcf9699df1a19d12886c8b26af9a1ac3cdabafa29e724777a29bf46bac6eca
+claude-opus-5-5,HumanEvalFix,Python/20,claude-opus-5-5,accepted,Submitted,3,7757,436,8193,,9308711476914ebacd6d0b15e198f7687dee1307430c68a1efd371225c175f54
+claude-opus-5-5,HumanEvalFix,Python/3,claude-opus-5-5,accepted,Submitted,3,7208,311,7519,,9060125e6537b867e3d745fd63c2b41126aa5bbf5002d538605c9fcc713c1cc1
+claude-opus-5-5,HumanEvalFix,Python/31,claude-opus-5-5,accepted,Submitted,4,10080,451,10531,,8b0bb6601d945b2908c1aae47268ebe60ccd545dbf7497406af50767a2067245
+claude-opus-5-5,HumanEvalFix,Python/4,claude-opus-5-5,accepted,Submitted,3,7319,309,7628,,8fc29eee10fc158264ac65ed378864aac0ffb993a0399aca48682bdbf3c1dacd
+claude-opus-5-5,HumanEvalFix,Python/45,claude-opus-5-5,accepted,Submitted,3,6947,286,7233,,96bbfa1004317636f0b51d11cc4d6d1f314bd75b890d024158bb256a75a32cdd
+claude-opus-5-5,HumanEvalFix,Python/52,claude-opus-5-5,accepted,Submitted,21,119817,8097,127914,,6247d68c759806014d0a0edb52a0e48fc559f33e5160d88c75e8e98760da57c9
+claude-opus-5-5,HumanEvalFix,Python/60,claude-opus-5-5,accepted,Submitted,3,7124,284,7408,,4ddd7f1966daeba442d1440521f0dd44c9d13f9b590e06897ffa043207d1f2dd
+claude-opus-5-5,HumanEvalFix,Python/67,claude-opus-5-5,accepted,Submitted,3,7628,362,7990,,e4773fe17032ebb490d91a383570d965735b64c5878760ee46da71ca7cd1774f
+claude-opus-5-5,HumanEvalFix,Python/73,claude-opus-5-5,accepted,Submitted,3,7428,452,7880,,7cb72734c9dd1258c61bb313d2997f78d96e258d1b2447847945d07643cffd26
+claude-opus-5-5,HumanEvalFix,Python/79,claude-opus-5-5,accepted,Submitted,3,7330,339,7669,,421c0c8983f094ca2295a2c00bc2f3896f8a8c1d05281b7fc29e88ea52eafb28
+claude-opus-5-5,HumanEvalFix,Python/85,claude-opus-5-5,accepted,Submitted,3,7130,393,7523,,06c19e98455fceb61420188f687de40a4f641fca8a3199e43434c15558736eeb
+claude-opus-5-5,HumanEvalFix,Python/93,claude-opus-5-5,accepted,Submitted,3,7479,483,7962,,f972a72264d1b6b39c64ae3dfe2cd8548c27193e6474a0ccb19e46b19d80bbfd
+claude-opus-5-5,SWE-bench Verified,astropy__astropy-13033,claude-opus-5-5,accepted,Submitted,7,37088,2194,39282,,9c8e8c3603abff9662dfc953fe02a25f2a146e5d3ba4af2bd5f84e5f3e78f782
+claude-opus-5-5,SWE-bench Verified,astropy__astropy-14539,claude-opus-5-5,accepted,Submitted,6,21638,1372,23010,,5fc37db44b8f3c00f484719ecfa43f58abcb7a9f1e05a2974e8523d85e877ab2
+claude-opus-5-5,SWE-bench Verified,matplotlib__matplotlib-20859,claude-opus-5-5,accepted,Submitted,6,26059,1484,27543,,52c0355c0199e184e63e07159e04b7cb49514c77a372a40193f19aeb7908a26e
+claude-opus-5-5,SWE-bench Verified,pylint-dev__pylint-4604,,,,,,,,Independent grade missing for claude-opus-5-5-pylint-dev__pylint-4604,
+claude-opus-5-5,SWE-bench Verified,pylint-dev__pylint-8898,claude-opus-5-5,accepted,Submitted,11,82095,4342,86437,,6f80f85a3155e3a8d7de55231edafb07e6882f80eda8f446c751f036712a25d3
+claude-opus-5-5,SWE-bench Verified,pytest-dev__pytest-7521,claude-opus-5-5,accepted,Submitted,5,21668,814,22482,,bbb9e5041c384870ef1a6d7d93170a6df542d7b60305e3eaca97d07a93eaa2c7
+claude-opus-5-5,SWE-bench Verified,pytest-dev__pytest-7571,claude-opus-5-5,accepted,Submitted,7,30878,1417,32295,,cbd8c19243a06956074558f44a45cb39c065565b54cbe5b851890fc43462055e
+claude-opus-5-5,SWE-bench Verified,scikit-learn__scikit-learn-10844,claude-opus-5-5,accepted,Submitted,5,20206,1456,21662,,fc168181095e789d7a6c64ef9a67d4e5e0e1f02e5a53f816f90257a75364fc08
+claude-opus-5-5,SWE-bench Verified,scikit-learn__scikit-learn-25747,,,,,,,,Independent grade missing for claude-opus-5-5-scikit-learn__scikit-learn-25747,
+claude-opus-5-5,SWE-bench Verified,sphinx-doc__sphinx-8548,claude-opus-5-5,no_patch,RepeatedFormatError,15,104151,5722,109873,,19abd32da569033fa6f6504f261628533ee63d0eb32bf791bc18fe267bef823d
+claude-opus-5-5,SWE-bench Verified,sympy__sympy-13798,claude-opus-5-5,accepted,Submitted,11,64764,4150,68914,,f76865eead5f344a4d021e45171aab48150f703841bec230ab6261e89bf33080
+claude-opus-5-5,SWE-bench Verified,sympy__sympy-21379,claude-opus-5-5,accepted,Submitted,6,24370,1265,25635,,cab99c8e9e0ec9140775d704a4cadb872672dd2dbdf704bb856108813dfe6290
+claude-sonnet-5-5,HumanEvalFix,Python/0,claude-sonnet-5-5,accepted,Submitted,3,7371,302,7673,,cc41d8389f9c747c32d44685bb198d620faf6130f38c3b1b4abfa9c944235753
+claude-sonnet-5-5,HumanEvalFix,Python/1,claude-sonnet-5-5,accepted,Submitted,3,7471,272,7743,,763bafcaf42edffdc7881785afc62172166e3f21217c4f3bdce3944487a6d63e
+claude-sonnet-5-5,HumanEvalFix,Python/100,claude-sonnet-5-5,accepted,Submitted,4,9957,412,10369,,aefe28a8ba933198faf06315324c5ec144f73944c20e1d94e4eb284c1da7cf3f
+claude-sonnet-5-5,HumanEvalFix,Python/108,claude-sonnet-5-5,accepted,Submitted,3,7521,340,7861,,46109ea794d85ef41c53d62b4cc44db905d7b2b28bf67c4e4a3fa23c7448e064
+claude-sonnet-5-5,HumanEvalFix,Python/115,claude-sonnet-5-5,accepted,Submitted,4,11196,580,11776,,b9b43ee082e4d2a6037754960b05f6aba00b6f1534def3760cf1435360dd192d
+claude-sonnet-5-5,HumanEvalFix,Python/12,claude-sonnet-5-5,accepted,Submitted,3,7235,257,7492,,4f0a8536569d98b583c72da04303a3ee1f1bb6b6491fb56e499a657e7b44ee17
+claude-sonnet-5-5,HumanEvalFix,Python/120,claude-sonnet-5-5,no_patch,RepeatedFormatError,8,26716,3494,30210,,1da0b5e9d48b285a5e1ee709f1375a76c7790a15409c881ce9d78019a19973f7
+claude-sonnet-5-5,HumanEvalFix,Python/128,claude-sonnet-5-5,accepted,Submitted,3,7453,341,7794,,d05d2277fc21ffa091c8cd408e76b0891913d95e8a63d857f79e9b2859847690
+claude-sonnet-5-5,HumanEvalFix,Python/137,claude-sonnet-5-5,accepted,Submitted,3,7650,337,7987,,81faba0fb5785b1b25bfcdc8fed76a65298afebb849be2ab96f00300b314d050
+claude-sonnet-5-5,HumanEvalFix,Python/148,claude-sonnet-5-5,accepted,Submitted,3,8188,357,8545,,e52a8de4ee9c68b2743c081a6eac9d711233cbb9fe68170bda13d1e31f5e0301
+claude-sonnet-5-5,HumanEvalFix,Python/160,,,,,,,,[Errno 2] No such file or directory: '/private/tmp/token-breadth.ONU0KD/run/function/claude-sonnet-5-5-humaneval-160/summary.json',
+claude-sonnet-5-5,HumanEvalFix,Python/2,claude-sonnet-5-5,accepted,Submitted,3,7092,278,7370,,8dcb7b4467305e3fefbc59f4bf06b57c4b694ea81e3272328742461a4a5d9906
+claude-sonnet-5-5,HumanEvalFix,Python/20,claude-sonnet-5-5,accepted,Submitted,3,7767,341,8108,,e57f488927ea0bec66b55c5ba3e434a7528a9c90bb32c72145ef53b07abd8f3b
+claude-sonnet-5-5,HumanEvalFix,Python/3,claude-sonnet-5-5,accepted,Submitted,3,7237,293,7530,,e965217af1ce56d05c1ceaea10f99b321d41943551f79c2ad55e1538b765316a
+claude-sonnet-5-5,HumanEvalFix,Python/31,claude-sonnet-5-5,no_patch,LimitsExceeded,37,243913,12048,255961,,3d02a66b3c970afe0fab3a2b8a471aabe2ac46532870537b001218fd479fb681
+claude-sonnet-5-5,HumanEvalFix,Python/4,claude-sonnet-5-5,accepted,Submitted,3,7332,315,7647,,5a5558485a52840a240936e2bfe5fadffcfe49af1b5030fd6b5ff0421a907dc5
+claude-sonnet-5-5,HumanEvalFix,Python/45,claude-sonnet-5-5,accepted,Submitted,3,6956,289,7245,,2cabf4a91ebf69724686ba1bc6632247eb7a41b70c28bad41de5f622bea83168
+claude-sonnet-5-5,HumanEvalFix,Python/52,claude-sonnet-5-5,accepted,Submitted,3,7224,313,7537,,ce923efd634d0e146d65ea730c5fd553ec7eb2ab303366488331c3bb542a17f8
+claude-sonnet-5-5,HumanEvalFix,Python/60,claude-sonnet-5-5,accepted,Submitted,3,7089,260,7349,,3c0b4a46d3cb043b858f0e82c9a62dc65afdb17793a3ad0ce487014d4d2827f9
+claude-sonnet-5-5,HumanEvalFix,Python/67,claude-sonnet-5-5,accepted,Submitted,3,7609,317,7926,,1223bdd2227e92f037351d06e6496f0cd095d7bc1f7f7a43a7a2edbad3fc4c7f
+claude-sonnet-5-5,HumanEvalFix,Python/73,claude-sonnet-5-5,accepted,Submitted,4,9917,732,10649,,163e12b84b7579796b65e9f8ae93f5a8b8f2ecebdeb7e3b345ec7b95f36e308c
+claude-sonnet-5-5,HumanEvalFix,Python/79,claude-sonnet-5-5,accepted,Submitted,3,7246,237,7483,,28528a34bdde595da3ca23fd2b8dbc847d59d25602a7cc9b6cf33afa2ed8a410
+claude-sonnet-5-5,HumanEvalFix,Python/85,claude-sonnet-5-5,accepted,Submitted,3,7189,386,7575,,099b22eabbb7ad4e447f9737c5ae682dcf157a8a5fb6695d5e8abcc48a69a509
+claude-sonnet-5-5,HumanEvalFix,Python/93,claude-sonnet-5-5,no_patch,LimitsExceeded,36,241353,14221,255574,,50029a95394fb82a1fa0c8cca68c5c5f13e17a86a905584b5a154b3e6f34b25b
+claude-sonnet-5-5,SWE-bench Verified,astropy__astropy-13033,claude-sonnet-5-5,rejected,Submitted,7,38789,2218,41007,,5d1cd8570e63480b707a1e842cff48c6cf775944e97191c1c1e606e19882d36b
+claude-sonnet-5-5,SWE-bench Verified,astropy__astropy-14539,claude-sonnet-5-5,accepted,Submitted,6,26623,1034,27657,,0830e2a5770d0e64b835653383852e58f5d6efceab6d647f17aca08e87eb8017
+claude-sonnet-5-5,SWE-bench Verified,matplotlib__matplotlib-20859,claude-sonnet-5-5,accepted,Submitted,6,22620,914,23534,,4cc7cac1d7fdf27018a980e438f5f2e8919fc70df4c608df9725b90c23ece6bf
+claude-sonnet-5-5,SWE-bench Verified,pylint-dev__pylint-4604,,,,,,,,Independent grade missing for claude-sonnet-5-5-pylint-dev__pylint-4604,
+claude-sonnet-5-5,SWE-bench Verified,pylint-dev__pylint-8898,claude-sonnet-5-5,rejected,Submitted,13,93444,7823,101267,,f7cc2e2365eeda1a590cd770123b9cee05f1c6ad80ac0c3cf17e440a07c290bd
+claude-sonnet-5-5,SWE-bench Verified,pytest-dev__pytest-7521,claude-sonnet-5-5,accepted,Submitted,6,26054,778,26832,,f43257349292bab0f9046e344983f875c38969b2d891a9cb04eda5e81351fcd9
+claude-sonnet-5-5,SWE-bench Verified,pytest-dev__pytest-7571,claude-sonnet-5-5,accepted,Submitted,6,29160,1927,31087,,a59aaec3eed77c03a06a5f2a282dd69bbd001f9dd5aea4a4aca0281cc2a5bb4b
+claude-sonnet-5-5,SWE-bench Verified,scikit-learn__scikit-learn-10844,claude-sonnet-5-5,accepted,Submitted,5,18988,730,19718,,72f84ae0791989a7b3c8b26e51cf36dfb923a4eb4aee1e68eab66686d60a7f78
+claude-sonnet-5-5,SWE-bench Verified,scikit-learn__scikit-learn-25747,claude-sonnet-5-5,no_patch,RepeatedFormatError,6,33092,3689,36781,,60a17d7b59a961be2271befcd4f519391ab7d965ec01b5c8fdb8fcaa0aa4140c
+claude-sonnet-5-5,SWE-bench Verified,sphinx-doc__sphinx-8548,claude-sonnet-5-5,no_patch,LimitsExceeded,33,244990,14302,259292,,0fb5842e8a8ee71730481389177081cee4a181ee1d0e735693fef2837fb3931f
+claude-sonnet-5-5,SWE-bench Verified,sympy__sympy-13798,claude-sonnet-5-5,rejected,Submitted,6,23045,1048,24093,,5f2d5865768cc01f1b325f58d4e1294166e88be40e22c3a9d4e79364d628f7e8
+claude-sonnet-5-5,SWE-bench Verified,sympy__sympy-21379,claude-sonnet-5-5,accepted,Submitted,12,58723,6489,65212,,c5eb9c96a6cd2b31ad7fb8cf3a70f47e15c4289034067dbc60b642fc768bdfc5
+gemini-3.1-pro-preview,HumanEvalFix,Python/0,,,,,,,,[Errno 2] No such file or directory: '/private/tmp/token-breadth.ONU0KD/run/function/gemini-3.1-pro-preview-humaneval-0/summary.json',
+gemini-3.1-pro-preview,HumanEvalFix,Python/1,,,,,,,,[Errno 2] No such file or directory: '/private/tmp/token-breadth.ONU0KD/run/function/gemini-3.1-pro-preview-humaneval-1/summary.json',
+gemini-3.1-pro-preview,HumanEvalFix,Python/100,gemini-3.1-pro-preview,accepted,Submitted,7,16179,1813,17992,,850e56f2d12a4bad347e77849ed9fca9668590aa2b69345454dace350b9e9e1d
+gemini-3.1-pro-preview,HumanEvalFix,Python/108,gemini-3.1-pro-preview,accepted,Submitted,4,7522,1747,9269,,618d0ecedfdebf59d039da56674882e56a52651d71406ff4e99b4f62c863b293
+gemini-3.1-pro-preview,HumanEvalFix,Python/115,gemini-3.1-pro-preview,accepted,Submitted,5,10778,1615,12393,,e08359aefdec7d568d98142aaf030eb95fbab11a04b3f0e1884cefbc73c1f26e
+gemini-3.1-pro-preview,HumanEvalFix,Python/12,gemini-3.1-pro-preview,accepted,Submitted,5,8949,1181,10130,,c46a0a84fc8cbff8ae01df880d509b89e7da33f03c547f92502a74332e67529f
+gemini-3.1-pro-preview,HumanEvalFix,Python/120,gemini-3.1-pro-preview,accepted,Submitted,15,45270,3135,48405,,ef9336fc08817c4c546b6c29c5ac15d8c760dac787b08f785aaad3a416c7453d
+gemini-3.1-pro-preview,HumanEvalFix,Python/128,gemini-3.1-pro-preview,accepted,Submitted,6,12665,1919,14584,,4e0fdbe6751b31c72dcd7936cd8f3094124a1c81e065062f2e1c18192bb6a37e
+gemini-3.1-pro-preview,HumanEvalFix,Python/137,,,,,,,,[Errno 2] No such file or directory: '/private/tmp/token-breadth.ONU0KD/run/function/gemini-3.1-pro-preview-humaneval-137/summary.json',
+gemini-3.1-pro-preview,HumanEvalFix,Python/148,gemini-3.1-pro-preview,accepted,Submitted,7,16015,1622,17637,,42bf2852b3cd4f9112f5f6fa80734c636eaa9f95e1ff9d96c1013485c0830f17
+gemini-3.1-pro-preview,HumanEvalFix,Python/160,,,,,,,,[Errno 2] No such file or directory: '/private/tmp/token-breadth.ONU0KD/run/function/gemini-3.1-pro-preview-humaneval-160/summary.json',
+gemini-3.1-pro-preview,HumanEvalFix,Python/2,,,,,,,,[Errno 2] No such file or directory: '/private/tmp/token-breadth.ONU0KD/run/function/gemini-3.1-pro-preview-humaneval-2/summary.json',
+gemini-3.1-pro-preview,HumanEvalFix,Python/20,,,,,,,,[Errno 2] No such file or directory: '/private/tmp/token-breadth.ONU0KD/run/function/gemini-3.1-pro-preview-humaneval-20/summary.json',
+gemini-3.1-pro-preview,HumanEvalFix,Python/3,,,,,,,,[Errno 2] No such file or directory: '/private/tmp/token-breadth.ONU0KD/run/function/gemini-3.1-pro-preview-humaneval-3/summary.json',
+gemini-3.1-pro-preview,HumanEvalFix,Python/31,gemini-3.1-pro-preview,accepted,Submitted,7,18581,2062,20643,,b36467d4b1b86a6a3099016da34944f4eb033d1eb9aa15c839db20865b39fc46
+gemini-3.1-pro-preview,HumanEvalFix,Python/4,gemini-3.1-pro-preview,accepted,Submitted,5,8937,589,9526,,cfaf0d6bae0795f452c1e22e8ac39f2a9d3d67e3d726915e50a357bff6a901d9
+gemini-3.1-pro-preview,HumanEvalFix,Python/45,gemini-3.1-pro-preview,accepted,Submitted,6,10561,686,11247,,fceb9eeb33b1c208c2ff50238f8d2adec6af82bd02d926e54b4476e879391a26
+gemini-3.1-pro-preview,HumanEvalFix,Python/52,,,,,,,,[Errno 2] No such file or directory: '/private/tmp/token-breadth.ONU0KD/run/function/gemini-3.1-pro-preview-humaneval-52/summary.json',
+gemini-3.1-pro-preview,HumanEvalFix,Python/60,gemini-3.1-pro-preview,accepted,Submitted,5,9251,812,10063,,8f58489d7e312312919cd4635717249445b47402598fb18393a8e7c7875b987b
+gemini-3.1-pro-preview,HumanEvalFix,Python/67,gemini-3.1-pro-preview,accepted,Submitted,6,12936,992,13928,,af38cf9ca8fffa0d8d01fe6e7a53010007b03765a52f59f878a0cb8efd89575f
+gemini-3.1-pro-preview,HumanEvalFix,Python/73,gemini-3.1-pro-preview,accepted,Submitted,8,19686,2691,22377,,10005b4cfa5978a324b396e983f5bc47a7f67b2489da1e9a01e9dbefdf455696
+gemini-3.1-pro-preview,HumanEvalFix,Python/79,gemini-3.1-pro-preview,accepted,Submitted,8,15511,787,16298,,11dd14d5fe3c35105c7f2f0fd2e4aebd8ae38fcb4e1e9a115d8396ca316c0920
+gemini-3.1-pro-preview,HumanEvalFix,Python/85,gemini-3.1-pro-preview,accepted,Submitted,11,24786,2607,27393,,ac94a737f6809a749fcf5291cb9840b2fcd0e6e25a946445e34a537ea4c009fe
+gemini-3.1-pro-preview,HumanEvalFix,Python/93,gemini-3.1-pro-preview,accepted,Submitted,11,27511,4731,32242,,6feac41e87888a54221bf24e899d246a86e967ed37fe869b6e275ae6fca818f9
+gemini-3.1-pro-preview,SWE-bench Verified,astropy__astropy-13033,gemini-3.1-pro-preview,accepted,Submitted,11,48969,7067,56036,,e4bcb47efb54c07b942602684805dc1fd7bdd60ac2a1a7d18bf709d1d0070db7
+gemini-3.1-pro-preview,SWE-bench Verified,astropy__astropy-14539,gemini-3.1-pro-preview,accepted,Submitted,18,95057,4580,99637,,003557d22214fd711d92c4adf5f8b68499712e228d99917e4d5c0f719ef91d29
+gemini-3.1-pro-preview,SWE-bench Verified,matplotlib__matplotlib-20859,gemini-3.1-pro-preview,accepted,Submitted,14,53773,2270,56043,,ccab5ed34c10e68251d1882eef8a7a50d30b2dde86c50a6596c566d37b09ec6c
+gemini-3.1-pro-preview,SWE-bench Verified,pylint-dev__pylint-4604,gemini-3.1-pro-preview,no_patch,LimitsExceeded,40,195504,16481,211985,,98ffecba9fd7a2a9bfa7b45a38d94ee8507f5cf5cad249d04385c16ac0bd2bf6
+gemini-3.1-pro-preview,SWE-bench Verified,pylint-dev__pylint-8898,gemini-3.1-pro-preview,no_patch,LimitsExceeded,40,235989,11872,247861,,9571c085162694de5f37b3043a2eeb94a9bb7d0742fe17fa49c67a55fe160ea9
+gemini-3.1-pro-preview,SWE-bench Verified,pytest-dev__pytest-7521,gemini-3.1-pro-preview,accepted,Submitted,17,90738,2207,92945,,54648bc901297a7ca4ff6b9ae21e10ceec6811c0efb6c12956693a18075d749d
+gemini-3.1-pro-preview,SWE-bench Verified,pytest-dev__pytest-7571,gemini-3.1-pro-preview,no_patch,LimitsExceeded,40,228209,6953,235162,,c6b88fa120a5c395383e64e284dd0bf438727baac922a22e4cfe1b6a4bb02ac7
+gemini-3.1-pro-preview,SWE-bench Verified,scikit-learn__scikit-learn-10844,gemini-3.1-pro-preview,accepted,Submitted,6,20514,2173,22687,,8a19308c0edbef536f1a5400932f90982b2c6b605bcc82b81cd582c8a16b2652
+gemini-3.1-pro-preview,SWE-bench Verified,scikit-learn__scikit-learn-25747,gemini-3.1-pro-preview,rejected,Submitted,13,84482,4557,89039,,080574ffcf6cd8ace5fcc97563175d0e22ea920000252c5b2b3bebca0ec536e3
+gemini-3.1-pro-preview,SWE-bench Verified,sphinx-doc__sphinx-8548,gemini-3.1-pro-preview,no_patch,LimitsExceeded,40,232163,7843,240006,,d6472cea1f411561fde56bad908c85db3e974bd038a1ba47b7672c2d28d18039
+gemini-3.1-pro-preview,SWE-bench Verified,sympy__sympy-13798,gemini-3.1-pro-preview,rejected,Submitted,12,47780,2307,50087,,c0d4beda36f3e4a1eaa61397f2ace9e9905388581fbaa282386a7c478ae04ea2
+gemini-3.1-pro-preview,SWE-bench Verified,sympy__sympy-21379,,,,,,,,[Errno 2] No such file or directory: '/private/tmp/token-breadth.ONU0KD/run/repository/gemini-3.1-pro-preview-sympy__sympy-21379/summary.json',
+gemini-3.6-flash,HumanEvalFix,Python/0,gemini-3.6-flash,accepted,Submitted,21,84891,3923,88814,,a6078211c3639eab8dd03e1295a235b6c40782d8cb7c6e813038af296777ab99
+gemini-3.6-flash,HumanEvalFix,Python/1,gemini-3.6-flash,no_patch,LimitsExceeded,40,214250,8516,222766,,ff805c9888db3fd52976f8fe9460ad163a3bb81a6aba7667eb575e0e5bf5d420
+gemini-3.6-flash,HumanEvalFix,Python/100,gemini-3.6-flash,accepted,Submitted,28,139050,4429,143479,,f7c98b2613e67b810051a920bbdc993028e512cf3a12a76af9af196128eff38b
+gemini-3.6-flash,HumanEvalFix,Python/108,gemini-3.6-flash,accepted,Submitted,25,139816,6936,146752,,34a42a09085df06c71c44ecc446a597ab911da8436e944e708a34071b8de0b21
+gemini-3.6-flash,HumanEvalFix,Python/115,gemini-3.6-flash,accepted,Submitted,23,94965,8949,103914,,e8dfbe1867d94025e1d9883305241daeb27b8a059de515f975672398505d7263
+gemini-3.6-flash,HumanEvalFix,Python/12,gemini-3.6-flash,accepted,Submitted,24,106714,6241,112955,,ff9e684855baa7b74a0cc43e621fc58e08522e2f7cb4a5362e8c3c68ac64a36a
+gemini-3.6-flash,HumanEvalFix,Python/120,gemini-3.6-flash,accepted,Submitted,29,167334,7199,174533,,5992ed70af2d2a2d4ebbe04b248ccb959b771e15318bb91b60355fcddff38168
+gemini-3.6-flash,HumanEvalFix,Python/128,gemini-3.6-flash,no_patch,RepeatedFormatError,5,8059,0,8059,,53e16d6bcf12093bd7cca10e882f59fed7ba9710dcbe699fc0f642712b0f6e67
+gemini-3.6-flash,HumanEvalFix,Python/137,,,,,,,,[Errno 2] No such file or directory: '/private/tmp/token-breadth.ONU0KD/run/function/gemini-3.6-flash-humaneval-137/summary.json',
+gemini-3.6-flash,HumanEvalFix,Python/148,gemini-3.6-flash,accepted,Submitted,25,122590,6393,128983,,cf1872c567cf751b85c6ef5ba41283670a1792fa8cc685a0635488e9f00a92f0
+gemini-3.6-flash,HumanEvalFix,Python/160,,,,,,,,[Errno 2] No such file or directory: '/private/tmp/token-breadth.ONU0KD/run/function/gemini-3.6-flash-humaneval-160/summary.json',
+gemini-3.6-flash,HumanEvalFix,Python/2,gemini-3.6-flash,no_patch,RepeatedFormatError,3,4437,4068,8505,,5d183458871c637e1e6ff4e04524d59d6f5fe3ed4f65265863aeb00f4834ef77
+gemini-3.6-flash,HumanEvalFix,Python/20,gemini-3.6-flash,accepted,Submitted,19,80409,2786,83195,,5467d803b1b018f5c3db527d21d1aa998dff228ed9437204021635c77f4fee0b
+gemini-3.6-flash,HumanEvalFix,Python/3,gemini-3.6-flash,accepted,Submitted,18,56233,2583,58816,,433021b4ea95ca06b9ab1fb9b571dc2b3e280e71c0776ce46875c9a02a55fa74
+gemini-3.6-flash,HumanEvalFix,Python/31,,,,,,,,[Errno 2] No such file or directory: '/private/tmp/token-breadth.ONU0KD/run/function/gemini-3.6-flash-humaneval-31/summary.json',
+gemini-3.6-flash,HumanEvalFix,Python/4,gemini-3.6-flash,accepted,Submitted,21,71284,2898,74182,,94bf0c83f119663a8f94023b40bc0d104b83f6cf42fb0cd18eddfc848c2a229d
+gemini-3.6-flash,HumanEvalFix,Python/45,,,,,,,,[Errno 2] No such file or directory: '/private/tmp/token-breadth.ONU0KD/run/function/gemini-3.6-flash-humaneval-45/summary.json',
+gemini-3.6-flash,HumanEvalFix,Python/52,gemini-3.6-flash,accepted,Submitted,29,121804,4096,125900,,7f834ed3e8430d269199863d5501945a92d52f65dfc546b6bb8110f8e4d4ed1b
+gemini-3.6-flash,HumanEvalFix,Python/60,gemini-3.6-flash,accepted,Submitted,20,69365,2670,72035,,a66c51c5d40af2d1827508ef1e6f25b3be25c2eed389a61e20d7c26940de1e06
+gemini-3.6-flash,HumanEvalFix,Python/67,gemini-3.6-flash,accepted,Submitted,26,123450,5086,128536,,7f15b399f9dcec95922b7dd07f147b116522dcaf608da03f3a9c0c007ad5288c
+gemini-3.6-flash,HumanEvalFix,Python/73,gemini-3.6-flash,accepted,Submitted,22,94808,4587,99395,,5b89713b570cae6a077c7d59462ee2b4b6e3ee5c668fa9231f5802fb7e02dab0
+gemini-3.6-flash,HumanEvalFix,Python/79,gemini-3.6-flash,accepted,Submitted,23,67760,1784,69544,,4a9740b8fe76b343786dcda1721e86872ffc731425513f33fe6796ea09925cc4
+gemini-3.6-flash,HumanEvalFix,Python/85,,,,,,,,[Errno 2] No such file or directory: '/private/tmp/token-breadth.ONU0KD/run/function/gemini-3.6-flash-humaneval-85/summary.json',
+gemini-3.6-flash,HumanEvalFix,Python/93,gemini-3.6-flash,accepted,Submitted,33,179383,11583,190966,,a7115518fd681d31f7a6ce553b75058d99e1e2784fe061e68a8afb771524c3cc
+gemini-3.6-flash,SWE-bench Verified,astropy__astropy-13033,gemini-3.6-flash,no_patch,LimitsExceeded,40,196843,2346,199189,,1fb12839cfe5a727a601af198feed16a61f207f85b1b55bcd8c1b12958c4d2b0
+gemini-3.6-flash,SWE-bench Verified,astropy__astropy-14539,gemini-3.6-flash,no_patch,LimitsExceeded,38,245990,12865,258855,,2f96947d442f94b2a49e21df911bc83e77060aa24173d57d5d4e2dbfbbbf5a7c
+gemini-3.6-flash,SWE-bench Verified,matplotlib__matplotlib-20859,gemini-3.6-flash,no_patch,LimitsExceeded,40,234243,6247,240490,,369d2b9c11080b03b2228822515105d86004b37696f9e7308a90e8e58bfa136c
+gemini-3.6-flash,SWE-bench Verified,pylint-dev__pylint-4604,gemini-3.6-flash,no_patch,LimitsExceeded,40,148871,11449,160320,,3f745ac5c8333dfe361d6adcd2f009dca50bae1682d85d3bb330806e7e7294d3
+gemini-3.6-flash,SWE-bench Verified,pylint-dev__pylint-8898,gemini-3.6-flash,no_patch,LimitsExceeded,40,235470,1301,236771,,7aa196005e833fc7e10a68ac299b1d7e2f5020fa25b14fa8deab60d8da3e2629
+gemini-3.6-flash,SWE-bench Verified,pytest-dev__pytest-7521,gemini-3.6-flash,no_patch,LimitsExceeded,40,159301,6087,165388,,d0f8bf74e01736b6dfcdfb4a790fe4d68373b07d00d0c64809d7a8e621d2654a
+gemini-3.6-flash,SWE-bench Verified,pytest-dev__pytest-7571,gemini-3.6-flash,no_patch,LimitsExceeded,40,189471,7617,197088,,7e5f60c09b8ed547d7cc965fa4393266faab1fdf4c2d9dfd5e08cb44d4e3ff72
+gemini-3.6-flash,SWE-bench Verified,scikit-learn__scikit-learn-10844,gemini-3.6-flash,no_patch,LimitsExceeded,36,247886,23488,271374,,4bd5a0a45a5a1ea6d168536dbab0c001a0a07ddf8b6679d30133cdb3e5ba3f43
+gemini-3.6-flash,SWE-bench Verified,scikit-learn__scikit-learn-25747,gemini-3.6-flash,no_patch,LimitsExceeded,40,227995,13402,241397,,4839b108a843fb0e0e03ac35e6dc21ecfe9e2065ef9f5a00819719a639e93ee1
+gemini-3.6-flash,SWE-bench Verified,sphinx-doc__sphinx-8548,gemini-3.6-flash,no_patch,LimitsExceeded,40,199739,8001,207740,,e00f02aa838638902a9b55ae18ba495b04426c3426928f35bd25609e6c3f847f
+gemini-3.6-flash,SWE-bench Verified,sympy__sympy-13798,gemini-3.6-flash,no_patch,LimitsExceeded,40,232620,17413,250033,,02b5739694a5acebb4f8fc5f5362ed09ccee18ce50f45405b4456cf5ca572c22
+gemini-3.6-flash,SWE-bench Verified,sympy__sympy-21379,gemini-3.6-flash,no_patch,RepeatedFormatError,16,75155,1373,76528,,2e00e143875b93a6a1338e759ab62a09a1c50e39459ee50e42573055f4a34598
+gemini-4-carbon,HumanEvalFix,Python/0,,,,,,,,https://generativelanguage.googleapis.com/v1beta/models/gemini-4-carbon:generateContent did not return a usable response (TimeoutError),
+gemini-4-carbon,HumanEvalFix,Python/1,,,,,,,,https://generativelanguage.googleapis.com/v1beta/models/gemini-4-carbon:generateContent did not return a usable response (TimeoutError),
+gemini-4-carbon,HumanEvalFix,Python/100,gemini-4-carbon,accepted,Submitted,7,19353,1448,20801,,a3fb5fe07687bb16b8a33534081fde23f24442bc57627c1ca0a9564ca5d2119b
+gemini-4-carbon,HumanEvalFix,Python/108,gemini-4-carbon,accepted,Submitted,10,31700,1284,32984,,0b455d5a3effa1346f39916228ed5c288f7052fe6726e64e33745242c8b6ad61
+gemini-4-carbon,HumanEvalFix,Python/115,gemini-4-carbon,accepted,Submitted,8,25075,1243,26318,,65cee3777c2c7f97bd69c3002461edbc9ee67688116c687f4bbb5809bcf5fda2
+gemini-4-carbon,HumanEvalFix,Python/12,gemini-4-carbon,accepted,Submitted,8,21692,812,22504,,806a3b820f4939b8901950671a5d47419e774a3f297aaaea5778cb42786c736c
+gemini-4-carbon,HumanEvalFix,Python/120,gemini-4-carbon,accepted,Submitted,7,19551,737,20288,,4b38775c7cdfa42aea1c5a831bce77b8dd491ca03a04a9a6616dd4da0575976e
+gemini-4-carbon,HumanEvalFix,Python/128,gemini-4-carbon,accepted,Submitted,9,26772,1119,27891,,b585638ef3e31d6b562c7884888413ed8852e54c6cb6b4afe7c270ff0f723f81
+gemini-4-carbon,HumanEvalFix,Python/137,gemini-4-carbon,accepted,Submitted,9,26747,1083,27830,,63506baf51b360a2b56c9a7313ca6088943dd2f9b36349d6d66126a98f68e56c
+gemini-4-carbon,HumanEvalFix,Python/148,gemini-4-carbon,accepted,Submitted,8,21481,832,22313,,d212f6d453d120f226e760d93110673c5d943239d091190d9b9447b9b51355d1
+gemini-4-carbon,HumanEvalFix,Python/160,,,,,,,,[Errno 2] No such file or directory: '/private/tmp/token-breadth.ONU0KD/run/function/gemini-4-carbon-humaneval-160/summary.json',
+gemini-4-carbon,HumanEvalFix,Python/2,,,,,,,,https://generativelanguage.googleapis.com/v1beta/models/gemini-4-carbon:generateContent did not return a usable response (TimeoutError),
+gemini-4-carbon,HumanEvalFix,Python/20,gemini-4-carbon,accepted,Submitted,8,21960,460,22420,,eec8e9dfd347ebf11032493a60841299e15cb0da0d42eefcbd5e8a32304a2274
+gemini-4-carbon,HumanEvalFix,Python/3,,,,,,,,https://generativelanguage.googleapis.com/v1beta/models/gemini-4-carbon:generateContent did not return a usable response (TimeoutError),
+gemini-4-carbon,HumanEvalFix,Python/31,,,,,,,,https://generativelanguage.googleapis.com/v1beta/models/gemini-4-carbon:generateContent did not return a usable response (TimeoutError),
+gemini-4-carbon,HumanEvalFix,Python/4,gemini-4-carbon,accepted,Submitted,8,21582,664,22246,,e830885be9ff1abde829bdc4e472d658c42b31937d424f140e7d0a390dd299b9
+gemini-4-carbon,HumanEvalFix,Python/45,gemini-4-carbon,accepted,Submitted,7,17806,925,18731,,c252ad017be147429b80796576f86e0727cb80c6384be7b1a0ee24a3b121ec0c
+gemini-4-carbon,HumanEvalFix,Python/52,,,,,,,,https://generativelanguage.googleapis.com/v1beta/models/gemini-4-carbon:generateContent did not return a usable response (TimeoutError),
+gemini-4-carbon,HumanEvalFix,Python/60,,,,,,,,https://generativelanguage.googleapis.com/v1beta/models/gemini-4-carbon:generateContent did not return a usable response (TimeoutError),
+gemini-4-carbon,HumanEvalFix,Python/67,gemini-4-carbon,accepted,Submitted,8,23165,585,23750,,f7a344bb1c71a282ddedb3e2089b9b395452df87f295903686e5db9cfffefeed
+gemini-4-carbon,HumanEvalFix,Python/73,gemini-4-carbon,accepted,Submitted,7,19208,999,20207,,8bf551a7973d42c00d777f5ae52e6d027145343c678b06514c73d0d71d16cfac
+gemini-4-carbon,HumanEvalFix,Python/79,gemini-4-carbon,accepted,Submitted,9,28820,655,29475,,bebe603223cd7d1e3343151fac6052c96587735d34b35bfd6291b3eac3160d98
+gemini-4-carbon,HumanEvalFix,Python/85,gemini-4-carbon,accepted,Submitted,7,17383,823,18206,,a4f82c57ab0a2336a23a58655537b7a23475afd557ee1789875a64571a0c348c
+gemini-4-carbon,HumanEvalFix,Python/93,gemini-4-carbon,accepted,Submitted,7,18887,1107,19994,,71df2afdf1a4b328ecb5a2f085182fc2b858671e397326487080e97cdfb9bba8
+gemini-4-carbon,SWE-bench Verified,astropy__astropy-13033,,,,,,,,https://generativelanguage.googleapis.com/v1beta/models/gemini-4-carbon:generateContent did not return a usable response (TimeoutError),
+gemini-4-carbon,SWE-bench Verified,astropy__astropy-14539,gemini-4-carbon,no_patch,TimeExceeded,18,83414,795,84209,,473b0a847b9a41559d5dc0b3afd01cd780e6fd0af7cf02c4e47fab3ed1371d22
+gemini-4-carbon,SWE-bench Verified,matplotlib__matplotlib-20859,,,,,,,,https://generativelanguage.googleapis.com/v1beta/models/gemini-4-carbon:generateContent did not return a usable response (TimeoutError),
+gemini-4-carbon,SWE-bench Verified,pylint-dev__pylint-4604,gemini-4-carbon,no_patch,TimeExceeded,28,96043,1820,97863,,54f9bb395d718f47271cf48cf9aa18721dc65be02715da687fa2ece409dc231f
+gemini-4-carbon,SWE-bench Verified,pylint-dev__pylint-8898,gemini-4-carbon,no_patch,TimeExceeded,33,103094,3067,106161,,a89dfed572dc469848aaa46fe30169b36b674ce015680c9b2baa6b397817d538
+gemini-4-carbon,SWE-bench Verified,pytest-dev__pytest-7521,gemini-4-carbon,no_patch,LimitsExceeded,40,204503,2395,206898,,3f092c70bad6d928d6cf887c9c258527ba973781c46d54a1c9ab045e5d878863
+gemini-4-carbon,SWE-bench Verified,pytest-dev__pytest-7571,gemini-4-carbon,no_patch,LimitsExceeded,40,126985,6182,133167,,58291092579eaf474b18888bb1628d3f8706941dd6e92f36e631c9f7135158d2
+gemini-4-carbon,SWE-bench Verified,scikit-learn__scikit-learn-10844,gemini-4-carbon,no_patch,LimitsExceeded,40,211619,1434,213053,,d52c26283aa5d361aef16b611227fa9a7c4bcea70c704526b85bf55d004a7952
+gemini-4-carbon,SWE-bench Verified,scikit-learn__scikit-learn-25747,,,,,,,,https://generativelanguage.googleapis.com/v1beta/models/gemini-4-carbon:generateContent did not return a usable response (TimeoutError),
+gemini-4-carbon,SWE-bench Verified,sphinx-doc__sphinx-8548,,,,,,,,https://generativelanguage.googleapis.com/v1beta/models/gemini-4-carbon:generateContent did not return a usable response (TimeoutError),
+gemini-4-carbon,SWE-bench Verified,sympy__sympy-13798,,,,,,,,https://generativelanguage.googleapis.com/v1beta/models/gemini-4-carbon:generateContent did not return a usable response (TimeoutError),
+gemini-4-carbon,SWE-bench Verified,sympy__sympy-21379,gemini-4-carbon,no_patch,TimeExceeded,20,96129,628,96757,,8c669964add2c3d0d539bd62d8bb9357fef3a8936e9259ace4680732d1ea2a63
+gemini-4-hydrogen,HumanEvalFix,Python/0,gemini-4-hydrogen,no_patch,RepeatedFormatError,16,39133,21778,60911,,1e5f57a0ff3ad4f6cc888efa25bb0f2231d0fb7d4409a47f9fb43d3042c6a81a
+gemini-4-hydrogen,HumanEvalFix,Python/1,gemini-4-hydrogen,no_patch,RepeatedFormatError,3,4515,4096,8611,,444c99a93564af94510a2f0874c8399c5e004648b166fe0304a00e1dc9ec3950
+gemini-4-hydrogen,HumanEvalFix,Python/100,gemini-4-hydrogen,no_patch,RepeatedFormatError,6,9621,9436,19057,,c312526cab2875f62304c609fbbc3bf15785910b103deb11e8bc5762140f0f03
+gemini-4-hydrogen,HumanEvalFix,Python/108,gemini-4-hydrogen,no_patch,RepeatedFormatError,4,7285,8819,16104,,bac3b03565adb29c778b4b18b68a17b313a8161dcc83a20b50536b9f7205c9dd
+gemini-4-hydrogen,HumanEvalFix,Python/115,gemini-4-hydrogen,no_patch,RepeatedFormatError,9,24586,3979,28565,,43f656decbf281e34be96a6b42d98f00d34f72c0cd95c7b793cd0dd2d49d27fe
+gemini-4-hydrogen,HumanEvalFix,Python/12,gemini-4-hydrogen,no_patch,RepeatedFormatError,7,13030,12475,25505,,aaad1850744e401f9302c2fda6f3bac6be07604a3b6e427611064be424946466
+gemini-4-hydrogen,HumanEvalFix,Python/120,gemini-4-hydrogen,no_patch,RepeatedFormatError,4,6529,7803,14332,,e48dfed961b74cbfb39bb52ec628a3960e58ffd1f34cbfb8ff6924d73869d125
+gemini-4-hydrogen,HumanEvalFix,Python/128,gemini-4-hydrogen,no_patch,RepeatedFormatError,6,10179,7421,17600,,7d8aa01230dc6208e097db254b35ec2587e11ab7e0946c3b607d94e484293235
+gemini-4-hydrogen,HumanEvalFix,Python/137,gemini-4-hydrogen,no_patch,RepeatedFormatError,5,8868,3483,12351,,b16a9184ed2ca6321f5f974faab53ed2d9514a634f51e04a72086b4c5fe0b74a
+gemini-4-hydrogen,HumanEvalFix,Python/148,gemini-4-hydrogen,no_patch,RepeatedFormatError,13,33971,7901,41872,,5eaf32e7bdc7c5bc339bc024ee7a5104ff9111a5008ca7734a8332bbdb2cc0a4
+gemini-4-hydrogen,HumanEvalFix,Python/160,,,,,,,,[Errno 2] No such file or directory: '/private/tmp/token-breadth.ONU0KD/run/function/gemini-4-hydrogen-humaneval-160/summary.json',
+gemini-4-hydrogen,HumanEvalFix,Python/2,gemini-4-hydrogen,no_patch,RepeatedFormatError,5,8073,10550,18623,,cd4bf910d71c1c146f054a501acf20ae651f4d005c324e4eda8058c401da9a3f
+gemini-4-hydrogen,HumanEvalFix,Python/20,gemini-4-hydrogen,no_patch,RepeatedFormatError,6,11616,11456,23072,,8ba4b16d260dd242fd354beb739886bb7e225c148bc416c2e213f3899942140b
+gemini-4-hydrogen,HumanEvalFix,Python/3,gemini-4-hydrogen,no_patch,RepeatedFormatError,3,4515,4096,8611,,5f260e5c17511af389c852f8c82295f0ebe5fee7a2bf39dc15a6079a236ff22b
+gemini-4-hydrogen,HumanEvalFix,Python/31,gemini-4-hydrogen,no_patch,RepeatedFormatError,3,4515,4140,8655,,2b36af9b0d13df1eee18604c817a0ed920d2d5e9788cebfce0d6aa7309696cbd
+gemini-4-hydrogen,HumanEvalFix,Python/4,gemini-4-hydrogen,no_patch,RepeatedFormatError,11,24391,21103,45494,,faf22c434bf8f54dabc0df2f6a911b0e79b662866b6980104bdd4a3962dba0af
+gemini-4-hydrogen,HumanEvalFix,Python/45,gemini-4-hydrogen,no_patch,RepeatedFormatError,3,4515,0,4515,,8410cbfc3e9df279632d4b2b7abf24b681496556ed602af00b53fed5d1237cae
+gemini-4-hydrogen,HumanEvalFix,Python/52,gemini-4-hydrogen,no_patch,RepeatedFormatError,7,12564,8819,21383,,3401ed28386c3f166ce902a7e8591a4f021d6547b355e9991ce89d7321b2195a
+gemini-4-hydrogen,HumanEvalFix,Python/60,gemini-4-hydrogen,no_patch,RepeatedFormatError,7,12696,8723,21419,,5c757af773af611d10b08b9fd06cb8503da6cc13d65ee55ff824e338fb26248c
+gemini-4-hydrogen,HumanEvalFix,Python/67,gemini-4-hydrogen,no_patch,RepeatedFormatError,12,31384,3307,34691,,2c1c2cd5fe5aa0f0f5f3fa4b5e030b6b068e6fbcf20cd2ed85c6d091bca6caf8
+gemini-4-hydrogen,HumanEvalFix,Python/73,gemini-4-hydrogen,no_patch,RepeatedFormatError,3,4515,8199,12714,,a26619f468bde6671d49630ba8c3548947ef5b5de5e2774a2cccdba732af8af1
+gemini-4-hydrogen,HumanEvalFix,Python/79,gemini-4-hydrogen,no_patch,RepeatedFormatError,3,4515,8195,12710,,7f6bd43cd7f70af7cc4ef61c205b7b9823f3f5e73910ccdaf79f976baf757df2
+gemini-4-hydrogen,HumanEvalFix,Python/85,gemini-4-hydrogen,no_patch,RepeatedFormatError,3,4515,4096,8611,,bd0e05a1d1c106bbb8d59f5b2dcb5493a69719ea91662c8889684f1ba6583dfc
+gemini-4-hydrogen,HumanEvalFix,Python/93,gemini-4-hydrogen,no_patch,RepeatedFormatError,5,8610,8738,17348,,3aa674766b7524996c10c8cac8193f950401d6bdfdd2f36e57ea8ff78fd59f6a
+gemini-4-hydrogen,SWE-bench Verified,astropy__astropy-13033,gemini-4-hydrogen,no_patch,RepeatedFormatError,3,6630,8192,14822,,cbea75acfd01af83d203cb24a2c9cf59736055e6efcd3c15cdb9755bd6f6012b
+gemini-4-hydrogen,SWE-bench Verified,astropy__astropy-14539,gemini-4-hydrogen,no_patch,RepeatedFormatError,3,5844,8196,14040,,e3aee609129871bd1f5255440500d8ca02be28a0617b769d38a12f3c4122daa2
+gemini-4-hydrogen,SWE-bench Verified,matplotlib__matplotlib-20859,gemini-4-hydrogen,no_patch,RepeatedFormatError,4,10918,11564,22482,,165e0117840b2dcefcba1ce8385500ed38c850fa3c5ffa3d9b9b1c53107c51bb
+gemini-4-hydrogen,SWE-bench Verified,pylint-dev__pylint-4604,gemini-4-hydrogen,no_patch,RepeatedFormatError,3,5085,207,5292,,3e685819306c994410d8448b911e0bbd1a07e17380815b0b240ecdc0056423da
+gemini-4-hydrogen,SWE-bench Verified,pylint-dev__pylint-8898,gemini-4-hydrogen,no_patch,RepeatedFormatError,3,7884,76,7960,,93e983ed33b3de1c9096f75639e4d3e46a52af9412d6e68c58193c6253afd7c1
+gemini-4-hydrogen,SWE-bench Verified,pytest-dev__pytest-7521,gemini-4-hydrogen,no_patch,RepeatedFormatError,4,13484,5853,19337,,4bbf07f1c5a9ee0e6d9c7f6047f1b3a992cdd58076c85e13643e5a6735752cd4
+gemini-4-hydrogen,SWE-bench Verified,pytest-dev__pytest-7571,gemini-4-hydrogen,no_patch,RepeatedFormatError,5,8344,4893,13237,,8eaab012ae04111a48f6a2c5dac215c9895550dc374c209ce2b0bbf678abfa9c
+gemini-4-hydrogen,SWE-bench Verified,scikit-learn__scikit-learn-10844,gemini-4-hydrogen,no_patch,RepeatedFormatError,3,6303,0,6303,,4f48b2f1d7bc84a47d238a046da3657b6d1365912bc0c68edc4145869608e236
+gemini-4-hydrogen,SWE-bench Verified,scikit-learn__scikit-learn-25747,gemini-4-hydrogen,no_patch,RepeatedFormatError,3,10566,0,10566,,0e8098cd0a9b074a28f2e02385416150d79a76ee31e63030f5e879b99d1775b5
+gemini-4-hydrogen,SWE-bench Verified,sphinx-doc__sphinx-8548,gemini-4-hydrogen,no_patch,RepeatedFormatError,3,4722,8192,12914,,e1f6b4d88f11404f2c7ba8737d69393efeaab366f36248a64425ddaf878fe63b
+gemini-4-hydrogen,SWE-bench Verified,sympy__sympy-13798,gemini-4-hydrogen,no_patch,RepeatedFormatError,3,5115,0,5115,,07f0564dcbffc729af1a3047c8b98350e5469fc6944545931424f1d9b86cc9f9
+gemini-4-hydrogen,SWE-bench Verified,sympy__sympy-21379,gemini-4-hydrogen,no_patch,RepeatedFormatError,4,11454,10075,21529,,02c2a4b9661632949ad7c182040841234ff4771e57558f2c3d4690fa6c6a3fdb
+gemini-4-neon,HumanEvalFix,Python/0,gemini-4-neon,accepted,Submitted,8,23563,7851,31414,,858da85e9cd5220b65ff519c21204a55c8158a554759ece44a3a8d860189400b
+gemini-4-neon,HumanEvalFix,Python/1,gemini-4-neon,accepted,Submitted,6,14979,1994,16973,,592276960dd371022c27978b8a4ee50456c94fbd2449f453280311d1ce72699d
+gemini-4-neon,HumanEvalFix,Python/100,gemini-4-neon,accepted,Submitted,8,24618,4612,29230,,618adec7981e5ad535748cdc9bd7ed8d4d4cd30d0df63cc6bf1b51cec2fdfcbf
+gemini-4-neon,HumanEvalFix,Python/108,gemini-4-neon,accepted,Submitted,6,15011,1831,16842,,666f21c7cf0f1d80cb2c425b5e7ab8d7ed93527c1578a5ad4d030c7f8dc5dab6
+gemini-4-neon,HumanEvalFix,Python/115,gemini-4-neon,accepted,Submitted,8,22301,3993,26294,,a726880ca4051cf38d7ccc55e596f539d05cfa65c43795c31b1033266a718868
+gemini-4-neon,HumanEvalFix,Python/12,gemini-4-neon,accepted,Submitted,7,16878,1075,17953,,16dc21ea0c64d83a62888fab4116f3a4df689acce9b1d9cc1a2923d2c92f92cc
+gemini-4-neon,HumanEvalFix,Python/120,gemini-4-neon,accepted,Submitted,8,21223,6627,27850,,365f8081dbced2d4550b1e6fde880e3e057d1641ea16dafdb460942501ef5edb
+gemini-4-neon,HumanEvalFix,Python/128,gemini-4-neon,accepted,Submitted,7,20706,2009,22715,,66e06e81e0cd6b8ca631a9d9c5faca6172b12a7a227a46d148133939677de2f3
+gemini-4-neon,HumanEvalFix,Python/137,gemini-4-neon,accepted,Submitted,9,28498,5613,34111,,72fac77abd3baa943c39266571839bad03b5048f08851daeee9a16d9100c7d25
+gemini-4-neon,HumanEvalFix,Python/148,gemini-4-neon,accepted,Submitted,6,15335,3671,19006,,f45ee096068b10fd77e72d1762a97dd910ccdf8bb4fa93b82edb2de7a052fd2d
+gemini-4-neon,HumanEvalFix,Python/160,,,,,,,,[Errno 2] No such file or directory: '/private/tmp/token-breadth.ONU0KD/run/function/gemini-4-neon-humaneval-160/summary.json',
+gemini-4-neon,HumanEvalFix,Python/2,gemini-4-neon,accepted,Submitted,7,18268,3613,21881,,b131073a8d6c28040001a5a2ad476c8be461561fee048566b1ed667d93c101d9
+gemini-4-neon,HumanEvalFix,Python/20,gemini-4-neon,accepted,Submitted,9,27548,5084,32632,,21f938517d19fefd5f923b747e7427029829a427e0216c9c74115d8ec5956f21
+gemini-4-neon,HumanEvalFix,Python/3,gemini-4-neon,accepted,Submitted,6,16271,4244,20515,,4c100c7a31861424fa7745d2cb7b7def71390219c1579c9434fc0fcbd77bcaa2
+gemini-4-neon,HumanEvalFix,Python/31,gemini-4-neon,accepted,Submitted,7,18511,5209,23720,,bd0f5dc8c7e7d6f3bd653d02a4f810c7eae5421856226a00f3cef12187b7e2af
+gemini-4-neon,HumanEvalFix,Python/4,gemini-4-neon,accepted,Submitted,7,16965,1214,18179,,9204fec87f1a345a99892a992c634e45840e5ea2eba51ecbfeba421ec4fffe55
+gemini-4-neon,HumanEvalFix,Python/45,gemini-4-neon,accepted,Submitted,7,16485,6705,23190,,288d97b1732e8bceb6a6f00a7285dde3c4765b14b6a7eb502838ef21bca99590
+gemini-4-neon,HumanEvalFix,Python/52,gemini-4-neon,accepted,Submitted,7,16960,3962,20922,,790c59306c041d576f67cad4c8601342ce10c6ca62c89ce72d32186f203b6102
+gemini-4-neon,HumanEvalFix,Python/60,gemini-4-neon,accepted,Submitted,7,16710,3677,20387,,c630abc607d76fa2f86575a01ef0cbc2066efb33ff562994d3b00d779bf65bea
+gemini-4-neon,HumanEvalFix,Python/67,gemini-4-neon,accepted,Submitted,8,25657,9280,34937,,0a96c450e2c59aa1fd1a6349f499aa61fbd04cd2fcb426c1a40fdacdf81f5a5e
+gemini-4-neon,HumanEvalFix,Python/73,gemini-4-neon,accepted,Submitted,7,17822,3280,21102,,de0b037647e1b62be3812b71a645f8c002dd726b629c212242a193fa6ac3aaf5
+gemini-4-neon,HumanEvalFix,Python/79,gemini-4-neon,no_patch,RepeatedFormatError,7,19148,4507,23655,,29f61114c7ba3b9f7e2ecf1fcee0c787d946d29088933d3e20c37e388f62091a
+gemini-4-neon,HumanEvalFix,Python/85,gemini-4-neon,accepted,Submitted,6,14389,3133,17522,,c41c4d8fa49b92b3e84868e3d198c94f23ff86a3ac9d39de26e7c0f8359b15fd
+gemini-4-neon,HumanEvalFix,Python/93,gemini-4-neon,accepted,Submitted,7,18122,1830,19952,,8c2eaba0c84f2ac551507d58b97f5cf79dac90c55451202abe03356701416ec7
+gemini-4-neon,SWE-bench Verified,astropy__astropy-13033,gemini-4-neon,no_patch,RepeatedFormatError,8,27797,10116,37913,,90ba066db6e64eef1126b5381bf363aceaeb5511f3a379cabbe2e5ff90ffa441
+gemini-4-neon,SWE-bench Verified,astropy__astropy-14539,gemini-4-neon,no_patch,RepeatedFormatError,4,10712,12509,23221,,f51dc9802e5bf3c749e378ca0827e9c0698a8114cb34b3699416a16a1cec4d3a
+gemini-4-neon,SWE-bench Verified,matplotlib__matplotlib-20859,gemini-4-neon,no_patch,LimitsExceeded,8,25787,23488,49275,,94d2cb1edd0338923f652c30fa7d7cc2f929321c93965239fe5f4e1f0538a91b
+gemini-4-neon,SWE-bench Verified,pylint-dev__pylint-4604,,,,,,,,[Errno 2] No such file or directory: '/private/tmp/token-breadth.ONU0KD/run/repository/gemini-4-neon-pylint-dev__pylint-4604/summary.json',
+gemini-4-neon,SWE-bench Verified,pylint-dev__pylint-8898,gemini-4-neon,no_patch,LimitsExceeded,40,204016,16494,220510,,1633beb9a941e3f370703becf3004ab6529ab02d3830451d9cf00388b32eee3f
+gemini-4-neon,SWE-bench Verified,pytest-dev__pytest-7521,gemini-4-neon,no_patch,RepeatedFormatError,7,26381,20694,47075,,12718e49ea7c2ec59a9343e17889d6de9ba5efa5bd54c2519a3903cc5163eb3a
+gemini-4-neon,SWE-bench Verified,pytest-dev__pytest-7571,gemini-4-neon,no_patch,RepeatedFormatError,6,27889,4517,32406,,9385c80f5448a798b90c3587c57b50a47a9bc5608eca7cad892f808bd4885445
+gemini-4-neon,SWE-bench Verified,scikit-learn__scikit-learn-10844,gemini-4-neon,no_patch,RepeatedFormatError,6,25369,4434,29803,,d1a7f1b3b3f6f0e32ca7247cc9a90375cb24e3c06515599cd9e3dba4f8e181f4
+gemini-4-neon,SWE-bench Verified,scikit-learn__scikit-learn-25747,,,,,,,,[Errno 2] No such file or directory: '/private/tmp/token-breadth.ONU0KD/run/repository/gemini-4-neon-scikit-learn__scikit-learn-25747/summary.json',
+gemini-4-neon,SWE-bench Verified,sphinx-doc__sphinx-8548,gemini-4-neon,no_patch,RepeatedFormatError,7,29006,8644,37650,,3d493812e850648d7169551b34b630d679f0c0171de6f5e620dff164f52b3bf1
+gemini-4-neon,SWE-bench Verified,sympy__sympy-13798,gemini-4-neon,no_patch,LimitsExceeded,23,86759,23488,110247,,57968d3a2e51598e00be72aa39a52549159912deb711f4d73b2c566bef8e93aa
+gemini-4-neon,SWE-bench Verified,sympy__sympy-21379,gemini-4-neon,no_patch,RepeatedFormatError,4,12144,170,12314,,530a1d444671a6ee83d012d782c82651a0edbeb8e2f91ea5d160a9f508cc3d7b
+gpt-5.4,HumanEvalFix,Python/0,gpt-5.4-2026-03-05,accepted,Submitted,12,29062,2378,31440,,b357fb7074551980695a6cd10c57c1b0238a2195a67857bd8ec9939dd269ad7d
+gpt-5.4,HumanEvalFix,Python/1,gpt-5.4-2026-03-05,accepted,Submitted,15,41577,2349,43926,,8eda1aa9a63686305daa1492cf4e63350cd923f7d662ab91cdbf1407c02aaf96
+gpt-5.4,HumanEvalFix,Python/100,gpt-5.4-2026-03-05,accepted,Submitted,8,18664,1340,20004,,9ebf0070f6e75b3adb62a97b52a3e6a8bb4497cb904c55b445caa2066e01f181
+gpt-5.4,HumanEvalFix,Python/108,gpt-5.4-2026-03-05,accepted,Submitted,13,41461,2553,44014,,39d318eba83f9227578f2e4a5169a55073895ea77f2298f96bb5ba9132eb0d38
+gpt-5.4,HumanEvalFix,Python/115,gpt-5.4-2026-03-05,accepted,Submitted,12,33268,6285,39553,,f687283c6b6126d39e36be9f8fafcc01d4062fee5bd9b60273066271aca93dbc
+gpt-5.4,HumanEvalFix,Python/12,gpt-5.4-2026-03-05,accepted,Submitted,10,26157,1542,27699,,5fd190da123744944facdd7b9f7cdbdbff098bc96529362d85f10942494bbb64
+gpt-5.4,HumanEvalFix,Python/120,gpt-5.4-2026-03-05,accepted,Submitted,9,28186,2358,30544,,bcdb0feaec607c99c2bebf6a7a6744e6c06faf2bf819706981bd2a088d1214ad
+gpt-5.4,HumanEvalFix,Python/128,gpt-5.4-2026-03-05,accepted,Submitted,10,24956,1495,26451,,a634fb3f7a435310edc50c7056e1c20a766fe721a64efb80b9f51679a5dfcb99
+gpt-5.4,HumanEvalFix,Python/137,,,,,,,,[Errno 2] No such file or directory: '/private/tmp/token-breadth.ONU0KD/run/function/gpt-5.4-humaneval-137/summary.json',
+gpt-5.4,HumanEvalFix,Python/148,,,,,,,,[Errno 2] No such file or directory: '/private/tmp/token-breadth.ONU0KD/run/function/gpt-5.4-humaneval-148/summary.json',
+gpt-5.4,HumanEvalFix,Python/160,,,,,,,,[Errno 2] No such file or directory: '/private/tmp/token-breadth.ONU0KD/run/function/gpt-5.4-humaneval-160/summary.json',
+gpt-5.4,HumanEvalFix,Python/2,gpt-5.4-2026-03-05,accepted,Submitted,11,24260,1703,25963,,49a32a9c8735df327c38854cf80c181eb020a34b99aed830477b6e80f41b71ce
+gpt-5.4,HumanEvalFix,Python/20,,,,,,,,https://api.openai.com/v1/responses did not return a usable response (TimeoutError),
+gpt-5.4,HumanEvalFix,Python/3,gpt-5.4-2026-03-05,accepted,Submitted,11,24709,1640,26349,,258c76915ad84d2b94eb5d1f3e91debda46c016719a5d32424a239e8eda1c733
+gpt-5.4,HumanEvalFix,Python/31,gpt-5.4-2026-03-05,accepted,Submitted,10,26057,1703,27760,,c6ce16895f378274370fea52a0390c9ec4ea0cad0ea7fa5927c798165eea392d
+gpt-5.4,HumanEvalFix,Python/4,gpt-5.4-2026-03-05,accepted,Submitted,9,21450,1205,22655,,5ad4d766d3771d1fa3f04bcd09aa684e1d9ccf95e983676ee00f011a4561bcbe
+gpt-5.4,HumanEvalFix,Python/45,gpt-5.4-2026-03-05,accepted,Submitted,11,23913,1722,25635,,155cd569ed29a1c4a4459896b16c246d99b7b7d704824f95f5e454e198767a44
+gpt-5.4,HumanEvalFix,Python/52,gpt-5.4-2026-03-05,accepted,Submitted,10,25314,1545,26859,,e7d21a7e59c8dc5c63266e45c9c9178c58e673f8958c158cb1bb1b1cec42fea5
+gpt-5.4,HumanEvalFix,Python/60,,,,,,,,https://api.openai.com/v1/responses did not return a usable response (TimeoutError),
+gpt-5.4,HumanEvalFix,Python/67,gpt-5.4-2026-03-05,accepted,Submitted,14,38308,2605,40913,,3a777b8a1bc5a5ce1b8a7a876698ed7ea4016917c6eddc50af2c8469680e8151
+gpt-5.4,HumanEvalFix,Python/73,,,,,,,,https://api.openai.com/v1/responses did not return a usable response (TimeoutError),
+gpt-5.4,HumanEvalFix,Python/79,gpt-5.4-2026-03-05,accepted,Submitted,11,24927,1623,26550,,5f213322763da92ca022fbbf456494e60c761b889a12119a646e7556dc7594c8
+gpt-5.4,HumanEvalFix,Python/85,gpt-5.4-2026-03-05,accepted,Submitted,12,29786,2040,31826,,2f4b7b59a25b3ed29779864a6aba19ed195c73006ec4c1a2a3030d844969f5c7
+gpt-5.4,HumanEvalFix,Python/93,gpt-5.4-2026-03-05,accepted,Submitted,9,23532,2132,25664,,2331c81db1ea1281950585033a429ffae483723dc73ca577438e8d96133837b0
+gpt-5.4,SWE-bench Verified,astropy__astropy-13033,gpt-5.4-2026-03-05,rejected,Submitted,15,70105,3671,73776,,ed11fa87a70323dd3ec9e65adb73b3f0855cc0a4cd1b862b308200ff721a997d
+gpt-5.4,SWE-bench Verified,astropy__astropy-14539,gpt-5.4-2026-03-05,accepted,Submitted,35,171498,8861,180359,,2677eaf5cf13e93635a7418d8c07ab434221cff13acdfee8eff4e1c1a32b5e94
+gpt-5.4,SWE-bench Verified,matplotlib__matplotlib-20859,gpt-5.4-2026-03-05,accepted,Submitted,14,57538,3764,61302,,ffd52e892ed9fc26f5705638ce8085327bd8f821b6a1667cd1a1ccd31740db63
+gpt-5.4,SWE-bench Verified,pylint-dev__pylint-4604,,,,,,,,https://api.openai.com/v1/responses did not return a usable response (TimeoutError),
+gpt-5.4,SWE-bench Verified,pylint-dev__pylint-8898,,,,,,,,https://api.openai.com/v1/responses did not return a usable response (TimeoutError),
+gpt-5.4,SWE-bench Verified,pytest-dev__pytest-7521,,,,,,,,https://api.openai.com/v1/responses did not return a usable response (TimeoutError),
+gpt-5.4,SWE-bench Verified,pytest-dev__pytest-7571,,,,,,,,https://api.openai.com/v1/responses did not return a usable response (TimeoutError),
+gpt-5.4,SWE-bench Verified,scikit-learn__scikit-learn-10844,gpt-5.4-2026-03-05,accepted,Submitted,7,19718,1306,21024,,43ac6e634b17c2019858277e5f19a5d137c6dac887adc7408afba0547a68f04d
+gpt-5.4,SWE-bench Verified,scikit-learn__scikit-learn-25747,,,,,,,,https://api.openai.com/v1/responses did not return a usable response (TimeoutError),
+gpt-5.4,SWE-bench Verified,sphinx-doc__sphinx-8548,,,,,,,,https://api.openai.com/v1/responses did not return a usable response (TimeoutError),
+gpt-5.4,SWE-bench Verified,sympy__sympy-13798,gpt-5.4-2026-03-05,rejected,Submitted,16,70954,9075,80029,,fd4798046a8b465bb180ac78cbeab595eb29fd016e619ca674cea858b48d420c
+gpt-5.4,SWE-bench Verified,sympy__sympy-21379,gpt-5.4-2026-03-05,rejected,Submitted,36,193233,6542,199775,,66e99600fe9a8a594c3a9dea5677e46501370d2e8ac735d08165087e7fb135c1
+gpt-5.6-sol,HumanEvalFix,Python/0,gpt-5.6-sol,accepted,Submitted,14,34126,1607,35733,,a69fab93835805fdb91384d1371d510d5892898c8ce8e8586fe8917a6367fe9d
+gpt-5.6-sol,HumanEvalFix,Python/1,gpt-5.6-sol,accepted,Submitted,11,23370,4248,27618,,d34a32810108b1426097e24a5b6fe70b13773af49c119543caf911fb2c5b8348
+gpt-5.6-sol,HumanEvalFix,Python/100,gpt-5.6-sol,no_patch,RepeatedFormatError,3,4149,1432,5581,,6cf7141f0fe75db7e8cd255b3685c7bef3a979491638921d287dc8a70b6e332e
+gpt-5.6-sol,HumanEvalFix,Python/108,,,,,,,,https://api.openai.com/v1/responses did not return a usable response (TimeoutError),
+gpt-5.6-sol,HumanEvalFix,Python/115,gpt-5.6-sol,accepted,Submitted,13,34726,2130,36856,,92b48a40285f3fc7a094330f72672039ce6c8379733d660786db06f5f653154c
+gpt-5.6-sol,HumanEvalFix,Python/12,,,,,,,,https://api.openai.com/v1/responses did not return a usable response (TimeoutError),
+gpt-5.6-sol,HumanEvalFix,Python/120,gpt-5.6-sol,no_patch,RepeatedFormatError,3,4149,4580,8729,,a307dd0d3a15e099f5b997654bc4443f17673c2c840d38bcac53a57970f87b98
+gpt-5.6-sol,HumanEvalFix,Python/128,gpt-5.6-sol,no_patch,RepeatedFormatError,3,4149,910,5059,,48df1e8ce9acc1ad62e712f5504e91a3ac92274ccb42dacaa65768516143fd16
+gpt-5.6-sol,HumanEvalFix,Python/137,,,,,,,,[Errno 2] No such file or directory: '/private/tmp/token-breadth.ONU0KD/run/function/gpt-5.6-sol-humaneval-137/summary.json',
+gpt-5.6-sol,HumanEvalFix,Python/148,gpt-5.6-sol,accepted,Submitted,9,17049,1628,18677,,7eeb4d8df1802324ba5a6e3d8afb35fb456fc021370dacaf8c5b68639789b394
+gpt-5.6-sol,HumanEvalFix,Python/160,,,,,,,,[Errno 2] No such file or directory: '/private/tmp/token-breadth.ONU0KD/run/function/gpt-5.6-sol-humaneval-160/summary.json',
+gpt-5.6-sol,HumanEvalFix,Python/2,gpt-5.6-sol,accepted,Submitted,10,20721,3449,24170,,a69607f018e1511765fc8de0379e079aeb3ce6efa2f85bb60e87031d64904bc4
+gpt-5.6-sol,HumanEvalFix,Python/20,gpt-5.6-sol,accepted,Submitted,11,25108,5027,30135,,602b408a95f28172c10d4aa663ad0098361ad53c764d91d7412e44048280a688
+gpt-5.6-sol,HumanEvalFix,Python/3,gpt-5.6-sol,accepted,Submitted,15,37742,2372,40114,,57e7742d30c53e91ab8cb37a6b7d8fae2e4e99d3747475275b2fe0915f469ae2
+gpt-5.6-sol,HumanEvalFix,Python/31,,,,,,,,https://api.openai.com/v1/responses did not return a usable response (TimeoutError),
+gpt-5.6-sol,HumanEvalFix,Python/4,gpt-5.6-sol,accepted,Submitted,12,24755,2473,27228,,fd0d40338aef000ced33242a9de7182ac654e83cd0064a455844abc4cbe14414
+gpt-5.6-sol,HumanEvalFix,Python/45,,,,,,,,[Errno 2] No such file or directory: '/private/tmp/token-breadth.ONU0KD/run/function/gpt-5.6-sol-humaneval-45/summary.json',
+gpt-5.6-sol,HumanEvalFix,Python/52,,,,,,,,[Errno 2] No such file or directory: '/private/tmp/token-breadth.ONU0KD/run/function/gpt-5.6-sol-humaneval-52/summary.json',
+gpt-5.6-sol,HumanEvalFix,Python/60,gpt-5.6-sol,accepted,Submitted,10,19947,4171,24118,,efdf792a540a563dfc7388501c833b59753875868b601e1130e2dc5050342d84
+gpt-5.6-sol,HumanEvalFix,Python/67,gpt-5.6-sol,accepted,Submitted,15,39519,1936,41455,,e1ebeabe0700a5eceb66f64400273aa4ec8cd69b95f706fa94629389c9a74490
+gpt-5.6-sol,HumanEvalFix,Python/73,gpt-5.6-sol,accepted,Submitted,13,31122,2489,33611,,dbd324be53d1bf5c975409dc1608a9e9f8bdbc2fe9c943eeeabd2f640d7c05e6
+gpt-5.6-sol,HumanEvalFix,Python/79,,,,,,,,https://api.openai.com/v1/responses did not return a usable response (TimeoutError),
+gpt-5.6-sol,HumanEvalFix,Python/85,,,,,,,,[Errno 2] No such file or directory: '/private/tmp/token-breadth.ONU0KD/run/function/gpt-5.6-sol-humaneval-85/summary.json',
+gpt-5.6-sol,HumanEvalFix,Python/93,,,,,,,,https://api.openai.com/v1/responses did not return a usable response (TimeoutError),
+gpt-5.6-sol,SWE-bench Verified,astropy__astropy-13033,gpt-5.6-sol,no_patch,RepeatedFormatError,8,33031,1893,34924,,2ec9901f9edc553697fe85d2a0d3b804ca21e98506f6bf6d947e2a8a420b20e6
+gpt-5.6-sol,SWE-bench Verified,astropy__astropy-14539,gpt-5.6-sol,accepted,Submitted,23,109590,6619,116209,,082fbab7f76c184467158f5b2f524bd63ae7ea659cb4777311dda0549cccc91a
+gpt-5.6-sol,SWE-bench Verified,matplotlib__matplotlib-20859,gpt-5.6-sol,accepted,Submitted,15,65773,5318,71091,,939571d0366ee40059918ab355dbeca75d201cf480b63bbca7ec9e280d070e76
+gpt-5.6-sol,SWE-bench Verified,pylint-dev__pylint-4604,,,,,,,,Independent grade missing for gpt-5.6-sol-pylint-dev__pylint-4604,
+gpt-5.6-sol,SWE-bench Verified,pylint-dev__pylint-8898,gpt-5.6-sol,no_patch,RepeatedFormatError,14,61389,7833,69222,,f3b6c0ac5683fe52de9b96edfe9a9b0668b8bb7eb7ef1e39250413494399c404
+gpt-5.6-sol,SWE-bench Verified,pytest-dev__pytest-7521,gpt-5.6-sol,accepted,Submitted,14,59916,5592,65508,,52af1c56d5964a96d67de80b47878a88637821f598d1cfb9babc827c13124011
+gpt-5.6-sol,SWE-bench Verified,pytest-dev__pytest-7571,gpt-5.6-sol,no_patch,RepeatedFormatError,11,31826,5185,37011,,99bd1d89d4ebb0fbc8e65da50008f44fa3f9959abf15492b4c324271c0248231
+gpt-5.6-sol,SWE-bench Verified,scikit-learn__scikit-learn-10844,gpt-5.6-sol,no_patch,RepeatedFormatError,3,5787,3893,9680,,7ba2dd6d691cb85df7465422e6b8f76be6a32860ccf08157b77c90ffeda449fb
+gpt-5.6-sol,SWE-bench Verified,scikit-learn__scikit-learn-25747,gpt-5.6-sol,no_patch,RepeatedFormatError,3,9132,5364,14496,,28acab3e74c49abddbca75f5f2491ceff570c4bb231264002640f8a4f48e9271
+gpt-5.6-sol,SWE-bench Verified,sphinx-doc__sphinx-8548,gpt-5.6-sol,no_patch,RepeatedFormatError,3,4305,8123,12428,,37521a33ca6fdc9dadf2d18e4083a0cb8809e64a5b71219d61de88670c64b20a
+gpt-5.6-sol,SWE-bench Verified,sympy__sympy-13798,gpt-5.6-sol,no_patch,RepeatedFormatError,3,4713,6396,11109,,05b9fca488b93630d33f18fa418923624d51eed56917a0d88ec08d9f83571898
+gpt-5.6-sol,SWE-bench Verified,sympy__sympy-21379,,,,,,,,https://api.openai.com/v1/responses did not return a usable response (TimeoutError),
+gpt-6-astra,HumanEvalFix,Python/0,gpt-6-astra,accepted,Submitted,10,20144,1600,21744,,46447cf04cf3e436431dfdd2481ca2ed1ba6a29aac2f367c527c2cc22971400d
+gpt-6-astra,HumanEvalFix,Python/1,gpt-6-astra,accepted,Submitted,8,16507,972,17479,,bce39960628da5d16896c93491184d7f450f2862bb10f88bc8a1c2173cb6102d
+gpt-6-astra,HumanEvalFix,Python/100,gpt-6-astra,accepted,Submitted,8,16132,1008,17140,,cc0621218f5f7374aa92d596d8d22f4152c48431f1bc6b9b7825bedc639bf6aa
+gpt-6-astra,HumanEvalFix,Python/108,gpt-6-astra,accepted,Submitted,11,25822,1295,27117,,634c8835ba19307e8533cfb12476ed67cf4c6abceebc6b7fb7f5d8bbad2ee7d0
+gpt-6-astra,HumanEvalFix,Python/115,gpt-6-astra,accepted,Submitted,10,23038,1240,24278,,21bda684917482baf04288fb730e7ee1b3e05b52104e238b191f0f25ee6755e3
+gpt-6-astra,HumanEvalFix,Python/12,gpt-6-astra,accepted,Submitted,8,16343,1126,17469,,ecebac4043875f5b71bef799fa073c57d94c273be930024ecb2ee6f88074bdd1
+gpt-6-astra,HumanEvalFix,Python/120,gpt-6-astra,accepted,Submitted,11,26189,1276,27465,,5581b7d90b8db15f3bf53647ed63082f939b624f6d2e30ea6f86cbfa52b180f5
+gpt-6-astra,HumanEvalFix,Python/128,gpt-6-astra,accepted,Submitted,11,23852,1150,25002,,a0b3cf12126d779f4fc858fcbcf123a5b99bc2ca882021953aadd52d53c8f689
+gpt-6-astra,HumanEvalFix,Python/137,gpt-6-astra,accepted,Submitted,10,19868,1066,20934,,50f1441f24271fd853edaa67644ce7be8e1951143652a21eb875558a4c613c11
+gpt-6-astra,HumanEvalFix,Python/148,gpt-6-astra,no_patch,RepeatedFormatError,3,4149,301,4450,,2f17bf178adce6a61b74d24c9936aca642cae3c23a4bbaa8867d95a152b177ca
+gpt-6-astra,HumanEvalFix,Python/160,,,,,,,,[Errno 2] No such file or directory: '/private/tmp/token-breadth.ONU0KD/run/function/gpt-6-astra-humaneval-160/summary.json',
+gpt-6-astra,HumanEvalFix,Python/2,gpt-6-astra,no_patch,RepeatedFormatError,3,4149,312,4461,,d2d8a4f228273e4768d1865be9105902d5297e93c144658e75d48ddd18d2f3c0
+gpt-6-astra,HumanEvalFix,Python/20,gpt-6-astra,accepted,Submitted,10,20552,1118,21670,,57f71edaddbb75df7ae0fb968ffc7e87f2741371c705cb713d69d443960cf1d5
+gpt-6-astra,HumanEvalFix,Python/3,gpt-6-astra,accepted,Submitted,9,17816,866,18682,,a576cd5217198cc080bd17cdf4a8bf4f65b4bad8c3a74b7f5e54ae082f5449f7
+gpt-6-astra,HumanEvalFix,Python/31,gpt-6-astra,accepted,Submitted,9,18451,1120,19571,,6713c231c9c311f362485d8eb15ccba58ed2c5d522bd4d7c4890f9f85ad147ec
+gpt-6-astra,HumanEvalFix,Python/4,gpt-6-astra,accepted,Submitted,8,16451,1107,17558,,7a696ac8199d6cbf5545db2a8b8c67a14000311b85e0fbca4d7f1c690d2b8d1c
+gpt-6-astra,HumanEvalFix,Python/45,gpt-6-astra,accepted,Submitted,8,15420,1003,16423,,2e9ab2a32c18783ecfdc433b81b5b23eebd72218e9d863362e26d79a1b51191e
+gpt-6-astra,HumanEvalFix,Python/52,gpt-6-astra,accepted,Submitted,8,15958,956,16914,,44ec0000a3fca7a2f3b8d8ecac6b654d9372b2b8ec6ccf5d8a0eede67c5c361f
+gpt-6-astra,HumanEvalFix,Python/60,gpt-6-astra,accepted,Submitted,8,17038,776,17814,,1ab97a71af35347cee60c3df0b47e1a3f9e7d82d3bb167eaf93965b5718055ab
+gpt-6-astra,HumanEvalFix,Python/67,gpt-6-astra,accepted,Submitted,8,16871,1104,17975,,127abd499273da523a30959da704b24117d6e7800b82cae4cb4c3e70b7b331f8
+gpt-6-astra,HumanEvalFix,Python/73,gpt-6-astra,no_patch,RepeatedFormatError,3,4149,302,4451,,57d62afaba4dbb72f625063708cf601299ebe16be34018ccd990535f6df5745f
+gpt-6-astra,HumanEvalFix,Python/79,gpt-6-astra,accepted,Submitted,9,17485,1103,18588,,6d991f09526946b8cfb3b49fa77de918ede0e45b786955fa362797bf3bc7bc40
+gpt-6-astra,HumanEvalFix,Python/85,gpt-6-astra,accepted,Submitted,11,25308,1388,26696,,ec811ab8dd9dac4cb0e256b558570aad9e19b0d732937172829a22676aa7bb52
+gpt-6-astra,HumanEvalFix,Python/93,gpt-6-astra,accepted,Submitted,10,21245,1105,22350,,9da1cef6c05ed40c07c270e8a234644c4bdd94441fa65e8998c9cf78ecef2491
+gpt-6-astra,SWE-bench Verified,astropy__astropy-13033,gpt-6-astra,no_patch,RepeatedFormatError,3,6087,464,6551,,2181ec0abfa28a8cec8e55c20c28bdf5ca311433bfd60ef9562400c3d28cd24e
+gpt-6-astra,SWE-bench Verified,astropy__astropy-14539,gpt-6-astra,no_patch,LimitsExceeded,40,205312,3500,208812,,5efe518d93e0899b7e35cefea550947597a8639b006b765a94287df2e8215d7a
+gpt-6-astra,SWE-bench Verified,matplotlib__matplotlib-20859,gpt-6-astra,accepted,Submitted,11,42410,1619,44029,,8ecce7e026ff5b0566ec700f051b5ce6cfc0662d6f958f68a3d6ad91c725e82a
+gpt-6-astra,SWE-bench Verified,pylint-dev__pylint-4604,gpt-6-astra,no_patch,RepeatedFormatError,3,4650,397,5047,,73578c2448b0b1ee40852000a648f1bd4ba42f8641cba7a9390ba30687cc726b
+gpt-6-astra,SWE-bench Verified,pylint-dev__pylint-8898,gpt-6-astra,no_patch,RepeatedFormatError,3,6918,478,7396,,f29c6f733865fd74e37fc9210ba2cd3e010d454d1b09e691080f24b9bdb12e32
+gpt-6-astra,SWE-bench Verified,pytest-dev__pytest-7521,gpt-6-astra,no_patch,RepeatedFormatError,3,7254,465,7719,,84af1d174d6ca74804ac84ca8ebd4ef80082ae6f712aff019fecebb31e0170bc
+gpt-6-astra,SWE-bench Verified,pytest-dev__pytest-7571,gpt-6-astra,accepted,Submitted,10,37877,1567,39444,,17f493f1e975601aba23139112b0d5e9a4a6ccde3ff2f79cff55441e4fe94e43
+gpt-6-astra,SWE-bench Verified,scikit-learn__scikit-learn-10844,gpt-6-astra,no_patch,RepeatedFormatError,4,11458,1031,12489,,0f6a1395e520d56d5aef472e6aa467e9f838794c3228ed6651407e23bb65d2fe
+gpt-6-astra,SWE-bench Verified,scikit-learn__scikit-learn-25747,,,,,,,,[Errno 2] No such file or directory: '/private/tmp/token-breadth.ONU0KD/run/repository/gpt-6-astra-scikit-learn__scikit-learn-25747/summary.json',
+gpt-6-astra,SWE-bench Verified,sphinx-doc__sphinx-8548,gpt-6-astra,no_patch,RepeatedFormatError,10,15102,1359,16461,,be0a93cbe8f7d91b2037c5739c1922b694b64234863133b936335980e6aa4143
+gpt-6-astra,SWE-bench Verified,sympy__sympy-13798,gpt-6-astra,accepted,Submitted,15,64500,3036,67536,,3c6fcfdb512f1bf5f903af4a0d1d55f709e9d28dcd696c84bd883835082864cf
+gpt-6-astra,SWE-bench Verified,sympy__sympy-21379,gpt-6-astra,accepted,Submitted,13,55635,1940,57575,,586eb7fd026843c2f684785190ba3eb01f5a793c44625eb682bf0750e26ad2fc
+gpt-6-sol,HumanEvalFix,Python/0,gpt-6-sol,no_patch,RepeatedFormatError,5,7651,2540,10191,,62baf6685c70a2275ffad386148b6d9cc0ea47cef0b96358e10e753cb06cd8d7
+gpt-6-sol,HumanEvalFix,Python/1,,,,,,,,https://api.openai.com/v1/responses returned HTTP 400,
+gpt-6-sol,HumanEvalFix,Python/100,gpt-6-sol,no_patch,RepeatedFormatError,3,4149,504,4653,,0fed9dc3aafdb4927aeca985f6cff9d776e387a886c0969695d42940e3eebeee
+gpt-6-sol,HumanEvalFix,Python/108,gpt-6-sol,no_patch,RepeatedFormatError,3,4149,869,5018,,f5053da10756293b25cef4961810127807474e77fa27734aab675785406f97f3
+gpt-6-sol,HumanEvalFix,Python/115,gpt-6-sol,no_patch,RepeatedFormatError,10,19315,3205,22520,,dc708bf5733782df751865323cd4297b8ef26406e21f8c1979a5dfaa60625847
+gpt-6-sol,HumanEvalFix,Python/12,gpt-6-sol,no_patch,RepeatedFormatError,9,15050,2206,17256,,806606ad9d2fb822ff973e73f20fe2817ec074666f5fcda86b07ca89b56b71a2
+gpt-6-sol,HumanEvalFix,Python/120,gpt-6-sol,no_patch,RepeatedFormatError,8,13888,2476,16364,,c6a5f05503e6d4cce6387ed85297301e5d5c389e3a4f6722f4797d74e8619ccd
+gpt-6-sol,HumanEvalFix,Python/128,gpt-6-sol,accepted,Submitted,9,21591,1092,22683,,74066ffb8ca5dd2f3d255cd11e4b31c875d5bf68549fb0358eb4f18e80ff203e
+gpt-6-sol,HumanEvalFix,Python/137,gpt-6-sol,no_patch,RepeatedFormatError,3,4149,797,4946,,4b76423a18680353de00974807654d3a05c9494d6a6ae7880477b7658d404c7f
+gpt-6-sol,HumanEvalFix,Python/148,gpt-6-sol,no_patch,RepeatedFormatError,5,8137,2003,10140,,db3202d9544859702f54297dcad09c5c8162e4cc7246d0b6ef75fe22d5a1edcb
+gpt-6-sol,HumanEvalFix,Python/160,,,,,,,,[Errno 2] No such file or directory: '/private/tmp/token-breadth.ONU0KD/run/function/gpt-6-sol-humaneval-160/summary.json',
+gpt-6-sol,HumanEvalFix,Python/2,gpt-6-sol,no_patch,RepeatedFormatError,6,8841,3880,12721,,f1f61ed984f9239d881a713ff4d1461de456195918593787b4c6ee57a9d75c89
+gpt-6-sol,HumanEvalFix,Python/20,gpt-6-sol,accepted,Submitted,9,19823,1240,21063,,81e237359a6fbc6e4f9d550b41db72d7a204dfe0a3695bab4c39148ff8f34374
+gpt-6-sol,HumanEvalFix,Python/3,gpt-6-sol,no_patch,RepeatedFormatError,8,13225,1809,15034,,9e0c10e4767075e87093355881c3d3bdf023a728ce1a7421122ae945f0c4a670
+gpt-6-sol,HumanEvalFix,Python/31,gpt-6-sol,no_patch,RepeatedFormatError,3,4149,1342,5491,,fd4f6c5a5b83c34ebe1816222af2a2ea61375820bbf3ec0065e2103a1a24fcb5
+gpt-6-sol,HumanEvalFix,Python/4,gpt-6-sol,no_patch,RepeatedFormatError,5,7549,1883,9432,,ddfc22be35fa0d3682959c0bc2b74365c50ecc834e3ded607c0db92aa2ab2ac0
+gpt-6-sol,HumanEvalFix,Python/45,gpt-6-sol,no_patch,RepeatedFormatError,3,4149,2127,6276,,02d25dac110455620c6bc52797c1c7b969c194b816301647cfc87a8ea84ad3ee
+gpt-6-sol,HumanEvalFix,Python/52,gpt-6-sol,no_patch,RepeatedFormatError,3,4149,505,4654,,b5c5492abc1ee119e7ec69e1748692f30593451e105936fbcc332fa11a1c9edf
+gpt-6-sol,HumanEvalFix,Python/60,gpt-6-sol,no_patch,RepeatedFormatError,3,4149,650,4799,,93490e7adf7bfe9a5d8659108dc84587f9dadacf1f312a82acd92960f34fb62e
+gpt-6-sol,HumanEvalFix,Python/67,,,,,,,,https://api.openai.com/v1/responses returned HTTP 400,
+gpt-6-sol,HumanEvalFix,Python/73,gpt-6-sol,accepted,Submitted,12,28689,2460,31149,,91ab270efb2194e6b69365832521b09e2867e587e4770b12ebf352344bc4df19
+gpt-6-sol,HumanEvalFix,Python/79,gpt-6-sol,no_patch,RepeatedFormatError,3,4149,708,4857,,b97c1792dda70779fe79d379e943615e653be507934e9a1be23d900c937f432b
+gpt-6-sol,HumanEvalFix,Python/85,gpt-6-sol,accepted,Submitted,14,32784,2207,34991,,8c1e9cb1b85dc44aa83b58eb325dc8e91d0c647710f957fa2bb0cc97f65320b0
+gpt-6-sol,HumanEvalFix,Python/93,gpt-6-sol,no_patch,RepeatedFormatError,3,4149,1147,5296,,b30ad8444cc01859afa6f7a413352c8349b3454d14dc74b5d7b227b825c718a1
+gpt-6-sol,SWE-bench Verified,astropy__astropy-13033,gpt-6-sol,no_patch,RepeatedFormatError,3,6087,1594,7681,,f5f9be8c48f68bbcde046e3483a3119ef499b28f88ae2d1ba6b1269c9411cb04
+gpt-6-sol,SWE-bench Verified,astropy__astropy-14539,gpt-6-sol,no_patch,RepeatedFormatError,6,11488,1263,12751,,7811c419d79066a477d0d77a9c0441bd20635456eb607118e1b4e435b90e28b3
+gpt-6-sol,SWE-bench Verified,matplotlib__matplotlib-20859,gpt-6-sol,no_patch,RepeatedFormatError,3,5970,2116,8086,,2f5822d6f99a313f865041b6a4e6fd5420ffe2f0b8d6b75a960780763fb9c028
+gpt-6-sol,SWE-bench Verified,pylint-dev__pylint-4604,gpt-6-sol,no_patch,RepeatedFormatError,6,10468,4827,15295,,8c42c1d1fa3b2d6f03d9315dcb088235daf720179a905ff2661c4d52e875d566
+gpt-6-sol,SWE-bench Verified,pylint-dev__pylint-8898,gpt-6-sol,no_patch,RepeatedFormatError,3,6918,847,7765,,66c157439e1d2ca7a6641fabefb77ffb1d82bfb08fd5f859ab7d7ed70ec4d048
+gpt-6-sol,SWE-bench Verified,pytest-dev__pytest-7521,gpt-6-sol,no_patch,RepeatedFormatError,6,15561,3175,18736,,7837a91857e70e6e8dde632ea27dd78fb1adb4e905b13d2d3ecfc7fce35dceab
+gpt-6-sol,SWE-bench Verified,pytest-dev__pytest-7571,gpt-6-sol,no_patch,RepeatedFormatError,11,30053,1624,31677,,fa2c51f8348de5e530ec718fb9b9ce1c3c6c9d70d55d1a1ed72c8e7fdb21f3f7
+gpt-6-sol,SWE-bench Verified,scikit-learn__scikit-learn-10844,gpt-6-sol,no_patch,RepeatedFormatError,7,17382,3055,20437,,71065cce05a15a5ffcbc918d8220a7d7f195a14317be444e45ee7a56b0d84e74
+gpt-6-sol,SWE-bench Verified,scikit-learn__scikit-learn-25747,gpt-6-sol,no_patch,RepeatedFormatError,3,9132,4543,13675,,bea74cc68d661462a59b7051a5e3cef08bb3c07ad1408695e13a20bdc5724cf5
+gpt-6-sol,SWE-bench Verified,sphinx-doc__sphinx-8548,gpt-6-sol,no_patch,RepeatedFormatError,3,4305,1521,5826,,0c002e817158a5a72d15ef9206835727c359c36efc24a40e5f0ec077e3b9e69a
+gpt-6-sol,SWE-bench Verified,sympy__sympy-13798,gpt-6-sol,no_patch,RepeatedFormatError,7,12293,1226,13519,,04e89bf2869bd0da0f156216a017577b0248f9040b7e1a5052000ffdc3c52578
+gpt-6-sol,SWE-bench Verified,sympy__sympy-21379,gpt-6-sol,no_patch,RepeatedFormatError,3,5421,5330,10751,,0be5a43a8b489c49c11f74e48230c0d9abca3788291b7c2e6daee8f97a6d5fe7
+gpt-6.2-astra,HumanEvalFix,Python/0,gpt-6.2-astra,accepted,Submitted,6,10593,412,11005,,947318d18ec074fdeeda158fd650ad3dcc1403547e8b1e6e00b8001817b39888
+gpt-6.2-astra,HumanEvalFix,Python/1,gpt-6.2-astra,accepted,Submitted,5,8603,294,8897,,2086017c95e4298d49ddb68daead83ae48c0f42bc220393be4fc1580c65d2566
+gpt-6.2-astra,HumanEvalFix,Python/100,gpt-6.2-astra,accepted,Submitted,6,10383,393,10776,,fe969e346da055c2c1b56e4222a381792584e6f6705f440ceb1b0f9a1913b848
+gpt-6.2-astra,HumanEvalFix,Python/108,gpt-6.2-astra,accepted,Submitted,6,10827,407,11234,,ccb8d3193367c34b912adfe19bc0efe46d86ad18939379107fe3cca487856330
+gpt-6.2-astra,HumanEvalFix,Python/115,gpt-6.2-astra,accepted,Submitted,6,11721,478,12199,,6ae2ae7bceae3c6ca41fa839557eb3453e742abeeba82cf77edc7cc60bae6a12
+gpt-6.2-astra,HumanEvalFix,Python/12,gpt-6.2-astra,accepted,Submitted,6,10264,348,10612,,243396a88207d7a980c4e58b34ce56f6278e928608c5d85a7cd6e548d89a7005
+gpt-6.2-astra,HumanEvalFix,Python/120,gpt-6.2-astra,accepted,Submitted,6,10987,433,11420,,145ca278fc2812e6d28ad4f72c8bb892d1fe7d4b4fb4012141ba5ba363518877
+gpt-6.2-astra,HumanEvalFix,Python/128,gpt-6.2-astra,accepted,Submitted,8,16855,718,17573,,5ab1cd1cc2b71f011024dfd5f812ad447f3c98c2d883d3befc0ee4f51303c03e
+gpt-6.2-astra,HumanEvalFix,Python/137,,,,,,,,[Errno 2] No such file or directory: '/private/tmp/token-breadth.ONU0KD/run/function/gpt-6.2-astra-humaneval-137/summary.json',
+gpt-6.2-astra,HumanEvalFix,Python/148,,,,,,,,[Errno 2] No such file or directory: '/private/tmp/token-breadth.ONU0KD/run/function/gpt-6.2-astra-humaneval-148/summary.json',
+gpt-6.2-astra,HumanEvalFix,Python/160,,,,,,,,[Errno 2] No such file or directory: '/private/tmp/token-breadth.ONU0KD/run/function/gpt-6.2-astra-humaneval-160/summary.json',
+gpt-6.2-astra,HumanEvalFix,Python/2,gpt-6.2-astra,accepted,Submitted,5,8233,317,8550,,ab04d0a626dd0755c9cf2568edf5352fbf67c0b2ae417b42662e7a0149afa634
+gpt-6.2-astra,HumanEvalFix,Python/20,gpt-6.2-astra,accepted,Submitted,6,10856,328,11184,,9ff33c10233b09a6743be953b3ad3e17e3925ba33db568a871ebe8bc74af65b9
+gpt-6.2-astra,HumanEvalFix,Python/3,gpt-6.2-astra,accepted,Submitted,5,8371,290,8661,,180de30e462f47717f7093702ffd3d0010c0bc87a17483cd22b4b5e66040a8b0
+gpt-6.2-astra,HumanEvalFix,Python/31,,,,,,,,[Errno 2] No such file or directory: '/private/tmp/token-breadth.ONU0KD/run/function/gpt-6.2-astra-humaneval-31/summary.json',
+gpt-6.2-astra,HumanEvalFix,Python/4,gpt-6.2-astra,accepted,Submitted,6,10195,331,10526,,d517afee92a5199f15cbda22b7bedd49ed4545003fc4d13ff8871c03ae057053
+gpt-6.2-astra,HumanEvalFix,Python/45,gpt-6.2-astra,accepted,Submitted,6,9951,333,10284,,9e6a64d1101fa803d7702deeeccb6289d020748344d80ad0148adfa4904a7fa9
+gpt-6.2-astra,HumanEvalFix,Python/52,gpt-6.2-astra,accepted,Submitted,6,9989,344,10333,,43e4b59d25f28eb7891b5f94a05d638b4a54dee2111a0bdfdd914960664de7a8
+gpt-6.2-astra,HumanEvalFix,Python/60,gpt-6.2-astra,accepted,Submitted,6,9899,315,10214,,61d1eff99a239e56fd4212db0abf5f72045d0717d545a78c965ecadc06d31f2c
+gpt-6.2-astra,HumanEvalFix,Python/67,gpt-6.2-astra,accepted,Submitted,6,10922,403,11325,,c9d5f01f96990f36b898a42063f494868334dd2d86080b79dc273a4da288f774
+gpt-6.2-astra,HumanEvalFix,Python/73,gpt-6.2-astra,accepted,Submitted,6,10735,408,11143,,33f67b6e0688bba629684e0aa752f0af369cc9f97d54cdbbdc677a2e7a640805
+gpt-6.2-astra,HumanEvalFix,Python/79,gpt-6.2-astra,accepted,Submitted,6,10217,319,10536,,1e5bad8e9baee7e0ebe6fe3951ee8983db830c348ab09e75ce21372f21f469e9
+gpt-6.2-astra,HumanEvalFix,Python/85,gpt-6.2-astra,accepted,Submitted,6,10227,415,10642,,1be048bb0ce658f51d4a6910525e0e26a9dcbd53d38677b564951ec9b2663e3f
+gpt-6.2-astra,HumanEvalFix,Python/93,gpt-6.2-astra,accepted,Submitted,6,10339,329,10668,,e404727243ee8f5426c6d28cbaab98638e185ecc3070d3025541827d091742cd
+gpt-6.2-astra,SWE-bench Verified,astropy__astropy-13033,gpt-6.2-astra,accepted,Submitted,11,40867,1094,41961,,ac0c64c02b0f5e0fa9af6ae85dbad46b6c70f776b97d62e2bcd2dc55e0089d12
+gpt-6.2-astra,SWE-bench Verified,astropy__astropy-14539,gpt-6.2-astra,accepted,Submitted,18,86866,3043,89909,,a085a60b0c76d3b8908af2a25f2ebdd24f9f4d5e56a11d10868520404c0d6042
+gpt-6.2-astra,SWE-bench Verified,matplotlib__matplotlib-20859,gpt-6.2-astra,accepted,Submitted,9,32495,991,33486,,ebaf679a4137565e1279a54d4f1e6802f5ea6478256f3274ed9382796a7d3e69
+gpt-6.2-astra,SWE-bench Verified,pylint-dev__pylint-4604,,,,,,,,Independent grade missing for gpt-6.2-astra-pylint-dev__pylint-4604,
+gpt-6.2-astra,SWE-bench Verified,pylint-dev__pylint-8898,,,,,,,,https://api.openai.com/v1/responses did not return a usable response (TimeoutError),
+gpt-6.2-astra,SWE-bench Verified,pytest-dev__pytest-7521,gpt-6.2-astra,accepted,Submitted,9,33053,992,34045,,e10dbc0633f4478638c49cf5066cabad63d634dadd1af77a53241449b7429456
+gpt-6.2-astra,SWE-bench Verified,pytest-dev__pytest-7571,gpt-6.2-astra,accepted,Submitted,7,20390,731,21121,,23cf42810c0f1cf756331451ea821a1f42165dd5cbf321707fb660f228b47c52
+gpt-6.2-astra,SWE-bench Verified,scikit-learn__scikit-learn-10844,gpt-6.2-astra,accepted,Submitted,8,29749,885,30634,,478e0d217d4dfb37e4925c7635bc9b95c66b18e8800becb7dbca4f82c8138a59
+gpt-6.2-astra,SWE-bench Verified,scikit-learn__scikit-learn-25747,gpt-6.2-astra,accepted,Submitted,16,81542,2449,83991,,90e5a39428fb7a2074cf750ec38e549bba18c9d4f6e20106a5d8f0500475d984
+gpt-6.2-astra,SWE-bench Verified,sphinx-doc__sphinx-8548,gpt-6.2-astra,no_patch,RepeatedFormatError,3,4305,546,4851,,5a2691ef80000d633d19ac0cc1a40d9274050762ae697fd23518fbdde5d6fdd0
+gpt-6.2-astra,SWE-bench Verified,sympy__sympy-13798,gpt-6.2-astra,accepted,Submitted,11,49598,1233,50831,,2f20fa234cb788e1bb1bb8bb7dc5766dd0bc07b2ae03628169f3bf0b8d3db151
+gpt-6.2-astra,SWE-bench Verified,sympy__sympy-21379,gpt-6.2-astra,no_patch,RepeatedFormatError,3,5421,1117,6538,,b397e3f6978de343b6e77c963efd06f62101fef2e41f686ace422497659a34f2
+gpt-6.2-sol,HumanEvalFix,Python/0,gpt-6.2-sol,accepted,Submitted,7,14391,617,15008,,63a642837ef301754c0acebd9693ac19ebc72a9cba5321879f1c7897ce43bdb3
+gpt-6.2-sol,HumanEvalFix,Python/1,gpt-6.2-sol,accepted,Submitted,7,13867,534,14401,,9980587185617ba9e9757d360cb7b9c365c4c2b49cdecf3ec1d295203dda969a
+gpt-6.2-sol,HumanEvalFix,Python/100,,,,,,,,[Errno 2] No such file or directory: '/private/tmp/token-breadth.ONU0KD/run/function/gpt-6.2-sol-humaneval-100/summary.json',
+gpt-6.2-sol,HumanEvalFix,Python/108,,,,,,,,[Errno 2] No such file or directory: '/private/tmp/token-breadth.ONU0KD/run/function/gpt-6.2-sol-humaneval-108/summary.json',
+gpt-6.2-sol,HumanEvalFix,Python/115,,,,,,,,[Errno 2] No such file or directory: '/private/tmp/token-breadth.ONU0KD/run/function/gpt-6.2-sol-humaneval-115/summary.json',
+gpt-6.2-sol,HumanEvalFix,Python/12,gpt-6.2-sol,accepted,Submitted,7,13515,430,13945,,957c5d409e753434f5669dc3c81ec68b4f92b3a097ab24914a07234d7db348f3
+gpt-6.2-sol,HumanEvalFix,Python/120,,,,,,,,[Errno 2] No such file or directory: '/private/tmp/token-breadth.ONU0KD/run/function/gpt-6.2-sol-humaneval-120/summary.json',
+gpt-6.2-sol,HumanEvalFix,Python/128,,,,,,,,[Errno 2] No such file or directory: '/private/tmp/token-breadth.ONU0KD/run/function/gpt-6.2-sol-humaneval-128/summary.json',
+gpt-6.2-sol,HumanEvalFix,Python/137,,,,,,,,[Errno 2] No such file or directory: '/private/tmp/token-breadth.ONU0KD/run/function/gpt-6.2-sol-humaneval-137/summary.json',
+gpt-6.2-sol,HumanEvalFix,Python/148,,,,,,,,[Errno 2] No such file or directory: '/private/tmp/token-breadth.ONU0KD/run/function/gpt-6.2-sol-humaneval-148/summary.json',
+gpt-6.2-sol,HumanEvalFix,Python/160,,,,,,,,[Errno 2] No such file or directory: '/private/tmp/token-breadth.ONU0KD/run/function/gpt-6.2-sol-humaneval-160/summary.json',
+gpt-6.2-sol,HumanEvalFix,Python/2,gpt-6.2-sol,accepted,Submitted,7,12409,439,12848,,ea3eccb900b13bd4cd68dc6af62e32735bf708739604ae8c076536462a32a5d5
+gpt-6.2-sol,HumanEvalFix,Python/20,gpt-6.2-sol,accepted,Submitted,7,15466,531,15997,,5cdce8c570e50cb1635285084675b53a22adddb0cdd31e5e7aea5fbb4e84c24a
+gpt-6.2-sol,HumanEvalFix,Python/3,gpt-6.2-sol,accepted,Submitted,9,16043,816,16859,,3c218baff38bc6446bd2955d61d6611bb666c46d225fe83ccaa3df553220a7c3
+gpt-6.2-sol,HumanEvalFix,Python/31,gpt-6.2-sol,no_patch,RepeatedFormatError,4,6190,585,6775,,679c216dcf4713f633ea15c6ad47e82f322496bc01d9c6295350da8ab139659e
+gpt-6.2-sol,HumanEvalFix,Python/4,gpt-6.2-sol,accepted,Submitted,8,15113,719,15832,,05f4869db0af71fc4905d742257a71093d063e7f68f92c3dbc1ff20072561a65
+gpt-6.2-sol,HumanEvalFix,Python/45,,,,,,,,[Errno 2] No such file or directory: '/private/tmp/token-breadth.ONU0KD/run/function/gpt-6.2-sol-humaneval-45/summary.json',
+gpt-6.2-sol,HumanEvalFix,Python/52,,,,,,,,[Errno 2] No such file or directory: '/private/tmp/token-breadth.ONU0KD/run/function/gpt-6.2-sol-humaneval-52/summary.json',
+gpt-6.2-sol,HumanEvalFix,Python/60,gpt-6.2-sol,accepted,Submitted,7,13085,426,13511,,cfbf4295544cf9a46f1691bfb46bb47ca59799c2171c80964f1cf37afd3ebba9
+gpt-6.2-sol,HumanEvalFix,Python/67,gpt-6.2-sol,accepted,Submitted,8,15339,705,16044,,4d43832cc0458822380f812dc6296428279b0caba5f9f068c5dd0bde5596a3b5
+gpt-6.2-sol,HumanEvalFix,Python/73,gpt-6.2-sol,accepted,Submitted,8,15237,796,16033,,1b087114c36602bf8b87454b241c010268ae282c0cbcf89c9b4e8911d4a41cb7
+gpt-6.2-sol,HumanEvalFix,Python/79,gpt-6.2-sol,no_patch,LimitsExceeded,40,192834,5430,198264,,7bf6b90d24ebf8c6dce6e69b91a15e77c18f2afdc629eff34998d4009d5ef911
+gpt-6.2-sol,HumanEvalFix,Python/85,,,,,,,,[Errno 2] No such file or directory: '/private/tmp/token-breadth.ONU0KD/run/function/gpt-6.2-sol-humaneval-85/summary.json',
+gpt-6.2-sol,HumanEvalFix,Python/93,,,,,,,,[Errno 2] No such file or directory: '/private/tmp/token-breadth.ONU0KD/run/function/gpt-6.2-sol-humaneval-93/summary.json',
+gpt-6.2-sol,SWE-bench Verified,astropy__astropy-13033,gpt-6.2-sol,rejected,Submitted,17,71351,2332,73683,,fcb8d05e5b469f7c9e70283dd336db521a2421bde62fabf3dfbf34c7f327a450
+gpt-6.2-sol,SWE-bench Verified,astropy__astropy-14539,gpt-6.2-sol,no_patch,RepeatedFormatError,8,26923,903,27826,,32383ea6728556329484cae5b94c4f2ed58582bc78d20a2188e866af06a3e2d2
+gpt-6.2-sol,SWE-bench Verified,matplotlib__matplotlib-20859,gpt-6.2-sol,accepted,Submitted,17,74755,3640,78395,,7e22dd743b8168559eed7f7529fdeef6105d0ae75d362367e60dc4a05760526b
+gpt-6.2-sol,SWE-bench Verified,pylint-dev__pylint-4604,gpt-6.2-sol,no_patch,RepeatedFormatError,9,30243,1105,31348,,57e9f20e7a689f728dba3ce7b42d7b010e137343d71e2adbfabcc8e5a194ee79
+gpt-6.2-sol,SWE-bench Verified,pylint-dev__pylint-8898,gpt-6.2-sol,no_patch,RepeatedFormatError,9,35004,1453,36457,,f06b0f9f38a6b05a34e742e98e1d056cacc456fc01b3b198c23091f66676cee4
+gpt-6.2-sol,SWE-bench Verified,pytest-dev__pytest-7521,gpt-6.2-sol,accepted,Submitted,10,40853,1098,41951,,72645062fcb936f6bf41e367223b1cb5622f9ff1947e421f1aff65d1ed3e8daa
+gpt-6.2-sol,SWE-bench Verified,pytest-dev__pytest-7571,gpt-6.2-sol,accepted,Submitted,15,54663,1980,56643,,085e3dde08a95766d0df72f332572c87ba4544f2fad26e5ce2c27b0bc89370d5
+gpt-6.2-sol,SWE-bench Verified,scikit-learn__scikit-learn-10844,gpt-6.2-sol,accepted,Submitted,10,41256,1279,42535,,e7f7b2fb85be811e7ca1eeff9829755c8ec5859da85deb2c10fb34766aecd87c
+gpt-6.2-sol,SWE-bench Verified,scikit-learn__scikit-learn-25747,gpt-6.2-sol,no_patch,RepeatedFormatError,19,81463,2575,84038,,c020008bf44fad5e9d0f4df43471c611c0051f433a88d1ea91069f18e8dda39a
+gpt-6.2-sol,SWE-bench Verified,sphinx-doc__sphinx-8548,gpt-6.2-sol,no_patch,LimitsExceeded,40,78874,4076,82950,,d67857ee7c74968e4e0751d5a7d91f721ac2d0f9626938bb3369ad0c36380399
+gpt-6.2-sol,SWE-bench Verified,sympy__sympy-13798,gpt-6.2-sol,accepted,Submitted,15,65339,2257,67596,,be31d6e28d6c1aeaeb044f50f6fb8f612be65946d9a543216d730b22b3fe5d0a
+gpt-6.2-sol,SWE-bench Verified,sympy__sympy-21379,gpt-6.2-sol,no_patch,RepeatedFormatError,12,54213,2548,56761,,cc76f8b59cb89fed1a20f69d3c052337b43541ece0245017f9ad222cd6919112

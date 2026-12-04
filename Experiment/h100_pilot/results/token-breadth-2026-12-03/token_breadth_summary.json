@@ -1,0 +1,555 @@
+{
+  "overall": {
+    "assigned": 504,
+    "complete": 418,
+    "accepted": 268,
+    "calls": 4318,
+    "median_input": 18481.0,
+    "median_generated": 1556.0,
+    "versions": {
+      "claude-opus-4-8": 33,
+      "claude-opus-5-5": 33,
+      "claude-sonnet-5-5": 34,
+      "gemini-3.1-pro-preview": 27,
+      "gemini-3.6-flash": 31,
+      "gemini-4-carbon": 23,
+      "gemini-4-hydrogen": 35,
+      "gemini-4-neon": 33,
+      "gpt-5.4-2026-03-05": 24,
+      "gpt-5.6-sol": 24,
+      "gpt-6-astra": 34,
+      "gpt-6-sol": 33,
+      "gpt-6.2-astra": 30,
+      "gpt-6.2-sol": 24
+    },
+    "outcomes": {
+      "accepted": 268,
+      "incomplete": 86,
+      "rejected": 11,
+      "no_patch": 139
+    }
+  },
+  "models": {
+    "gpt-6.2-astra": {
+      "SWE-bench Verified": {
+        "assigned": 12,
+        "complete": 10,
+        "accepted": 8,
+        "calls": 95,
+        "median_input": 32774.0,
+        "median_generated": 1043.0,
+        "versions": {
+          "gpt-6.2-astra": 10
+        },
+        "outcomes": {
+          "accepted": 8,
+          "incomplete": 2,
+          "no_patch": 2
+        }
+      },
+      "HumanEvalFix": {
+        "assigned": 24,
+        "complete": 20,
+        "accepted": 20,
+        "calls": 119,
+        "median_input": 10301.5,
+        "median_generated": 346.0,
+        "versions": {
+          "gpt-6.2-astra": 20
+        },
+        "outcomes": {
+          "accepted": 20,
+          "incomplete": 4
+        }
+      }
+    },
+    "gpt-6.2-sol": {
+      "SWE-bench Verified": {
+        "assigned": 12,
+        "complete": 12,
+        "accepted": 5,
+        "calls": 181,
+        "median_input": 54438.0,
+        "median_generated": 2118.5,
+        "versions": {
+          "gpt-6.2-sol": 12
+        },
+        "outcomes": {
+          "accepted": 5,
+          "rejected": 1,
+          "no_patch": 6
+        }
+      },
+      "HumanEvalFix": {
+        "assigned": 24,
+        "complete": 12,
+        "accepted": 10,
+        "calls": 119,
+        "median_input": 14752.0,
+        "median_generated": 601.0,
+        "versions": {
+          "gpt-6.2-sol": 12
+        },
+        "outcomes": {
+          "accepted": 10,
+          "no_patch": 2,
+          "incomplete": 12
+        }
+      }
+    },
+    "gpt-6-astra": {
+      "SWE-bench Verified": {
+        "assigned": 12,
+        "complete": 11,
+        "accepted": 4,
+        "calls": 115,
+        "median_input": 15102,
+        "median_generated": 1359,
+        "versions": {
+          "gpt-6-astra": 11
+        },
+        "outcomes": {
+          "no_patch": 7,
+          "accepted": 4,
+          "incomplete": 1
+        }
+      },
+      "HumanEvalFix": {
+        "assigned": 24,
+        "complete": 23,
+        "accepted": 20,
+        "calls": 194,
+        "median_input": 17485,
+        "median_generated": 1104,
+        "versions": {
+          "gpt-6-astra": 23
+        },
+        "outcomes": {
+          "accepted": 20,
+          "no_patch": 3,
+          "incomplete": 1
+        }
+      }
+    },
+    "gpt-6-sol": {
+      "SWE-bench Verified": {
+        "assigned": 12,
+        "complete": 12,
+        "accepted": 0,
+        "calls": 61,
+        "median_input": 9800.0,
+        "median_generated": 1870.0,
+        "versions": {
+          "gpt-6-sol": 12
+        },
+        "outcomes": {
+          "no_patch": 12
+        }
+      },
+      "HumanEvalFix": {
+        "assigned": 24,
+        "complete": 21,
+        "accepted": 4,
+        "calls": 127,
+        "median_input": 7651,
+        "median_generated": 1809,
+        "versions": {
+          "gpt-6-sol": 21
+        },
+        "outcomes": {
+          "no_patch": 17,
+          "incomplete": 3,
+          "accepted": 4
+        }
+      }
+    },
+    "gpt-5.6-sol": {
+      "SWE-bench Verified": {
+        "assigned": 12,
+        "complete": 10,
+        "accepted": 3,
+        "calls": 97,
+        "median_input": 32428.5,
+        "median_generated": 5478.0,
+        "versions": {
+          "gpt-5.6-sol": 10
+        },
+        "outcomes": {
+          "accepted": 3,
+          "no_patch": 7,
+          "incomplete": 2
+        }
+      },
+      "HumanEvalFix": {
+        "assigned": 24,
+        "complete": 14,
+        "accepted": 11,
+        "calls": 142,
+        "median_input": 24062.5,
+        "median_generated": 2422.5,
+        "versions": {
+          "gpt-5.6-sol": 14
+        },
+        "outcomes": {
+          "accepted": 11,
+          "incomplete": 10,
+          "no_patch": 3
+        }
+      }
+    },
+    "gpt-5.4": {
+      "SWE-bench Verified": {
+        "assigned": 12,
+        "complete": 6,
+        "accepted": 3,
+        "calls": 123,
+        "median_input": 70529.5,
+        "median_generated": 5153.0,
+        "versions": {
+          "gpt-5.4-2026-03-05": 6
+        },
+        "outcomes": {
+          "incomplete": 6,
+          "rejected": 3,
+          "accepted": 3
+        }
+      },
+      "HumanEvalFix": {
+        "assigned": 24,
+        "complete": 18,
+        "accepted": 18,
+        "calls": 197,
+        "median_input": 25685.5,
+        "median_generated": 1712.5,
+        "versions": {
+          "gpt-5.4-2026-03-05": 18
+        },
+        "outcomes": {
+          "accepted": 18,
+          "incomplete": 6
+        }
+      }
+    },
+    "claude-opus-5-5": {
+      "SWE-bench Verified": {
+        "assigned": 12,
+        "complete": 10,
+        "accepted": 9,
+        "calls": 79,
+        "median_input": 28468.5,
+        "median_generated": 1470.0,
+        "versions": {
+          "claude-opus-5-5": 10
+        },
+        "outcomes": {
+          "accepted": 9,
+          "incomplete": 2,
+          "no_patch": 1
+        }
+      },
+      "HumanEvalFix": {
+        "assigned": 24,
+        "complete": 23,
+        "accepted": 23,
+        "calls": 92,
+        "median_input": 7445,
+        "median_generated": 421,
+        "versions": {
+          "claude-opus-5-5": 23
+        },
+        "outcomes": {
+          "accepted": 23,
+          "incomplete": 1
+        }
+      }
+    },
+    "claude-sonnet-5-5": {
+      "SWE-bench Verified": {
+        "assigned": 12,
+        "complete": 11,
+        "accepted": 6,
+        "calls": 106,
+        "median_input": 29160,
+        "median_generated": 1927,
+        "versions": {
+          "claude-sonnet-5-5": 11
+        },
+        "outcomes": {
+          "accepted": 6,
+          "rejected": 3,
+          "incomplete": 1,
+          "no_patch": 2
+        }
+      },
+      "HumanEvalFix": {
+        "assigned": 24,
+        "complete": 23,
+        "accepted": 20,
+        "calls": 144,
+        "median_input": 7471,
+        "median_generated": 337,
+        "versions": {
+          "claude-sonnet-5-5": 23
+        },
+        "outcomes": {
+          "accepted": 20,
+          "no_patch": 3,
+          "incomplete": 1
+        }
+      }
+    },
+    "claude-opus-4-8": {
+      "SWE-bench Verified": {
+        "assigned": 12,
+        "complete": 10,
+        "accepted": 6,
+        "calls": 144,
+        "median_input": 46094.0,
+        "median_generated": 2175.0,
+        "versions": {
+          "claude-opus-4-8": 10
+        },
+        "outcomes": {
+          "accepted": 6,
+          "rejected": 2,
+          "incomplete": 2,
+          "no_patch": 2
+        }
+      },
+      "HumanEvalFix": {
+        "assigned": 24,
+        "complete": 23,
+        "accepted": 23,
+        "calls": 123,
+        "median_input": 10343,
+        "median_generated": 359,
+        "versions": {
+          "claude-opus-4-8": 23
+        },
+        "outcomes": {
+          "accepted": 23,
+          "incomplete": 1
+        }
+      }
+    },
+    "gemini-4-carbon": {
+      "SWE-bench Verified": {
+        "assigned": 12,
+        "complete": 7,
+        "accepted": 0,
+        "calls": 219,
+        "median_input": 103094,
+        "median_generated": 1820,
+        "versions": {
+          "gemini-4-carbon": 7
+        },
+        "outcomes": {
+          "no_patch": 7,
+          "incomplete": 5
+        }
+      },
+      "HumanEvalFix": {
+        "assigned": 24,
+        "complete": 16,
+        "accepted": 16,
+        "calls": 127,
+        "median_input": 21637.0,
+        "median_generated": 878.5,
+        "versions": {
+          "gemini-4-carbon": 16
+        },
+        "outcomes": {
+          "incomplete": 8,
+          "accepted": 16
+        }
+      }
+    },
+    "gemini-4-neon": {
+      "SWE-bench Verified": {
+        "assigned": 12,
+        "complete": 10,
+        "accepted": 0,
+        "calls": 113,
+        "median_input": 27089.0,
+        "median_generated": 11312.5,
+        "versions": {
+          "gemini-4-neon": 10
+        },
+        "outcomes": {
+          "no_patch": 10,
+          "incomplete": 2
+        }
+      },
+      "HumanEvalFix": {
+        "assigned": 24,
+        "complete": 23,
+        "accepted": 22,
+        "calls": 165,
+        "median_input": 18122,
+        "median_generated": 3962,
+        "versions": {
+          "gemini-4-neon": 23
+        },
+        "outcomes": {
+          "accepted": 22,
+          "no_patch": 1,
+          "incomplete": 1
+        }
+      }
+    },
+    "gemini-4-hydrogen": {
+      "SWE-bench Verified": {
+        "assigned": 12,
+        "complete": 12,
+        "accepted": 0,
+        "calls": 41,
+        "median_input": 7257.0,
+        "median_generated": 5373.0,
+        "versions": {
+          "gemini-4-hydrogen": 12
+        },
+        "outcomes": {
+          "no_patch": 12
+        }
+      },
+      "HumanEvalFix": {
+        "assigned": 24,
+        "complete": 23,
+        "accepted": 0,
+        "calls": 144,
+        "median_input": 8868,
+        "median_generated": 8195,
+        "versions": {
+          "gemini-4-hydrogen": 23
+        },
+        "outcomes": {
+          "no_patch": 23,
+          "incomplete": 1
+        }
+      }
+    },
+    "gemini-3.6-flash": {
+      "SWE-bench Verified": {
+        "assigned": 12,
+        "complete": 12,
+        "accepted": 0,
+        "calls": 450,
+        "median_input": 213867.0,
+        "median_generated": 7809.0,
+        "versions": {
+          "gemini-3.6-flash": 12
+        },
+        "outcomes": {
+          "no_patch": 12
+        }
+      },
+      "HumanEvalFix": {
+        "assigned": 24,
+        "complete": 19,
+        "accepted": 16,
+        "calls": 434,
+        "median_input": 94965,
+        "median_generated": 4429,
+        "versions": {
+          "gemini-3.6-flash": 19
+        },
+        "outcomes": {
+          "accepted": 16,
+          "no_patch": 3,
+          "incomplete": 5
+        }
+      }
+    },
+    "gemini-3.1-pro-preview": {
+      "SWE-bench Verified": {
+        "assigned": 12,
+        "complete": 11,
+        "accepted": 5,
+        "calls": 251,
+        "median_input": 90738,
+        "median_generated": 4580,
+        "versions": {
+          "gemini-3.1-pro-preview": 11
+        },
+        "outcomes": {
+          "accepted": 5,
+          "no_patch": 4,
+          "rejected": 2,
+          "incomplete": 1
+        }
+      },
+      "HumanEvalFix": {
+        "assigned": 24,
+        "complete": 16,
+        "accepted": 16,
+        "calls": 116,
+        "median_input": 14223.5,
+        "median_generated": 1684.5,
+        "versions": {
+          "gemini-3.1-pro-preview": 16
+        },
+        "outcomes": {
+          "incomplete": 8,
+          "accepted": 16
+        }
+      }
+    }
+  },
+  "complete_cases_on_all_endpoints": {
+    "SWE-bench Verified": [
+      "scikit-learn__scikit-learn-10844",
+      "astropy__astropy-14539"
+    ],
+    "HumanEvalFix": [
+      "Python/4"
+    ]
+  },
+  "resource_ledger": {
+    "responses": 4594,
+    "input_tokens": 17639478,
+    "generated_tokens": 1390046
+  },
+  "observed_cases": {
+    "SWE-bench Verified": [
+      "pytest-dev__pytest-7521",
+      "pytest-dev__pytest-7571",
+      "astropy__astropy-13033",
+      "scikit-learn__scikit-learn-10844",
+      "astropy__astropy-14539",
+      "pylint-dev__pylint-4604",
+      "pylint-dev__pylint-8898",
+      "scikit-learn__scikit-learn-25747",
+      "matplotlib__matplotlib-20859",
+      "sphinx-doc__sphinx-8548",
+      "sympy__sympy-13798",
+      "sympy__sympy-21379"
+    ],
+    "HumanEvalFix": [
+      "Python/0",
+      "Python/1",
+      "Python/2",
+      "Python/3",
+      "Python/4",
+      "Python/12",
+      "Python/20",
+      "Python/31",
+      "Python/45",
+      "Python/52",
+      "Python/60",
+      "Python/67",
+      "Python/73",
+      "Python/79",
+      "Python/85",
+      "Python/93",
+      "Python/100",
+      "Python/108",
+      "Python/115",
+      "Python/120",
+      "Python/128",
+      "Python/137",
+      "Python/148"
+    ]
+  },
+  "recovered_cleanup_attempts": 15,
+  "fixture_preflight_retries": 38
+}

@@ -1,0 +1,1508 @@
+{
+  "models": {
+    "gpt-6.2-astra": {
+      "suites": {
+        "SWE-bench Verified": {
+          "assigned": 10,
+          "complete": 10,
+          "verified_calls": 89,
+          "accepted": 10,
+          "median_calls_per_attempt": 9.0,
+          "median_input_per_call": 3797.3611111111113,
+          "median_tokens_per_attempt": 32906.5,
+          "terminal_states": {
+            "Submitted": 10
+          },
+          "returned_versions": {
+            "gpt-6.2-astra": 10
+          },
+          "new": {
+            "assigned": 4,
+            "complete": 4,
+            "verified_calls": 35,
+            "accepted": 4,
+            "median_calls_per_attempt": 8.5,
+            "median_input_per_call": 3783.7986111111113,
+            "median_tokens_per_attempt": 32906.5,
+            "terminal_states": {
+              "Submitted": 4
+            },
+            "returned_versions": {
+              "gpt-6.2-astra": 4
+            },
+            "all_logged_responses": 35,
+            "verified_responses_in_incomplete_attempts": 0
+          },
+          "fixed_matched_wave": {
+            "assigned": 4,
+            "complete": 4,
+            "verified_calls": 35,
+            "accepted": 4,
+            "median_calls_per_attempt": 8.5,
+            "median_input_per_call": 3783.7986111111113,
+            "median_tokens_per_attempt": 32906.5,
+            "terminal_states": {
+              "Submitted": 4
+            },
+            "returned_versions": {
+              "gpt-6.2-astra": 4
+            }
+          }
+        },
+        "HumanEvalFix": {
+          "assigned": 18,
+          "complete": 18,
+          "verified_calls": 101,
+          "accepted": 18,
+          "median_calls_per_attempt": 6.0,
+          "median_input_per_call": 1743.3333333333335,
+          "median_tokens_per_attempt": 10807.5,
+          "terminal_states": {
+            "Submitted": 18
+          },
+          "returned_versions": {
+            "gpt-6.2-astra": 18
+          },
+          "new": {
+            "assigned": 12,
+            "complete": 12,
+            "verified_calls": 68,
+            "accepted": 12,
+            "median_calls_per_attempt": 6.0,
+            "median_input_per_call": 1743.3333333333335,
+            "median_tokens_per_attempt": 10807.5,
+            "terminal_states": {
+              "Submitted": 12
+            },
+            "returned_versions": {
+              "gpt-6.2-astra": 12
+            },
+            "all_logged_responses": 68,
+            "verified_responses_in_incomplete_attempts": 0
+          },
+          "fixed_matched_wave": {
+            "assigned": 4,
+            "complete": 4,
+            "verified_calls": 23,
+            "accepted": 4,
+            "median_calls_per_attempt": 6.0,
+            "median_input_per_call": 1709.5,
+            "median_tokens_per_attempt": 10573.5,
+            "terminal_states": {
+              "Submitted": 4
+            },
+            "returned_versions": {
+              "gpt-6.2-astra": 4
+            }
+          }
+        }
+      },
+      "new_verified_calls": 103,
+      "targets_met": true
+    },
+    "gpt-6.2-sol": {
+      "suites": {
+        "SWE-bench Verified": {
+          "assigned": 10,
+          "complete": 10,
+          "verified_calls": 115,
+          "accepted": 8,
+          "median_calls_per_attempt": 12.0,
+          "median_input_per_call": 3892.410714285714,
+          "median_tokens_per_attempt": 49827.5,
+          "terminal_states": {
+            "RepeatedFormatError": 1,
+            "Submitted": 9
+          },
+          "returned_versions": {
+            "gpt-6.2-sol": 10
+          },
+          "new": {
+            "assigned": 4,
+            "complete": 4,
+            "verified_calls": 53,
+            "accepted": 3,
+            "median_calls_per_attempt": 13.0,
+            "median_input_per_call": 4099.416666666666,
+            "median_tokens_per_attempt": 58537.5,
+            "terminal_states": {
+              "Submitted": 4
+            },
+            "returned_versions": {
+              "gpt-6.2-sol": 4
+            },
+            "all_logged_responses": 53,
+            "verified_responses_in_incomplete_attempts": 0
+          },
+          "fixed_matched_wave": {
+            "assigned": 4,
+            "complete": 4,
+            "verified_calls": 53,
+            "accepted": 3,
+            "median_calls_per_attempt": 13.0,
+            "median_input_per_call": 4099.416666666666,
+            "median_tokens_per_attempt": 58537.5,
+            "terminal_states": {
+              "Submitted": 4
+            },
+            "returned_versions": {
+              "gpt-6.2-sol": 4
+            }
+          }
+        },
+        "HumanEvalFix": {
+          "assigned": 14,
+          "complete": 14,
+          "verified_calls": 105,
+          "accepted": 14,
+          "median_calls_per_attempt": 7.0,
+          "median_input_per_call": 1906.017857142857,
+          "median_tokens_per_attempt": 14384.0,
+          "terminal_states": {
+            "Submitted": 14
+          },
+          "returned_versions": {
+            "gpt-6.2-sol": 14
+          },
+          "new": {
+            "assigned": 8,
+            "complete": 8,
+            "verified_calls": 60,
+            "accepted": 8,
+            "median_calls_per_attempt": 7.0,
+            "median_input_per_call": 1903.955357142857,
+            "median_tokens_per_attempt": 14022.5,
+            "terminal_states": {
+              "Submitted": 8
+            },
+            "returned_versions": {
+              "gpt-6.2-sol": 8
+            },
+            "all_logged_responses": 60,
+            "verified_responses_in_incomplete_attempts": 0
+          },
+          "fixed_matched_wave": {
+            "assigned": 4,
+            "complete": 4,
+            "verified_calls": 31,
+            "accepted": 4,
+            "median_calls_per_attempt": 7.5,
+            "median_input_per_call": 1903.955357142857,
+            "median_tokens_per_attempt": 14809.5,
+            "terminal_states": {
+              "Submitted": 4
+            },
+            "returned_versions": {
+              "gpt-6.2-sol": 4
+            }
+          }
+        }
+      },
+      "new_verified_calls": 113,
+      "targets_met": true
+    },
+    "gpt-6-astra": {
+      "suites": {
+        "SWE-bench Verified": {
+          "assigned": 10,
+          "complete": 10,
+          "verified_calls": 63,
+          "accepted": 3,
+          "median_calls_per_attempt": 3.0,
+          "median_input_per_call": 2029.0,
+          "median_tokens_per_attempt": 6531.0,
+          "terminal_states": {
+            "RepeatedFormatError": 7,
+            "Submitted": 3
+          },
+          "returned_versions": {
+            "gpt-6-astra": 10
+          },
+          "new": {
+            "assigned": 4,
+            "complete": 4,
+            "verified_calls": 26,
+            "accepted": 1,
+            "median_calls_per_attempt": 3.0,
+            "median_input_per_call": 1979.0,
+            "median_tokens_per_attempt": 6383.0,
+            "terminal_states": {
+              "Submitted": 1,
+              "RepeatedFormatError": 3
+            },
+            "returned_versions": {
+              "gpt-6-astra": 4
+            },
+            "all_logged_responses": 26,
+            "verified_responses_in_incomplete_attempts": 0
+          },
+          "fixed_matched_wave": {
+            "assigned": 4,
+            "complete": 4,
+            "verified_calls": 26,
+            "accepted": 1,
+            "median_calls_per_attempt": 3.0,
+            "median_input_per_call": 1979.0,
+            "median_tokens_per_attempt": 6383.0,
+            "terminal_states": {
+              "Submitted": 1,
+              "RepeatedFormatError": 3
+            },
+            "returned_versions": {
+              "gpt-6-astra": 4
+            }
+          }
+        },
+        "HumanEvalFix": {
+          "assigned": 18,
+          "complete": 18,
+          "verified_calls": 129,
+          "accepted": 12,
+          "median_calls_per_attempt": 8.0,
+          "median_input_per_call": 1983.8875,
+          "median_tokens_per_attempt": 17900.5,
+          "terminal_states": {
+            "RepeatedFormatError": 6,
+            "Submitted": 12
+          },
+          "returned_versions": {
+            "gpt-6-astra": 18
+          },
+          "new": {
+            "assigned": 12,
+            "complete": 12,
+            "verified_calls": 89,
+            "accepted": 8,
+            "median_calls_per_attempt": 9.0,
+            "median_input_per_call": 1959.7,
+            "median_tokens_per_attempt": 19383.0,
+            "terminal_states": {
+              "RepeatedFormatError": 4,
+              "Submitted": 8
+            },
+            "returned_versions": {
+              "gpt-6-astra": 12
+            },
+            "all_logged_responses": 89,
+            "verified_responses_in_incomplete_attempts": 0
+          },
+          "fixed_matched_wave": {
+            "assigned": 4,
+            "complete": 4,
+            "verified_calls": 31,
+            "accepted": 3,
+            "median_calls_per_attempt": 8.5,
+            "median_input_per_call": 2050.0454545454545,
+            "median_tokens_per_attempt": 18600.0,
+            "terminal_states": {
+              "RepeatedFormatError": 1,
+              "Submitted": 3
+            },
+            "returned_versions": {
+              "gpt-6-astra": 4
+            }
+          }
+        }
+      },
+      "new_verified_calls": 115,
+      "targets_met": true
+    },
+    "gpt-6-sol": {
+      "suites": {
+        "SWE-bench Verified": {
+          "assigned": 10,
+          "complete": 10,
+          "verified_calls": 51,
+          "accepted": 0,
+          "median_calls_per_attempt": 4.0,
+          "median_input_per_call": 2399.8650793650795,
+          "median_tokens_per_attempt": 12201.0,
+          "terminal_states": {
+            "RepeatedFormatError": 10
+          },
+          "returned_versions": {
+            "gpt-6-sol": 10
+          },
+          "new": {
+            "assigned": 4,
+            "complete": 4,
+            "verified_calls": 26,
+            "accepted": 0,
+            "median_calls_per_attempt": 7.0,
+            "median_input_per_call": 2412.722222222222,
+            "median_tokens_per_attempt": 19638.0,
+            "terminal_states": {
+              "RepeatedFormatError": 4
+            },
+            "returned_versions": {
+              "gpt-6-sol": 4
+            },
+            "all_logged_responses": 26,
+            "verified_responses_in_incomplete_attempts": 0
+          },
+          "fixed_matched_wave": {
+            "assigned": 4,
+            "complete": 4,
+            "verified_calls": 26,
+            "accepted": 0,
+            "median_calls_per_attempt": 7.0,
+            "median_input_per_call": 2412.722222222222,
+            "median_tokens_per_attempt": 19638.0,
+            "terminal_states": {
+              "RepeatedFormatError": 4
+            },
+            "returned_versions": {
+              "gpt-6-sol": 4
+            }
+          }
+        },
+        "HumanEvalFix": {
+          "assigned": 18,
+          "complete": 18,
+          "verified_calls": 122,
+          "accepted": 5,
+          "median_calls_per_attempt": 4.5,
+          "median_input_per_call": 1528.4,
+          "median_tokens_per_attempt": 8847.5,
+          "terminal_states": {
+            "Submitted": 5,
+            "RepeatedFormatError": 13
+          },
+          "returned_versions": {
+            "gpt-6-sol": 18
+          },
+          "new": {
+            "assigned": 12,
+            "complete": 12,
+            "verified_calls": 75,
+            "accepted": 3,
+            "median_calls_per_attempt": 4.5,
+            "median_input_per_call": 1528.4,
+            "median_tokens_per_attempt": 8847.5,
+            "terminal_states": {
+              "Submitted": 3,
+              "RepeatedFormatError": 9
+            },
+            "returned_versions": {
+              "gpt-6-sol": 12
+            },
+            "all_logged_responses": 75,
+            "verified_responses_in_incomplete_attempts": 0
+          },
+          "fixed_matched_wave": {
+            "assigned": 4,
+            "complete": 4,
+            "verified_calls": 30,
+            "accepted": 1,
+            "median_calls_per_attempt": 8.0,
+            "median_input_per_call": 1631.3090909090909,
+            "median_tokens_per_attempt": 15640.5,
+            "terminal_states": {
+              "Submitted": 1,
+              "RepeatedFormatError": 3
+            },
+            "returned_versions": {
+              "gpt-6-sol": 4
+            }
+          }
+        }
+      },
+      "new_verified_calls": 101,
+      "targets_met": true
+    },
+    "gpt-5.6-sol": {
+      "suites": {
+        "SWE-bench Verified": {
+          "assigned": 10,
+          "complete": 10,
+          "verified_calls": 192,
+          "accepted": 8,
+          "median_calls_per_attempt": 16.5,
+          "median_input_per_call": 4029.06891025641,
+          "median_tokens_per_attempt": 77020.0,
+          "terminal_states": {
+            "RepeatedFormatError": 2,
+            "Submitted": 8
+          },
+          "returned_versions": {
+            "gpt-5.6-sol": 10
+          },
+          "new": {
+            "assigned": 4,
+            "complete": 4,
+            "verified_calls": 77,
+            "accepted": 3,
+            "median_calls_per_attempt": 13.5,
+            "median_input_per_call": 4029.06891025641,
+            "median_tokens_per_attempt": 61773.5,
+            "terminal_states": {
+              "Submitted": 3,
+              "RepeatedFormatError": 1
+            },
+            "returned_versions": {
+              "gpt-5.6-sol": 4
+            },
+            "all_logged_responses": 77,
+            "verified_responses_in_incomplete_attempts": 0
+          },
+          "fixed_matched_wave": {
+            "assigned": 4,
+            "complete": 4,
+            "verified_calls": 77,
+            "accepted": 3,
+            "median_calls_per_attempt": 13.5,
+            "median_input_per_call": 4029.06891025641,
+            "median_tokens_per_attempt": 61773.5,
+            "terminal_states": {
+              "Submitted": 3,
+              "RepeatedFormatError": 1
+            },
+            "returned_versions": {
+              "gpt-5.6-sol": 4
+            }
+          }
+        },
+        "HumanEvalFix": {
+          "assigned": 10,
+          "complete": 10,
+          "verified_calls": 115,
+          "accepted": 10,
+          "median_calls_per_attempt": 11.0,
+          "median_input_per_call": 2238.423076923077,
+          "median_tokens_per_attempt": 27835.0,
+          "terminal_states": {
+            "Submitted": 10
+          },
+          "returned_versions": {
+            "gpt-5.6-sol": 10
+          },
+          "new": {
+            "assigned": 4,
+            "complete": 4,
+            "verified_calls": 42,
+            "accepted": 4,
+            "median_calls_per_attempt": 10.5,
+            "median_input_per_call": 2149.572727272727,
+            "median_tokens_per_attempt": 24873.5,
+            "terminal_states": {
+              "Submitted": 4
+            },
+            "returned_versions": {
+              "gpt-5.6-sol": 4
+            },
+            "all_logged_responses": 42,
+            "verified_responses_in_incomplete_attempts": 0
+          },
+          "fixed_matched_wave": {
+            "assigned": 4,
+            "complete": 4,
+            "verified_calls": 42,
+            "accepted": 4,
+            "median_calls_per_attempt": 10.5,
+            "median_input_per_call": 2149.572727272727,
+            "median_tokens_per_attempt": 24873.5,
+            "terminal_states": {
+              "Submitted": 4
+            },
+            "returned_versions": {
+              "gpt-5.6-sol": 4
+            }
+          }
+        }
+      },
+      "new_verified_calls": 119,
+      "targets_met": true
+    },
+    "gpt-5.4": {
+      "suites": {
+        "SWE-bench Verified": {
+          "assigned": 10,
+          "complete": 7,
+          "verified_calls": 98,
+          "accepted": 5,
+          "median_calls_per_attempt": 13,
+          "median_input_per_call": 4689.928571428572,
+          "median_tokens_per_attempt": 59623,
+          "terminal_states": {
+            "Submitted": 7,
+            "incomplete": 3
+          },
+          "returned_versions": {
+            "gpt-5.4-2026-03-05": 7
+          },
+          "new": {
+            "assigned": 4,
+            "complete": 3,
+            "verified_calls": 45,
+            "accepted": 2,
+            "median_calls_per_attempt": 12,
+            "median_input_per_call": 4756.333333333333,
+            "median_tokens_per_attempt": 59623,
+            "terminal_states": {
+              "Submitted": 3,
+              "incomplete": 1
+            },
+            "returned_versions": {
+              "gpt-5.4-2026-03-05": 3
+            },
+            "all_logged_responses": 45,
+            "verified_responses_in_incomplete_attempts": 0
+          },
+          "fixed_matched_wave": {
+            "assigned": 4,
+            "complete": 3,
+            "verified_calls": 45,
+            "accepted": 2,
+            "median_calls_per_attempt": 12,
+            "median_input_per_call": 4756.333333333333,
+            "median_tokens_per_attempt": 59623,
+            "terminal_states": {
+              "Submitted": 3,
+              "incomplete": 1
+            },
+            "returned_versions": {
+              "gpt-5.4-2026-03-05": 3
+            }
+          }
+        },
+        "HumanEvalFix": {
+          "assigned": 10,
+          "complete": 10,
+          "verified_calls": 101,
+          "accepted": 10,
+          "median_calls_per_attempt": 10.0,
+          "median_input_per_call": 2492.777777777778,
+          "median_tokens_per_attempt": 24977.0,
+          "terminal_states": {
+            "Submitted": 10
+          },
+          "returned_versions": {
+            "gpt-5.4-2026-03-05": 10
+          },
+          "new": {
+            "assigned": 4,
+            "complete": 4,
+            "verified_calls": 37,
+            "accepted": 4,
+            "median_calls_per_attempt": 9.0,
+            "median_input_per_call": 2420.85,
+            "median_tokens_per_attempt": 23128.0,
+            "terminal_states": {
+              "Submitted": 4
+            },
+            "returned_versions": {
+              "gpt-5.4-2026-03-05": 4
+            },
+            "all_logged_responses": 37,
+            "verified_responses_in_incomplete_attempts": 0
+          },
+          "fixed_matched_wave": {
+            "assigned": 4,
+            "complete": 4,
+            "verified_calls": 37,
+            "accepted": 4,
+            "median_calls_per_attempt": 9.0,
+            "median_input_per_call": 2420.85,
+            "median_tokens_per_attempt": 23128.0,
+            "terminal_states": {
+              "Submitted": 4
+            },
+            "returned_versions": {
+              "gpt-5.4-2026-03-05": 4
+            }
+          }
+        }
+      },
+      "new_verified_calls": 82,
+      "targets_met": true
+    },
+    "claude-opus-5-5": {
+      "suites": {
+        "SWE-bench Verified": {
+          "assigned": 10,
+          "complete": 10,
+          "verified_calls": 55,
+          "accepted": 10,
+          "median_calls_per_attempt": 5.0,
+          "median_input_per_call": 4331.5,
+          "median_tokens_per_attempt": 22461.0,
+          "terminal_states": {
+            "Submitted": 10
+          },
+          "returned_versions": {
+            "claude-opus-5-5": 10
+          },
+          "new": {
+            "assigned": 4,
+            "complete": 4,
+            "verified_calls": 22,
+            "accepted": 4,
+            "median_calls_per_attempt": 5.0,
+            "median_input_per_call": 4142.1,
+            "median_tokens_per_attempt": 21719.5,
+            "terminal_states": {
+              "Submitted": 4
+            },
+            "returned_versions": {
+              "claude-opus-5-5": 4
+            },
+            "all_logged_responses": 22,
+            "verified_responses_in_incomplete_attempts": 0
+          },
+          "fixed_matched_wave": {
+            "assigned": 4,
+            "complete": 4,
+            "verified_calls": 22,
+            "accepted": 4,
+            "median_calls_per_attempt": 5.0,
+            "median_input_per_call": 4142.1,
+            "median_tokens_per_attempt": 21719.5,
+            "terminal_states": {
+              "Submitted": 4
+            },
+            "returned_versions": {
+              "claude-opus-5-5": 4
+            }
+          }
+        },
+        "HumanEvalFix": {
+          "assigned": 34,
+          "complete": 34,
+          "verified_calls": 109,
+          "accepted": 34,
+          "median_calls_per_attempt": 3.0,
+          "median_input_per_call": 2455.333333333333,
+          "median_tokens_per_attempt": 7705.5,
+          "terminal_states": {
+            "Submitted": 34
+          },
+          "returned_versions": {
+            "claude-opus-5-5": 34
+          },
+          "new": {
+            "assigned": 28,
+            "complete": 28,
+            "verified_calls": 91,
+            "accepted": 28,
+            "median_calls_per_attempt": 3.0,
+            "median_input_per_call": 2433.333333333333,
+            "median_tokens_per_attempt": 7698.5,
+            "terminal_states": {
+              "Submitted": 28
+            },
+            "returned_versions": {
+              "claude-opus-5-5": 28
+            },
+            "all_logged_responses": 91,
+            "verified_responses_in_incomplete_attempts": 0
+          },
+          "fixed_matched_wave": {
+            "assigned": 4,
+            "complete": 4,
+            "verified_calls": 13,
+            "accepted": 4,
+            "median_calls_per_attempt": 3.0,
+            "median_input_per_call": 2425.5,
+            "median_tokens_per_attempt": 7583.5,
+            "terminal_states": {
+              "Submitted": 4
+            },
+            "returned_versions": {
+              "claude-opus-5-5": 4
+            }
+          }
+        }
+      },
+      "new_verified_calls": 113,
+      "targets_met": true
+    },
+    "claude-sonnet-5-5": {
+      "suites": {
+        "SWE-bench Verified": {
+          "assigned": 10,
+          "complete": 10,
+          "verified_calls": 71,
+          "accepted": 9,
+          "median_calls_per_attempt": 6.0,
+          "median_input_per_call": 4390.035714285714,
+          "median_tokens_per_attempt": 27584.5,
+          "terminal_states": {
+            "Submitted": 10
+          },
+          "returned_versions": {
+            "claude-sonnet-5-5": 10
+          },
+          "new": {
+            "assigned": 4,
+            "complete": 4,
+            "verified_calls": 31,
+            "accepted": 3,
+            "median_calls_per_attempt": 6.5,
+            "median_input_per_call": 4313.535714285714,
+            "median_tokens_per_attempt": 29487.5,
+            "terminal_states": {
+              "Submitted": 4
+            },
+            "returned_versions": {
+              "claude-sonnet-5-5": 4
+            },
+            "all_logged_responses": 31,
+            "verified_responses_in_incomplete_attempts": 0
+          },
+          "fixed_matched_wave": {
+            "assigned": 4,
+            "complete": 4,
+            "verified_calls": 31,
+            "accepted": 3,
+            "median_calls_per_attempt": 6.5,
+            "median_input_per_call": 4313.535714285714,
+            "median_tokens_per_attempt": 29487.5,
+            "terminal_states": {
+              "Submitted": 4
+            },
+            "returned_versions": {
+              "claude-sonnet-5-5": 4
+            }
+          }
+        },
+        "HumanEvalFix": {
+          "assigned": 34,
+          "complete": 34,
+          "verified_calls": 102,
+          "accepted": 34,
+          "median_calls_per_attempt": 3.0,
+          "median_input_per_call": 2449.166666666667,
+          "median_tokens_per_attempt": 7627.0,
+          "terminal_states": {
+            "Submitted": 34
+          },
+          "returned_versions": {
+            "claude-sonnet-5-5": 34
+          },
+          "new": {
+            "assigned": 28,
+            "complete": 28,
+            "verified_calls": 84,
+            "accepted": 28,
+            "median_calls_per_attempt": 3.0,
+            "median_input_per_call": 2428.0,
+            "median_tokens_per_attempt": 7558.0,
+            "terminal_states": {
+              "Submitted": 28
+            },
+            "returned_versions": {
+              "claude-sonnet-5-5": 28
+            },
+            "all_logged_responses": 84,
+            "verified_responses_in_incomplete_attempts": 0
+          },
+          "fixed_matched_wave": {
+            "assigned": 4,
+            "complete": 4,
+            "verified_calls": 12,
+            "accepted": 4,
+            "median_calls_per_attempt": 3.0,
+            "median_input_per_call": 2437.666666666667,
+            "median_tokens_per_attempt": 7619.0,
+            "terminal_states": {
+              "Submitted": 4
+            },
+            "returned_versions": {
+              "claude-sonnet-5-5": 4
+            }
+          }
+        }
+      },
+      "new_verified_calls": 115,
+      "targets_met": true
+    },
+    "claude-opus-4-8": {
+      "suites": {
+        "SWE-bench Verified": {
+          "assigned": 10,
+          "complete": 10,
+          "verified_calls": 82,
+          "accepted": 8,
+          "median_calls_per_attempt": 7.5,
+          "median_input_per_call": 5013.75,
+          "median_tokens_per_attempt": 42942.5,
+          "terminal_states": {
+            "Submitted": 10
+          },
+          "returned_versions": {
+            "claude-opus-4-8": 10
+          },
+          "new": {
+            "assigned": 4,
+            "complete": 4,
+            "verified_calls": 35,
+            "accepted": 3,
+            "median_calls_per_attempt": 8.0,
+            "median_input_per_call": 5073.222222222223,
+            "median_tokens_per_attempt": 43712.5,
+            "terminal_states": {
+              "Submitted": 4
+            },
+            "returned_versions": {
+              "claude-opus-4-8": 4
+            },
+            "all_logged_responses": 35,
+            "verified_responses_in_incomplete_attempts": 0
+          },
+          "fixed_matched_wave": {
+            "assigned": 4,
+            "complete": 4,
+            "verified_calls": 35,
+            "accepted": 3,
+            "median_calls_per_attempt": 8.0,
+            "median_input_per_call": 5073.222222222223,
+            "median_tokens_per_attempt": 43712.5,
+            "terminal_states": {
+              "Submitted": 4
+            },
+            "returned_versions": {
+              "claude-opus-4-8": 4
+            }
+          }
+        },
+        "HumanEvalFix": {
+          "assigned": 26,
+          "complete": 26,
+          "verified_calls": 107,
+          "accepted": 26,
+          "median_calls_per_attempt": 4.0,
+          "median_input_per_call": 2540.25,
+          "median_tokens_per_attempt": 10500.0,
+          "terminal_states": {
+            "Submitted": 26
+          },
+          "returned_versions": {
+            "claude-opus-4-8": 26
+          },
+          "new": {
+            "assigned": 20,
+            "complete": 20,
+            "verified_calls": 82,
+            "accepted": 20,
+            "median_calls_per_attempt": 4.0,
+            "median_input_per_call": 2536.625,
+            "median_tokens_per_attempt": 10483.5,
+            "terminal_states": {
+              "Submitted": 20
+            },
+            "returned_versions": {
+              "claude-opus-4-8": 20
+            },
+            "all_logged_responses": 82,
+            "verified_responses_in_incomplete_attempts": 0
+          },
+          "fixed_matched_wave": {
+            "assigned": 4,
+            "complete": 4,
+            "verified_calls": 16,
+            "accepted": 4,
+            "median_calls_per_attempt": 4.0,
+            "median_input_per_call": 2521.875,
+            "median_tokens_per_attempt": 10384.0,
+            "terminal_states": {
+              "Submitted": 4
+            },
+            "returned_versions": {
+              "claude-opus-4-8": 4
+            }
+          }
+        }
+      },
+      "new_verified_calls": 117,
+      "targets_met": true
+    },
+    "gemini-4-carbon": {
+      "suites": {
+        "SWE-bench Verified": {
+          "assigned": 10,
+          "complete": 3,
+          "verified_calls": 63,
+          "accepted": 0,
+          "median_calls_per_attempt": 22,
+          "median_input_per_call": 2310.3333333333335,
+          "median_tokens_per_attempt": 53738,
+          "terminal_states": {
+            "incomplete": 7,
+            "TimeExceeded": 3
+          },
+          "returned_versions": {
+            "gemini-4-carbon": 3
+          },
+          "new": {
+            "assigned": 4,
+            "complete": 0,
+            "verified_calls": 0,
+            "accepted": 0,
+            "median_calls_per_attempt": null,
+            "median_input_per_call": null,
+            "median_tokens_per_attempt": null,
+            "terminal_states": {
+              "incomplete": 4
+            },
+            "returned_versions": {},
+            "all_logged_responses": 17,
+            "verified_responses_in_incomplete_attempts": 17
+          },
+          "fixed_matched_wave": {
+            "assigned": 4,
+            "complete": 0,
+            "verified_calls": 0,
+            "accepted": 0,
+            "median_calls_per_attempt": null,
+            "median_input_per_call": null,
+            "median_tokens_per_attempt": null,
+            "terminal_states": {
+              "incomplete": 4
+            },
+            "returned_versions": {}
+          }
+        },
+        "HumanEvalFix": {
+          "assigned": 26,
+          "complete": 14,
+          "verified_calls": 114,
+          "accepted": 14,
+          "median_calls_per_attempt": 8.0,
+          "median_input_per_call": 2808.975,
+          "median_tokens_per_attempt": 22790.5,
+          "terminal_states": {
+            "Submitted": 14,
+            "incomplete": 12
+          },
+          "returned_versions": {
+            "gemini-4-carbon": 14
+          },
+          "new": {
+            "assigned": 20,
+            "complete": 9,
+            "verified_calls": 70,
+            "accepted": 9,
+            "median_calls_per_attempt": 8,
+            "median_input_per_call": 2800.75,
+            "median_tokens_per_attempt": 22777,
+            "terminal_states": {
+              "incomplete": 11,
+              "Submitted": 9
+            },
+            "returned_versions": {
+              "gemini-4-carbon": 9
+            },
+            "all_logged_responses": 96,
+            "verified_responses_in_incomplete_attempts": 26
+          },
+          "fixed_matched_wave": {
+            "assigned": 4,
+            "complete": 1,
+            "verified_calls": 8,
+            "accepted": 1,
+            "median_calls_per_attempt": 8,
+            "median_input_per_call": 2800.75,
+            "median_tokens_per_attempt": 22777,
+            "terminal_states": {
+              "incomplete": 3,
+              "Submitted": 1
+            },
+            "returned_versions": {
+              "gemini-4-carbon": 1
+            }
+          }
+        }
+      },
+      "new_verified_calls": 70,
+      "targets_met": true
+    },
+    "gemini-4-neon": {
+      "suites": {
+        "SWE-bench Verified": {
+          "assigned": 10,
+          "complete": 7,
+          "verified_calls": 39,
+          "accepted": 0,
+          "median_calls_per_attempt": 6,
+          "median_input_per_call": 3553.4,
+          "median_tokens_per_attempt": 26156,
+          "terminal_states": {
+            "RepeatedFormatError": 7,
+            "incomplete": 3
+          },
+          "returned_versions": {
+            "gemini-4-neon": 7
+          },
+          "new": {
+            "assigned": 4,
+            "complete": 1,
+            "verified_calls": 6,
+            "accepted": 0,
+            "median_calls_per_attempt": 6,
+            "median_input_per_call": 3605.3333333333335,
+            "median_tokens_per_attempt": 26156,
+            "terminal_states": {
+              "incomplete": 3,
+              "RepeatedFormatError": 1
+            },
+            "returned_versions": {
+              "gemini-4-neon": 1
+            },
+            "all_logged_responses": 10,
+            "verified_responses_in_incomplete_attempts": 4
+          },
+          "fixed_matched_wave": {
+            "assigned": 4,
+            "complete": 1,
+            "verified_calls": 6,
+            "accepted": 0,
+            "median_calls_per_attempt": 6,
+            "median_input_per_call": 3605.3333333333335,
+            "median_tokens_per_attempt": 26156,
+            "terminal_states": {
+              "incomplete": 3,
+              "RepeatedFormatError": 1
+            },
+            "returned_versions": {
+              "gemini-4-neon": 1
+            }
+          }
+        },
+        "HumanEvalFix": {
+          "assigned": 18,
+          "complete": 14,
+          "verified_calls": 111,
+          "accepted": 14,
+          "median_calls_per_attempt": 8.0,
+          "median_input_per_call": 2699.0714285714284,
+          "median_tokens_per_attempt": 26581.5,
+          "terminal_states": {
+            "Submitted": 14,
+            "incomplete": 4
+          },
+          "returned_versions": {
+            "gemini-4-neon": 14
+          },
+          "new": {
+            "assigned": 12,
+            "complete": 8,
+            "verified_calls": 62,
+            "accepted": 8,
+            "median_calls_per_attempt": 7.5,
+            "median_input_per_call": 2754.4920634920636,
+            "median_tokens_per_attempt": 24135.5,
+            "terminal_states": {
+              "Submitted": 8,
+              "incomplete": 4
+            },
+            "returned_versions": {
+              "gemini-4-neon": 8
+            },
+            "all_logged_responses": 71,
+            "verified_responses_in_incomplete_attempts": 9
+          },
+          "fixed_matched_wave": {
+            "assigned": 4,
+            "complete": 3,
+            "verified_calls": 25,
+            "accepted": 3,
+            "median_calls_per_attempt": 9,
+            "median_input_per_call": 2884.222222222222,
+            "median_tokens_per_attempt": 31222,
+            "terminal_states": {
+              "Submitted": 3,
+              "incomplete": 1
+            },
+            "returned_versions": {
+              "gemini-4-neon": 3
+            }
+          }
+        }
+      },
+      "new_verified_calls": 68,
+      "targets_met": true
+    },
+    "gemini-4-hydrogen": {
+      "suites": {
+        "SWE-bench Verified": {
+          "assigned": 10,
+          "complete": 10,
+          "verified_calls": 41,
+          "accepted": 0,
+          "median_calls_per_attempt": 3.5,
+          "median_input_per_call": 2473.875,
+          "median_tokens_per_attempt": 13608.0,
+          "terminal_states": {
+            "RepeatedFormatError": 10
+          },
+          "returned_versions": {
+            "gemini-4-hydrogen": 10
+          },
+          "new": {
+            "assigned": 4,
+            "complete": 4,
+            "verified_calls": 16,
+            "accepted": 0,
+            "median_calls_per_attempt": 4.0,
+            "median_input_per_call": 2433.2,
+            "median_tokens_per_attempt": 13441.0,
+            "terminal_states": {
+              "RepeatedFormatError": 4
+            },
+            "returned_versions": {
+              "gemini-4-hydrogen": 4
+            },
+            "all_logged_responses": 16,
+            "verified_responses_in_incomplete_attempts": 0
+          },
+          "fixed_matched_wave": {
+            "assigned": 4,
+            "complete": 4,
+            "verified_calls": 16,
+            "accepted": 0,
+            "median_calls_per_attempt": 4.0,
+            "median_input_per_call": 2433.2,
+            "median_tokens_per_attempt": 13441.0,
+            "terminal_states": {
+              "RepeatedFormatError": 4
+            },
+            "returned_versions": {
+              "gemini-4-hydrogen": 4
+            }
+          }
+        },
+        "HumanEvalFix": {
+          "assigned": 18,
+          "complete": 18,
+          "verified_calls": 122,
+          "accepted": 3,
+          "median_calls_per_attempt": 6.0,
+          "median_input_per_call": 1844.857142857143,
+          "median_tokens_per_attempt": 17533.0,
+          "terminal_states": {
+            "RepeatedFormatError": 15,
+            "Submitted": 3
+          },
+          "returned_versions": {
+            "gemini-4-hydrogen": 18
+          },
+          "new": {
+            "assigned": 12,
+            "complete": 12,
+            "verified_calls": 81,
+            "accepted": 2,
+            "median_calls_per_attempt": 6.5,
+            "median_input_per_call": 1856.595238095238,
+            "median_tokens_per_attempt": 19855.0,
+            "terminal_states": {
+              "RepeatedFormatError": 10,
+              "Submitted": 2
+            },
+            "returned_versions": {
+              "gemini-4-hydrogen": 12
+            },
+            "all_logged_responses": 81,
+            "verified_responses_in_incomplete_attempts": 0
+          },
+          "fixed_matched_wave": {
+            "assigned": 4,
+            "complete": 4,
+            "verified_calls": 35,
+            "accepted": 2,
+            "median_calls_per_attempt": 9.5,
+            "median_input_per_call": 2040.1363636363637,
+            "median_tokens_per_attempt": 28095.0,
+            "terminal_states": {
+              "RepeatedFormatError": 2,
+              "Submitted": 2
+            },
+            "returned_versions": {
+              "gemini-4-hydrogen": 4
+            }
+          }
+        }
+      },
+      "new_verified_calls": 97,
+      "targets_met": true
+    },
+    "gemini-3.6-flash": {
+      "suites": {
+        "SWE-bench Verified": {
+          "assigned": 10,
+          "complete": 10,
+          "verified_calls": 361,
+          "accepted": 0,
+          "median_calls_per_attempt": 40.0,
+          "median_input_per_call": 4691.424999999999,
+          "median_tokens_per_attempt": 190946.5,
+          "terminal_states": {
+            "LimitsExceeded": 9,
+            "RepeatedFormatError": 1
+          },
+          "returned_versions": {
+            "gemini-3.6-flash": 10
+          },
+          "new": {
+            "assigned": 4,
+            "complete": 4,
+            "verified_calls": 130,
+            "accepted": 0,
+            "median_calls_per_attempt": 38.0,
+            "median_input_per_call": 4729.3375,
+            "median_tokens_per_attempt": 190717.5,
+            "terminal_states": {
+              "RepeatedFormatError": 1,
+              "LimitsExceeded": 3
+            },
+            "returned_versions": {
+              "gemini-3.6-flash": 4
+            },
+            "all_logged_responses": 130,
+            "verified_responses_in_incomplete_attempts": 0
+          },
+          "fixed_matched_wave": {
+            "assigned": 4,
+            "complete": 4,
+            "verified_calls": 130,
+            "accepted": 0,
+            "median_calls_per_attempt": 38.0,
+            "median_input_per_call": 4729.3375,
+            "median_tokens_per_attempt": 190717.5,
+            "terminal_states": {
+              "RepeatedFormatError": 1,
+              "LimitsExceeded": 3
+            },
+            "returned_versions": {
+              "gemini-3.6-flash": 4
+            }
+          }
+        },
+        "HumanEvalFix": {
+          "assigned": 10,
+          "complete": 10,
+          "verified_calls": 207,
+          "accepted": 10,
+          "median_calls_per_attempt": 20.5,
+          "median_input_per_call": 3972.777777777778,
+          "median_tokens_per_attempt": 86503.0,
+          "terminal_states": {
+            "Submitted": 10
+          },
+          "returned_versions": {
+            "gemini-3.6-flash": 10
+          },
+          "new": {
+            "assigned": 4,
+            "complete": 4,
+            "verified_calls": 90,
+            "accepted": 4,
+            "median_calls_per_attempt": 21.5,
+            "median_input_per_call": 3972.777777777778,
+            "median_tokens_per_attempt": 94243.5,
+            "terminal_states": {
+              "Submitted": 4
+            },
+            "returned_versions": {
+              "gemini-3.6-flash": 4
+            },
+            "all_logged_responses": 90,
+            "verified_responses_in_incomplete_attempts": 0
+          },
+          "fixed_matched_wave": {
+            "assigned": 4,
+            "complete": 4,
+            "verified_calls": 90,
+            "accepted": 4,
+            "median_calls_per_attempt": 21.5,
+            "median_input_per_call": 3972.777777777778,
+            "median_tokens_per_attempt": 94243.5,
+            "terminal_states": {
+              "Submitted": 4
+            },
+            "returned_versions": {
+              "gemini-3.6-flash": 4
+            }
+          }
+        }
+      },
+      "new_verified_calls": 220,
+      "targets_met": true
+    },
+    "gemini-3.1-pro-preview": {
+      "suites": {
+        "SWE-bench Verified": {
+          "assigned": 10,
+          "complete": 10,
+          "verified_calls": 219,
+          "accepted": 8,
+          "median_calls_per_attempt": 18.0,
+          "median_input_per_call": 4600.580555555556,
+          "median_tokens_per_attempt": 103091.5,
+          "terminal_states": {
+            "LimitsExceeded": 2,
+            "Submitted": 8
+          },
+          "returned_versions": {
+            "gemini-3.1-pro-preview": 10
+          },
+          "new": {
+            "assigned": 4,
+            "complete": 4,
+            "verified_calls": 81,
+            "accepted": 3,
+            "median_calls_per_attempt": 17.5,
+            "median_input_per_call": 4176.622794117647,
+            "median_tokens_per_attempt": 91791.5,
+            "terminal_states": {
+              "Submitted": 3,
+              "LimitsExceeded": 1
+            },
+            "returned_versions": {
+              "gemini-3.1-pro-preview": 4
+            },
+            "all_logged_responses": 81,
+            "verified_responses_in_incomplete_attempts": 0
+          },
+          "fixed_matched_wave": {
+            "assigned": 4,
+            "complete": 4,
+            "verified_calls": 81,
+            "accepted": 3,
+            "median_calls_per_attempt": 17.5,
+            "median_input_per_call": 4176.622794117647,
+            "median_tokens_per_attempt": 91791.5,
+            "terminal_states": {
+              "Submitted": 3,
+              "LimitsExceeded": 1
+            },
+            "returned_versions": {
+              "gemini-3.1-pro-preview": 4
+            }
+          }
+        },
+        "HumanEvalFix": {
+          "assigned": 18,
+          "complete": 18,
+          "verified_calls": 105,
+          "accepted": 18,
+          "median_calls_per_attempt": 5.5,
+          "median_input_per_call": 1901.4,
+          "median_tokens_per_attempt": 11529.0,
+          "terminal_states": {
+            "Submitted": 18
+          },
+          "returned_versions": {
+            "gemini-3.1-pro-preview": 18
+          },
+          "new": {
+            "assigned": 12,
+            "complete": 12,
+            "verified_calls": 66,
+            "accepted": 12,
+            "median_calls_per_attempt": 5.0,
+            "median_input_per_call": 1897.5,
+            "median_tokens_per_attempt": 10967.5,
+            "terminal_states": {
+              "Submitted": 12
+            },
+            "returned_versions": {
+              "gemini-3.1-pro-preview": 12
+            },
+            "all_logged_responses": 66,
+            "verified_responses_in_incomplete_attempts": 0
+          },
+          "fixed_matched_wave": {
+            "assigned": 4,
+            "complete": 4,
+            "verified_calls": 20,
+            "accepted": 4,
+            "median_calls_per_attempt": 5.0,
+            "median_input_per_call": 1897.5,
+            "median_tokens_per_attempt": 10622.0,
+            "terminal_states": {
+              "Submitted": 4
+            },
+            "returned_versions": {
+              "gemini-3.1-pro-preview": 4
+            }
+          }
+        }
+      },
+      "new_verified_calls": 147,
+      "targets_met": true
+    }
+  },
+  "new": {
+    "assigned": 244,
+    "complete": 221,
+    "verified_calls": 1580,
+    "accepted": 176,
+    "median_calls_per_attempt": 5,
+    "median_input_per_call": 2418.0,
+    "median_tokens_per_attempt": 10919,
+    "terminal_states": {
+      "Submitted": 180,
+      "RepeatedFormatError": 37,
+      "incomplete": 23,
+      "LimitsExceeded": 4
+    },
+    "returned_versions": {
+      "gpt-6.2-astra": 16,
+      "gpt-6.2-sol": 12,
+      "gpt-6-astra": 16,
+      "gpt-6-sol": 16,
+      "gpt-5.6-sol": 8,
+      "gpt-5.4-2026-03-05": 7,
+      "claude-opus-5-5": 32,
+      "claude-sonnet-5-5": 32,
+      "claude-opus-4-8": 24,
+      "gemini-4-carbon": 9,
+      "gemini-4-neon": 9,
+      "gemini-4-hydrogen": 16,
+      "gemini-3.6-flash": 8,
+      "gemini-3.1-pro-preview": 16
+    }
+  },
+  "combined": {
+    "assigned": 412,
+    "complete": 383,
+    "verified_calls": 3189,
+    "accepted": 291,
+    "median_calls_per_attempt": 6,
+    "median_input_per_call": 2467.0,
+    "median_tokens_per_attempt": 17003,
+    "terminal_states": {
+      "Submitted": 297,
+      "RepeatedFormatError": 72,
+      "incomplete": 29,
+      "TimeExceeded": 3,
+      "LimitsExceeded": 11
+    },
+    "returned_versions": {
+      "gpt-6.2-astra": 28,
+      "gpt-6.2-sol": 24,
+      "gpt-6-astra": 28,
+      "gpt-6-sol": 28,
+      "gpt-5.6-sol": 20,
+      "gpt-5.4-2026-03-05": 17,
+      "claude-opus-5-5": 44,
+      "claude-sonnet-5-5": 44,
+      "claude-opus-4-8": 36,
+      "gemini-4-carbon": 17,
+      "gemini-4-neon": 21,
+      "gemini-4-hydrogen": 28,
+      "gemini-3.6-flash": 20,
+      "gemini-3.1-pro-preview": 28
+    }
+  },
+  "resource_ledger": {
+    "responses": 1636,
+    "input_tokens": 5046862,
+    "generated_tokens": 404412
+  },
+  "targets_expanded": {
+    "HumanEvalFix": 101,
+    "SWE-bench Verified": 31
+  },
+  "new_target": 50
+}
