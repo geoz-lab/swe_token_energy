@@ -56,29 +56,17 @@ Full instance lists are in Appendix A.
 
 **Scaffold.** [mini-SWE-agent](https://github.com/SWE-agent/mini-swe-agent) v2.4.2 — a minimal
 bash-tool ReAct agent (system prompt → the model issues one bash command per step → observation is
-fed back → repeat). Agent configuration (`swebench.yaml`): `step_limit = 250`, generic SWE
+fed back → repeat). Agent configuration: `step_limit = 250`, generic SWE
 system/instance templates, observations truncated at 10k characters. Identical scaffold and config
 for all models and benchmarks; only the model id differed.
 
-**Execution environment.** Stanford **Sherlock** HPC, **CPU-only** nodes (no GPU is required for
-Exp-1 — model inference is remote API). Each task's environment is an isolated container:
-- *SWE-bench*: the official per-instance Docker images, run via **Apptainer** (`--environment-class
-  singularity`); 4 parallel workers per (model × split) SLURM job.
-- *SWE-Lancer*: per-task single-container images (`swelancer/swelancer_x86_<id>`) built into a
-  writable Apptainer sandbox on node-local SSD; run sequentially via a custom driver
-  (`run_swelancer.py`) that drives the mini-SWE-agent library inside the container at
-  `/app/expensify`.
-
-The agent's model calls reach the provider APIs over the network; all code execution, file editing,
-and (where run) test execution occur inside the container.
-
----
+Each attempt ran in an isolated benchmark container. Model calls used the provider API. The public analysis begins with per-attempt records.
 
 ## 4. Token-accounting methodology
 
 mini-SWE-agent persists, per task, the full message trajectory (roles `system/user/assistant/tool`)
 plus aggregate cost/step counts — but **not** per-message token counts. Token demand is therefore
-*reconstructed* from the saved trajectory (`parse_trajectory.py`):
+*reconstructed* from the saved trajectory:
 
 1. **Replay turn-by-turn.** Each `assistant` message is one API call whose **input** is the entire
    prior message history (system prompt + task + the growing assistant/tool transcript, re-sent every
@@ -297,16 +285,7 @@ a realistic task mix (weighted toward SWE-Lancer-like real work), not a single b
 
 ## 8. Reproducibility
 
-Deterministic (seed 42). Key artifacts (all in `exp1_token_consumption/`):
-`sample_tasks.py` / `sample_swelancer.py` (sampling → `task_manifest.json`,
-`swelancer_manifest.json`), `swebench.yaml` (agent config), `slurm/run_exp1.sbatch` +
-`submit_all.sh` (SWE-bench), `slurm/run_swelancer.sbatch` + `submit_swelancer_all.sh` (SWE-Lancer),
-`parse_trajectory.py` (token reconstruction), `summarize.py` (aggregation), `estimate_cost.py`
-(pricing), `make_figure.py` (Fig 1), `fit_distributions.py` (§5.4–5.5 fits + Figs 2–4). Raw
-trajectories were retained per task; aggregated records in `exp1_results/exp1_raw.csv`; figures in
-`exp1_results/fig_*.{png,pdf}`.
-
----
+The sample used seed 42. Run the offline scripts listed in [the experiment guide](README.md) to analyze the results.
 
 ## Appendix A — Sampled task instances (seed 42)
 

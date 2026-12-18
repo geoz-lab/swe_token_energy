@@ -59,7 +59,7 @@ These results are specific to mini-SWE-agent, not a measured Codex, Claude Code,
 
 ## 4. GPU throughput and board power
 
-The six rows in `stage4_hardware_measured.csv` match rounded Qwen3-Coder-30B-A3B values in `Experiment/exp2_results/exp2_raw.csv`. The local [protocol](../../Experiment/exp2_token_gen/README.md) states that its benchmark uses an 8,192-token prompt and 1,024-token output at concurrency 1 or 64, with prefix caching. The CSV's `total_token_throughput` includes input plus output. The GPT-5.4 agent traces have much larger input/output ratios. Total tokens per second under one mix cannot be transferred to the other by dividing total tokens. Cache hit rate, prefill, decode, queueing, and power must be matched to the agent trace.
+The six rows in `stage4_hardware_measured.csv` match rounded Qwen3-Coder-30B-A3B values in `Experiment/exp2_results/exp2_raw.csv`. The local [protocol](../../Experiment/README.md) states that its benchmark uses an 8,192-token prompt and 1,024-token output at concurrency 1 or 64, with prefix caching. The CSV's `total_token_throughput` includes input plus output. The GPT-5.4 agent traces have much larger input/output ratios. Total tokens per second under one mix cannot be transferred to the other by dividing total tokens. Cache hit rate, prefill, decode, queueing, and power must be matched to the agent trace.
 
 Concurrency 64 is a saturated reference. On H100 for this model, the local table gives median first-token latency of about 22.7 seconds at concurrency 64, versus 0.105 seconds at concurrency 1. Treating c64 as an interactive deployment is unjustified. The energy calculation also uses a closed model's reconstructed demand with an open model's measured serving efficiency. This is a proxy scenario, not the footprint of GPT-5.4 itself.
 
@@ -69,7 +69,7 @@ A production trace study from [Microsoft Research](https://www.microsoft.com/en-
 
 ## 5. Facility electricity and utilization
 
-The local board-power readings are genuine for the tested cells. The [DOE/FEMP design guide](https://www.energy.gov/sites/default/files/2024-07/best-practice-guide-data-center-design.pdf) defines PUE as total facility energy divided by total IT energy and says an average data center PUE is about 1.6, citing a 2022 large-data-center average of 1.55. It gives no value for GPU-to-server overhead applicable to these Sherlock nodes. The model's triangular 1.0–1.4 server overhead and 1.2–1.6 PUE are uncalibrated.
+The local board-power readings are genuine for the tested cells. The [DOE/FEMP design guide](https://www.energy.gov/sites/default/files/2024-07/best-practice-guide-data-center-design.pdf) defines PUE as total facility energy divided by total IT energy and says an average data center PUE is about 1.6, citing a 2022 large-data-center average of 1.55. It gives no value for GPU-to-server overhead applicable to these tested servers. The model's triangular 1.0–1.4 server overhead and 1.2–1.6 PUE are uncalibrated.
 
 GPU board joules during a benchmark are not the same as marginal facility electricity. Shared server idle draw, GPU idle time, and utilization allocation need a defined accounting policy. A company fleet estimate must size the fleet for demand peaks and latency, then account for energy during idle and active periods. Multiplying per-request busy-time energy by request count omits that standing energy.
 

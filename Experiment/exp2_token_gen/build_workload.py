@@ -179,7 +179,7 @@ def main():
     per = load(args.csv)
     stats = summarize(per)
     stats["_grid"] = grid_suggestions(stats)
-    stats["_meta"] = {"csv": args.csv, "n_per_type": args.n, "seed": args.seed,
+    stats["_meta"] = {"csv": "exp1_results/" + Path(args.csv).name, "n_per_type": args.n, "seed": args.seed,
                       "fixed_output": args.fixed_output}
 
     (out / "workload_stats.json").write_text(json.dumps(stats, indent=2))

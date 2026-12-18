@@ -128,7 +128,7 @@
     }
   },
   "_meta": {
-    "csv": "/Users/geozhang/Library/CloudStorage/OneDrive-Stanford/2024-Autumn/Research/Projects/token_energy_paper/Experiment/exp1_results/exp1_raw.csv",
+    "csv": "exp1_results/exp1_raw.csv",
     "n_per_type": 512,
     "seed": 0,
     "fixed_output": 1024

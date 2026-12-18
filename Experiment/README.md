@@ -1,22 +1,9 @@
-# Experiment data used by the poster model
+# Earlier AGU poster experiments
 
-This directory contains the empirical inputs and acquisition methods used by the seven-stage poster model. It is a curated subset of the larger exploratory project.
+These measurements belong to the earlier poster study. They use different workloads and accounting conventions from the Energies article.
 
-| Input | Contents | Poster use |
-|---|---|---|
-| [Agent-task records](exp1_results/exp1_raw.csv) | 270 task attempts across three commercial models and two benchmark families | Local token-demand evidence; `resolved` was not measured |
-| [Experiment 1 methods](exp1_summary.md) and [code](exp1_token_consumption/) | Task sampling, agent scaffold, and reconstructed-token methodology | Interpretation of task-token records |
-| [GPU cell summary](exp2_results/exp2_raw.csv) | Open-model throughput, board power, and benchmark settings | Hardware evidence |
-| [Per-cell GPU measurements](exp2_results/) and [measurement code](exp2_token_gen/) | Benchmark JSON and power time series for A100, H100, and H200 | Audit and reproduction of measured cells |
-| [Poster hardware input](final_results/exp2_supply_all_cells.csv) | Consolidated table consumed by the figure generator | Stage 4 figure data |
+- [Token demand](exp1_results/exp1_raw.csv) covers 270 older attempts. See the [sampling and reconstruction method](exp1_summary.md). The outcome field was unmeasured. Run `python exp1_token_consumption/summarize.py` from this directory for descriptive statistics.
+- [GPU measurements](exp2_results/) cover fixed requests with 8,192 input tokens, 1,024 generated tokens and a 5,440-token shared prefix at client concurrency limits of 1 and 64. The time series and benchmark summaries support [per-cell results](exp2_results/exp2_raw.csv). The analysis scripts in `exp2_token_gen/` process recorded data offline.
+- [Poster inputs](final_results/exp2_supply_all_cells.csv) feed the [poster model](../AGU_Token/numerical/README.md).
 
-The numerical model reads `exp1_results/exp1_raw.csv` and `final_results/exp2_supply_all_cells.csv` directly. The benchmark uses an 8,192-token prompt and 1,024-token output at concurrency 1 or 64 with prefix caching. The poster's main scenario uses one measured H100/Qwen3-Coder-30B-A3B cell as a **benchmark-equivalent conversion**, not a measurement of commercial-agent serving hardware. Aggregate task records do not include the original full trajectories; rerunning acquisition needs the documented cluster, model access, and external benchmark datasets.
-
-Historical cost simulations, unrelated drafts, duplicate graphics, and cluster logs are omitted from this public release. See the [numerical methods](../AGU_Token/numerical/README.md) and [source audit](../AGU_Token/numerical/SOURCE_AUDIT.md) for the model assumptions and limitations.
-
-## Prospective H100 pilot
-
-The [H100 protocol and scripts](h100_pilot/README.md) register the task split,
-serving controls, metering boundaries and decision criteria. The pilot has its
-own run ledger and result gates. The archived poster inputs remain the evidence
-base for the existing poster scenarios.
+The public analysis starts at the recorded measurements. Deployment and collection scripts are excluded.
