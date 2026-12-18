@@ -1,0 +1,4 @@
+Fixed synthetic factor & 474.7 & 4.963 & 59.77 \\
+Fitted scalar & 145.6 & 0.681 & 22.19 \\
+Fresh/reused/generated & 16.9 & 0.160 & 21.34 \\
+Plus context length & 16.1 & 0.155 & 21.30 \\

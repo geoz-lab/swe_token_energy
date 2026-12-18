@@ -1,0 +1,201 @@
+model,work_class,suite,distinct_tasks,successes,metric,p10,median,p90,mean,all_attempts_per_success
+claude-fable-5-2,Debugging,Verified,4,4,input_tokens,11620.5,14917.5,22980.100000000002,16619.5,16619.5
+claude-fable-5-2,Debugging,Verified,4,4,generated_tokens,681.0,827.5,1095.1000000000001,870.75,870.75
+claude-fable-5-2,Debugging,Verified,4,4,cache_read_tokens,0.0,0.0,0.0,0.0,0.0
+claude-fable-5-2,Debugging,Verified,4,4,api_seconds,11.20723850108916,13.350840292056091,15.400375877786429,13.317245218757307,13.317245218757307
+claude-fable-5-2,Debugging,Verified,4,4,reference_board_Wh,0.42525660009082966,0.4553463236662032,0.5878832374204368,0.4919346058729389,0.4919346058729389
+claude-fable-5-2,New features,Verified,1,1,input_tokens,13213.0,13213.0,13213.0,13213.0,13213.0
+claude-fable-5-2,New features,Verified,1,1,generated_tokens,1804.0,1804.0,1804.0,1804.0,1804.0
+claude-fable-5-2,New features,Verified,1,1,cache_read_tokens,0.0,0.0,0.0,0.0,0.0
+claude-fable-5-2,New features,Verified,1,1,api_seconds,18.561264668009244,18.561264668009244,18.561264668009244,18.561264668009244,18.561264668009244
+claude-fable-5-2,New features,Verified,1,1,reference_board_Wh,0.9330423077994434,0.9330423077994434,0.9330423077994434,0.9330423077994434,0.9330423077994434
+claude-fable-5-2,Architecture and design,Lancer,104,88,input_tokens,2201.1,3456.5,5362.9,3615.298076923077,4272.625
+claude-fable-5-2,Architecture and design,Lancer,104,88,generated_tokens,3.0,294.5,638.2,303.5,358.6818181818182
+claude-fable-5-2,Architecture and design,Lancer,104,88,cache_read_tokens,0.0,0.0,0.0,0.0,0.0
+claude-fable-5-2,Architecture and design,Lancer,104,88,api_seconds,0.6189385751960799,3.628446688002441,6.700347941205837,3.6133706910733685,4.270347180359436
+claude-fable-5-2,Architecture and design,Lancer,104,88,reference_board_Wh,0.014504960400485033,0.1583739592746059,0.33326905095744225,0.16262473547977482,0.19219286920337025
+claude-fable-5-2,Pull request review,Lancer,104,88,input_tokens,2201.1,3456.5,5362.9,3615.298076923077,4272.625
+claude-fable-5-2,Pull request review,Lancer,104,88,generated_tokens,3.0,294.5,638.2,303.5,358.6818181818182
+claude-fable-5-2,Pull request review,Lancer,104,88,cache_read_tokens,0.0,0.0,0.0,0.0,0.0
+claude-fable-5-2,Pull request review,Lancer,104,88,api_seconds,0.6189385751960799,3.628446688002441,6.700347941205837,3.6133706910733685,4.270347180359436
+claude-fable-5-2,Pull request review,Lancer,104,88,reference_board_Wh,0.014504960400485033,0.1583739592746059,0.33326905095744225,0.16262473547977482,0.19219286920337025
+claude-haiku-5-5,Debugging,Verified,4,4,input_tokens,30445.1,31171.0,36617.0,32856.75,32856.75
+claude-haiku-5-5,Debugging,Verified,4,4,generated_tokens,2094.2,2301.5,2716.0,2375.5,2375.5
+claude-haiku-5-5,Debugging,Verified,4,4,cache_read_tokens,0.0,0.0,0.0,0.0,0.0
+claude-haiku-5-5,Debugging,Verified,4,4,api_seconds,12.643062224646565,15.98798739456106,17.57008343290072,15.358405561855761,15.358405561855761
+claude-haiku-5-5,Debugging,Verified,4,4,reference_board_Wh,1.1545976552139838,1.265039076957263,1.4492258779730056,1.2913767124117141,1.2913767124117141
+claude-haiku-5-5,New features,Verified,1,0,input_tokens,38701.0,38701.0,38701.0,38701.0,
+claude-haiku-5-5,New features,Verified,1,0,generated_tokens,4578.0,4578.0,4578.0,4578.0,
+claude-haiku-5-5,New features,Verified,1,0,cache_read_tokens,0.0,0.0,0.0,0.0,
+claude-haiku-5-5,New features,Verified,1,0,api_seconds,24.12682045728434,24.12682045728434,24.12682045728434,24.12682045728434,
+claude-haiku-5-5,New features,Verified,1,0,reference_board_Wh,2.3887649422838853,2.3887649422838853,2.3887649422838853,2.3887649422838853,
+claude-haiku-5-5,Architecture and design,Lancer,104,40,input_tokens,2201.1,3456.5,5362.9,3615.298076923077,9399.775
+claude-haiku-5-5,Architecture and design,Lancer,104,40,generated_tokens,234.10000000000002,476.5,781.0,494.5480769230769,1285.825
+claude-haiku-5-5,Architecture and design,Lancer,104,40,cache_read_tokens,0.0,0.0,0.0,0.0,0.0
+claude-haiku-5-5,Architecture and design,Lancer,104,40,api_seconds,1.73087088764878,2.745384104026016,4.48490776673425,2.985804156641336,7.7630908072674725
+claude-haiku-5-5,Architecture and design,Lancer,104,40,reference_board_Wh,0.1311328319482986,0.2450121868381963,0.39786930312218516,0.25575591693238126,0.6649653840241913
+claude-haiku-5-5,Pull request review,Lancer,104,40,input_tokens,2201.1,3456.5,5362.9,3615.298076923077,9399.775
+claude-haiku-5-5,Pull request review,Lancer,104,40,generated_tokens,234.10000000000002,476.5,781.0,494.5480769230769,1285.825
+claude-haiku-5-5,Pull request review,Lancer,104,40,cache_read_tokens,0.0,0.0,0.0,0.0,0.0
+claude-haiku-5-5,Pull request review,Lancer,104,40,api_seconds,1.73087088764878,2.745384104026016,4.48490776673425,2.985804156641336,7.7630908072674725
+claude-haiku-5-5,Pull request review,Lancer,104,40,reference_board_Wh,0.1311328319482986,0.2450121868381963,0.39786930312218516,0.25575591693238126,0.6649653840241913
+claude-opus-5-5,Debugging,Verified,4,4,input_tokens,20635.6,21653.0,28115.0,23597.5,23597.5
+claude-opus-5-5,Debugging,Verified,4,4,generated_tokens,981.4000000000001,1394.5,1444.3,1264.75,1264.75
+claude-opus-5-5,Debugging,Verified,4,4,cache_read_tokens,0.0,0.0,0.0,0.0,0.0
+claude-opus-5-5,Debugging,Verified,4,4,api_seconds,14.285854579927399,20.027109665446915,22.55499401651323,18.879477260285057,18.879477260285057
+claude-opus-5-5,Debugging,Verified,4,4,reference_board_Wh,0.5663312119181905,0.7742211443799891,0.8088060265232545,0.7123264835519415,0.7123264835519415
+claude-opus-5-5,New features,Verified,1,1,input_tokens,64764.0,64764.0,64764.0,64764.0,64764.0
+claude-opus-5-5,New features,Verified,1,1,generated_tokens,4150.0,4150.0,4150.0,4150.0,4150.0
+claude-opus-5-5,New features,Verified,1,1,cache_read_tokens,0.0,0.0,0.0,0.0,0.0
+claude-opus-5-5,New features,Verified,1,1,api_seconds,46.89581437385641,46.89581437385641,46.89581437385641,46.89581437385641,46.89581437385641
+claude-opus-5-5,New features,Verified,1,1,reference_board_Wh,2.285926459871282,2.285926459871282,2.285926459871282,2.285926459871282,2.285926459871282
+claude-opus-5-5,Architecture and design,Lancer,104,70,input_tokens,2201.1,3456.5,5362.9,3615.298076923077,5371.3
+claude-opus-5-5,Architecture and design,Lancer,104,70,generated_tokens,53.900000000000006,159.0,438.6,213.04807692307693,316.5285714285714
+claude-opus-5-5,Architecture and design,Lancer,104,70,cache_read_tokens,0.0,0.0,0.0,0.0,0.0
+claude-opus-5-5,Architecture and design,Lancer,104,70,api_seconds,1.0910547046456487,2.1685168124968186,4.557741016987712,2.5930895385059958,3.8525901714946227
+claude-opus-5-5,Architecture and design,Lancer,104,70,reference_board_Wh,0.03792595753070955,0.09101202293025448,0.22866187687904302,0.11853167473566756,0.17610420246442038
+claude-opus-5-5,Pull request review,Lancer,104,70,input_tokens,2201.1,3456.5,5362.9,3615.298076923077,5371.3
+claude-opus-5-5,Pull request review,Lancer,104,70,generated_tokens,53.900000000000006,159.0,438.6,213.04807692307693,316.5285714285714
+claude-opus-5-5,Pull request review,Lancer,104,70,cache_read_tokens,0.0,0.0,0.0,0.0,0.0
+claude-opus-5-5,Pull request review,Lancer,104,70,api_seconds,1.0910547046456487,2.1685168124968186,4.557741016987712,2.5930895385059958,3.8525901714946227
+claude-opus-5-5,Pull request review,Lancer,104,70,reference_board_Wh,0.03792595753070955,0.09101202293025448,0.22866187687904302,0.11853167473566756,0.17610420246442038
+claude-sonnet-5-5,Debugging,Verified,4,4,input_tokens,21107.8,26338.5,28398.9,25206.25,25206.25
+claude-sonnet-5-5,Debugging,Verified,4,4,generated_tokens,744.4,906.0,1659.1000000000001,1117.25,1117.25
+claude-sonnet-5-5,Debugging,Verified,4,4,cache_read_tokens,0.0,0.0,0.0,0.0,0.0
+claude-sonnet-5-5,Debugging,Verified,4,4,api_seconds,12.186326167813968,14.360401896992698,21.354368196066936,16.081791386241093,16.081791386241093
+claude-sonnet-5-5,Debugging,Verified,4,4,reference_board_Wh,0.44856205539747995,0.5485716806336037,0.9240532273034698,0.6469545097170831,0.6469545097170831
+claude-sonnet-5-5,New features,Verified,1,0,input_tokens,23045.0,23045.0,23045.0,23045.0,
+claude-sonnet-5-5,New features,Verified,1,0,generated_tokens,1048.0,1048.0,1048.0,1048.0,
+claude-sonnet-5-5,New features,Verified,1,0,cache_read_tokens,0.0,0.0,0.0,0.0,
+claude-sonnet-5-5,New features,Verified,1,0,api_seconds,17.31260900106281,17.31260900106281,17.31260900106281,17.31260900106281,
+claude-sonnet-5-5,New features,Verified,1,0,reference_board_Wh,0.6044234206615555,0.6044234206615555,0.6044234206615555,0.6044234206615555,
+claude-sonnet-5-5,Architecture and design,Lancer,104,1,input_tokens,2201.1,3456.5,5362.9,3615.298076923077,375991.0
+claude-sonnet-5-5,Architecture and design,Lancer,104,1,generated_tokens,267.9,399.5,660.0,428.50961538461536,44565.0
+claude-sonnet-5-5,Architecture and design,Lancer,104,1,cache_read_tokens,0.0,0.0,0.0,0.0,0.0
+claude-sonnet-5-5,Architecture and design,Lancer,104,1,api_seconds,2.6973997712135316,3.9072924589854665,6.122138233901933,4.139614223178496,430.5198792105636
+claude-sonnet-5-5,Architecture and design,Lancer,104,1,reference_board_Wh,0.13943944157879837,0.20994462985790535,0.3427118798156671,0.22356381092722238,23.25063633643113
+claude-sonnet-5-5,Pull request review,Lancer,104,1,input_tokens,2201.1,3456.5,5362.9,3615.298076923077,375991.0
+claude-sonnet-5-5,Pull request review,Lancer,104,1,generated_tokens,267.9,399.5,660.0,428.50961538461536,44565.0
+claude-sonnet-5-5,Pull request review,Lancer,104,1,cache_read_tokens,0.0,0.0,0.0,0.0,0.0
+claude-sonnet-5-5,Pull request review,Lancer,104,1,api_seconds,2.6973997712135316,3.9072924589854665,6.122138233901933,4.139614223178496,430.5198792105636
+claude-sonnet-5-5,Pull request review,Lancer,104,1,reference_board_Wh,0.13943944157879837,0.20994462985790535,0.3427118798156671,0.22356381092722238,23.25063633643113
+gemini-4-carbon,Debugging,Verified,4,0,input_tokens,96485.3,165744.0,209484.2,156630.25,
+gemini-4-carbon,Debugging,Verified,4,0,generated_tokens,986.7,1914.5,5045.900000000001,2701.5,
+gemini-4-carbon,Debugging,Verified,4,0,cache_read_tokens,16131.500000000002,75417.0,114890.4,68341.25,
+gemini-4-carbon,Debugging,Verified,4,0,api_seconds,772.2181123946211,910.1557709983317,1160.7999012472342,950.4080823001859,
+gemini-4-carbon,Debugging,Verified,4,0,reference_board_Wh,0.8767957014738184,1.4785388226370095,2.9049314261652013,1.7730564949102239,
+gemini-4-carbon,New features,Verified,1,0,input_tokens,192699.0,192699.0,192699.0,192699.0,
+gemini-4-carbon,New features,Verified,1,0,generated_tokens,10451.0,10451.0,10451.0,10451.0,
+gemini-4-carbon,New features,Verified,1,0,cache_read_tokens,18720.0,18720.0,18720.0,18720.0,
+gemini-4-carbon,New features,Verified,1,0,api_seconds,695.4852673360147,695.4852673360147,695.4852673360147,695.4852673360147,
+gemini-4-carbon,New features,Verified,1,0,reference_board_Wh,5.8276302954917565,5.8276302954917565,5.8276302954917565,5.8276302954917565,
+gemini-4-carbon,Architecture and design,Lancer,104,60,input_tokens,1723.3,2665.5,3961.6,2809.375,4869.583333333333
+gemini-4-carbon,Architecture and design,Lancer,104,60,generated_tokens,291.6,908.5,2048.0,1095.5,1898.8666666666666
+gemini-4-carbon,Architecture and design,Lancer,104,60,cache_read_tokens,0.0,0.0,0.0,0.0,0.0
+gemini-4-carbon,Architecture and design,Lancer,104,60,api_seconds,5.371415291699999,12.633086895919405,23.448666041670368,14.66410635018313,25.41778434031743
+gemini-4-carbon,Architecture and design,Lancer,104,60,reference_board_Wh,0.15253295993869928,0.45751348886110244,1.0098112159542163,0.5454334326123994,0.9454179498614923
+gemini-4-carbon,Pull request review,Lancer,104,60,input_tokens,1723.3,2665.5,3961.6,2809.375,4869.583333333333
+gemini-4-carbon,Pull request review,Lancer,104,60,generated_tokens,291.6,908.5,2048.0,1095.5,1898.8666666666666
+gemini-4-carbon,Pull request review,Lancer,104,60,cache_read_tokens,0.0,0.0,0.0,0.0,0.0
+gemini-4-carbon,Pull request review,Lancer,104,60,api_seconds,5.371415291699999,12.633086895919405,23.448666041670368,14.66410635018313,25.41778434031743
+gemini-4-carbon,Pull request review,Lancer,104,60,reference_board_Wh,0.15253295993869928,0.45751348886110244,1.0098112159542163,0.5454334326123994,0.9454179498614923
+gemini-4-hydrogen,Debugging,Verified,4,0,input_tokens,5981.7,7323.5,11942.0,8493.75,
+gemini-4-hydrogen,Debugging,Verified,4,0,generated_tokens,1467.9000000000003,5373.0,7493.1,4735.5,
+gemini-4-hydrogen,Debugging,Verified,4,0,cache_read_tokens,0.0,0.0,2654.4000000000005,948.0,
+gemini-4-hydrogen,Debugging,Verified,4,0,api_seconds,16.68166648349725,31.765570770017803,33.92633525345009,27.150163697486278,
+gemini-4-hydrogen,Debugging,Verified,4,0,reference_board_Wh,0.7436368673561844,2.6585232649975135,3.6827361742172315,2.3404255905612232,
+gemini-4-hydrogen,New features,Verified,1,0,input_tokens,5115.0,5115.0,5115.0,5115.0,
+gemini-4-hydrogen,New features,Verified,1,0,generated_tokens,0.0,0.0,0.0,0.0,
+gemini-4-hydrogen,New features,Verified,1,0,cache_read_tokens,0.0,0.0,0.0,0.0,
+gemini-4-hydrogen,New features,Verified,1,0,api_seconds,7.873210291145369,7.873210291145369,7.873210291145369,7.873210291145369,
+gemini-4-hydrogen,New features,Verified,1,0,reference_board_Wh,0.020763972409557463,0.020763972409557463,0.020763972409557463,0.020763972409557463,
+gemini-4-hydrogen,Architecture and design,Lancer,104,60,input_tokens,1723.3,2665.5,3961.6,2809.375,4869.583333333333
+gemini-4-hydrogen,Architecture and design,Lancer,104,60,generated_tokens,613.3,1053.0,1973.8,1157.5,2006.3333333333333
+gemini-4-hydrogen,Architecture and design,Lancer,104,60,cache_read_tokens,0.0,0.0,0.0,0.0,0.0
+gemini-4-hydrogen,Architecture and design,Lancer,104,60,api_seconds,3.5239697669399903,5.579552625014912,9.027408208162525,6.003606282921025,10.406250890396443
+gemini-4-hydrogen,Architecture and design,Lancer,104,60,reference_board_Wh,0.3073158832683802,0.5258527489182342,0.9758359015975063,0.575656889153061,0.9978052745319724
+gemini-4-hydrogen,Pull request review,Lancer,104,60,input_tokens,1723.3,2665.5,3961.6,2809.375,4869.583333333333
+gemini-4-hydrogen,Pull request review,Lancer,104,60,generated_tokens,613.3,1053.0,1973.8,1157.5,2006.3333333333333
+gemini-4-hydrogen,Pull request review,Lancer,104,60,cache_read_tokens,0.0,0.0,0.0,0.0,0.0
+gemini-4-hydrogen,Pull request review,Lancer,104,60,api_seconds,3.5239697669399903,5.579552625014912,9.027408208162525,6.003606282921025,10.406250890396443
+gemini-4-hydrogen,Pull request review,Lancer,104,60,reference_board_Wh,0.3073158832683802,0.5258527489182342,0.9758359015975063,0.575656889153061,0.9978052745319724
+gemini-4-neon,Debugging,Verified,4,0,input_tokens,15109.1,25875.0,27436.6,22587.75,
+gemini-4-neon,Debugging,Verified,4,0,generated_tokens,4458.9,8513.0,18238.5,10538.5,
+gemini-4-neon,Debugging,Verified,4,0,cache_read_tokens,2939.0000000000005,8111.5,9929.6,6913.5,
+gemini-4-neon,Debugging,Verified,4,0,api_seconds,141.4655124247074,211.83820268744603,323.96564427514096,226.75061387493042,
+gemini-4-neon,Debugging,Verified,4,0,reference_board_Wh,2.256690055028123,4.213197041345359,8.96291495314464,5.21077237187466,
+gemini-4-neon,New features,Verified,1,0,input_tokens,86759.0,86759.0,86759.0,86759.0,
+gemini-4-neon,New features,Verified,1,0,generated_tokens,23488.0,23488.0,23488.0,23488.0,
+gemini-4-neon,New features,Verified,1,0,cache_read_tokens,20046.0,20046.0,20046.0,20046.0,
+gemini-4-neon,New features,Verified,1,0,api_seconds,543.6060772467172,543.6060772467172,543.6060772467172,543.6060772467172,
+gemini-4-neon,New features,Verified,1,0,reference_board_Wh,11.749301087001447,11.749301087001447,11.749301087001447,11.749301087001447,
+gemini-4-neon,Architecture and design,Lancer,104,59,input_tokens,1723.3,2665.5,3961.6,2809.375,4952.118644067797
+gemini-4-neon,Architecture and design,Lancer,104,59,generated_tokens,610.3,1280.0,2048.0,1362.9134615384614,2402.423728813559
+gemini-4-neon,Architecture and design,Lancer,104,59,cache_read_tokens,0.0,0.0,0.0,0.0,0.0
+gemini-4-neon,Architecture and design,Lancer,104,59,api_seconds,6.669582153530792,11.935807499976363,17.98084194189869,12.846347808475848,22.64440969629641
+gemini-4-neon,Architecture and design,Lancer,104,59,reference_board_Wh,0.30787342914857224,0.6338091529829768,1.011173965814996,0.6757908379865218,1.191224527976242
+gemini-4-neon,Pull request review,Lancer,104,59,input_tokens,1723.3,2665.5,3961.6,2809.375,4952.118644067797
+gemini-4-neon,Pull request review,Lancer,104,59,generated_tokens,610.3,1280.0,2048.0,1362.9134615384614,2402.423728813559
+gemini-4-neon,Pull request review,Lancer,104,59,cache_read_tokens,0.0,0.0,0.0,0.0,0.0
+gemini-4-neon,Pull request review,Lancer,104,59,api_seconds,6.669582153530792,11.935807499976363,17.98084194189869,12.846347808475848,22.64440969629641
+gemini-4-neon,Pull request review,Lancer,104,59,reference_board_Wh,0.30787342914857224,0.6338091529829768,1.011173965814996,0.6757908379865218,1.191224527976242
+gpt-5.6-sol,Debugging,Verified,4,2,input_tokens,13598.7,45871.0,94687.8,51779.75,103559.5
+gpt-5.6-sol,Debugging,Verified,4,2,generated_tokens,4280.6,5388.5,6310.900000000001,5322.25,10644.5
+gpt-5.6-sol,Debugging,Verified,4,2,cache_read_tokens,8758.6,32125.0,62451.50000000001,34610.75,69221.5
+gpt-5.6-sol,Debugging,Verified,4,2,api_seconds,51.62503504944034,67.0881955208024,84.41157688341337,67.75256012481987,135.50512024963973
+gpt-5.6-sol,Debugging,Verified,4,2,reference_board_Wh,2.1188602701162162,2.7285047493327736,3.2965839096297986,2.713659992575798,5.427319985151596
+gpt-5.6-sol,New features,Verified,1,0,input_tokens,4713.0,4713.0,4713.0,4713.0,
+gpt-5.6-sol,New features,Verified,1,0,generated_tokens,6396.0,6396.0,6396.0,6396.0,
+gpt-5.6-sol,New features,Verified,1,0,cache_read_tokens,3122.0,3122.0,3122.0,3122.0,
+gpt-5.6-sol,New features,Verified,1,0,api_seconds,66.32721841707826,66.32721841707826,66.32721841707826,66.32721841707826,
+gpt-5.6-sol,New features,Verified,1,0,reference_board_Wh,3.128814318726395,3.128814318726395,3.128814318726395,3.128814318726395,
+gpt-5.6-sol,Architecture and design,Lancer,104,50,input_tokens,1445.7,2259.5,3479.8,2373.1346153846152,4936.12
+gpt-5.6-sol,Architecture and design,Lancer,104,50,generated_tokens,5.0,129.0,441.4,192.47115384615384,400.34
+gpt-5.6-sol,Architecture and design,Lancer,104,50,cache_read_tokens,0.0,0.0,0.0,0.0,0.0
+gpt-5.6-sol,Architecture and design,Lancer,104,50,api_seconds,1.0912944333045744,2.5472118744510226,6.799249408091419,3.467422671035545,7.212239155753934
+gpt-5.6-sol,Architecture and design,Lancer,104,50,reference_board_Wh,0.011772435342334558,0.07342462550575732,0.23008192022163113,0.10345846429130613,0.21519360572591675
+gpt-5.6-sol,Pull request review,Lancer,104,50,input_tokens,1445.7,2259.5,3479.8,2373.1346153846152,4936.12
+gpt-5.6-sol,Pull request review,Lancer,104,50,generated_tokens,5.0,129.0,441.4,192.47115384615384,400.34
+gpt-5.6-sol,Pull request review,Lancer,104,50,cache_read_tokens,0.0,0.0,0.0,0.0,0.0
+gpt-5.6-sol,Pull request review,Lancer,104,50,api_seconds,1.0912944333045744,2.5472118744510226,6.799249408091419,3.467422671035545,7.212239155753934
+gpt-5.6-sol,Pull request review,Lancer,104,50,reference_board_Wh,0.011772435342334558,0.07342462550575732,0.23008192022163113,0.10345846429130613,0.21519360572591675
+gpt-6.2-astra,Debugging,Verified,4,4,input_tokens,23197.7,31401.0,70722.1,42514.5,42514.5
+gpt-6.2-astra,Debugging,Verified,4,4,generated_tokens,777.2,938.5,2427.7000000000003,1412.75,1412.75
+gpt-6.2-astra,Debugging,Verified,4,4,cache_read_tokens,18147.7,25651.5,45609.00000000001,30099.25,30099.25
+gpt-6.2-astra,Debugging,Verified,4,4,api_seconds,28.537915219645946,35.66053799854126,87.3446168177412,51.57534372722148,51.57534372722148
+gpt-6.2-astra,Debugging,Verified,4,4,reference_board_Wh,0.4253200801403876,0.5175211032149026,1.350616805924643,0.7821263459417688,0.7821263459417688
+gpt-6.2-astra,New features,Verified,1,1,input_tokens,49598.0,49598.0,49598.0,49598.0,49598.0
+gpt-6.2-astra,New features,Verified,1,1,generated_tokens,1233.0,1233.0,1233.0,1233.0,1233.0
+gpt-6.2-astra,New features,Verified,1,1,cache_read_tokens,29224.0,29224.0,29224.0,29224.0,29224.0
+gpt-6.2-astra,New features,Verified,1,1,api_seconds,46.544314500293694,46.544314500293694,46.544314500293694,46.544314500293694,46.544314500293694
+gpt-6.2-astra,New features,Verified,1,1,reference_board_Wh,0.7255589081329352,0.7255589081329352,0.7255589081329352,0.7255589081329352,0.7255589081329352
+gpt-6.2-astra,Architecture and design,Lancer,104,72,input_tokens,1445.7,2259.5,3479.8,2373.1346153846152,3427.8611111111113
+gpt-6.2-astra,Architecture and design,Lancer,104,72,generated_tokens,5.0,5.0,80.00000000000003,37.09615384615385,53.583333333333336
+gpt-6.2-astra,Architecture and design,Lancer,104,72,cache_read_tokens,0.0,0.0,0.0,0.0,0.0
+gpt-6.2-astra,Architecture and design,Lancer,104,72,api_seconds,1.5724143874482253,2.176740958465178,5.269220458110795,3.1013527075153253,4.479731688633247
+gpt-6.2-astra,Architecture and design,Lancer,104,72,reference_board_Wh,0.00926573877089727,0.014447192218318413,0.04736692447466481,0.027717019775091598,0.04003569523068787
+gpt-6.2-astra,Pull request review,Lancer,104,72,input_tokens,1445.7,2259.5,3479.8,2373.1346153846152,3427.8611111111113
+gpt-6.2-astra,Pull request review,Lancer,104,72,generated_tokens,5.0,5.0,80.00000000000003,37.09615384615385,53.583333333333336
+gpt-6.2-astra,Pull request review,Lancer,104,72,cache_read_tokens,0.0,0.0,0.0,0.0,0.0
+gpt-6.2-astra,Pull request review,Lancer,104,72,api_seconds,1.5724143874482253,2.176740958465178,5.269220458110795,3.1013527075153253,4.479731688633247
+gpt-6.2-astra,Pull request review,Lancer,104,72,reference_board_Wh,0.00926573877089727,0.014447192218318413,0.04736692447466481,0.027717019775091598,0.04003569523068787
+gpt-6.2-sol,Debugging,Verified,4,3,input_tokens,31102.0,41054.5,50640.9,40923.75,54565.0
+gpt-6.2-sol,Debugging,Verified,4,3,generated_tokens,961.5,1188.5,1769.7,1315.0,1753.3333333333333
+gpt-6.2-sol,Debugging,Verified,4,3,cache_read_tokens,22746.3,32857.5,34607.9,29871.5,39828.666666666664
+gpt-6.2-sol,Debugging,Verified,4,3,api_seconds,24.718990545661654,28.715365958807524,36.37729516347172,30.02449231292121,40.03265641722828
+gpt-6.2-sol,Debugging,Verified,4,3,reference_board_Wh,0.532514586028785,0.6550851583448569,0.9835446996929085,0.7286169329991352,0.971489243998847
+gpt-6.2-sol,New features,Verified,1,1,input_tokens,65339.0,65339.0,65339.0,65339.0,65339.0
+gpt-6.2-sol,New features,Verified,1,1,generated_tokens,2257.0,2257.0,2257.0,2257.0,2257.0
+gpt-6.2-sol,New features,Verified,1,1,cache_read_tokens,39957.0,39957.0,39957.0,39957.0,39957.0
+gpt-6.2-sol,New features,Verified,1,1,api_seconds,45.69552925089374,45.69552925089374,45.69552925089374,45.69552925089374,45.69552925089374
+gpt-6.2-sol,New features,Verified,1,1,reference_board_Wh,1.2604130576855275,1.2604130576855275,1.2604130576855275,1.2604130576855275,1.2604130576855275
+gpt-6.2-sol,Architecture and design,Lancer,104,68,input_tokens,1445.7,2259.5,3479.8,2373.1346153846152,3629.5
+gpt-6.2-sol,Architecture and design,Lancer,104,68,generated_tokens,5.0,22.0,89.0,37.45192307692308,57.279411764705884
+gpt-6.2-sol,Architecture and design,Lancer,104,68,cache_read_tokens,0.0,0.0,0.0,0.0,0.0
+gpt-6.2-sol,Architecture and design,Lancer,104,68,api_seconds,1.0641513044596649,1.565874208463356,3.8680382875143553,2.0577401237535953,3.147131953976087
+gpt-6.2-sol,Architecture and design,Lancer,104,68,reference_board_Wh,0.010030940882178128,0.018739964101994314,0.05779088671057444,0.02789044841839254,0.04265597993401212
+gpt-6.2-sol,Pull request review,Lancer,104,68,input_tokens,1445.7,2259.5,3479.8,2373.1346153846152,3629.5
+gpt-6.2-sol,Pull request review,Lancer,104,68,generated_tokens,5.0,22.0,89.0,37.45192307692308,57.279411764705884
+gpt-6.2-sol,Pull request review,Lancer,104,68,cache_read_tokens,0.0,0.0,0.0,0.0,0.0
+gpt-6.2-sol,Pull request review,Lancer,104,68,api_seconds,1.0641513044596649,1.565874208463356,3.8680382875143553,2.0577401237535953,3.147131953976087
+gpt-6.2-sol,Pull request review,Lancer,104,68,reference_board_Wh,0.010030940882178128,0.018739964101994314,0.05779088671057444,0.02789044841839254,0.04265597993401212

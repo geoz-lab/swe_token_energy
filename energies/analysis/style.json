@@ -1,0 +1,24 @@
+{
+  "ink": "#182F3C",
+  "muted": "#455E6A",
+  "rule": "#DCE4E8",
+  "stripe": "#F2F6F8",
+  "blue": "#2168A1",
+  "teal": "#006458",
+  "orange": "#B64C16",
+  "violet": "#754889",
+  "workflow": [
+    {
+      "title": "Software workload", "color": "blue", "tint": "#EFF5FA",
+      "steps": [["Work", "Paid hours", "Time surveys"], ["Tasks", "Attempts", "Item duration"], ["Tokens", "Input, output", "API counts"]]
+    },
+    {
+      "title": "Hardware", "color": "teal", "tint": "#ECF6F3",
+      "steps": [["Serving", "GPU time", "Board meter"]]
+    },
+    {
+      "title": "Electricity and emissions", "color": "orange", "tint": "#FCF3ED",
+      "steps": [["Electricity", "Facility kWh", "IT load, PUE"], ["Supply", "Grid region", "Power mix"], ["Emissions", "CO₂, CO₂e", "Grid factors"]]
+    }
+  ]
+}

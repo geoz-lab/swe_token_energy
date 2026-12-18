@@ -1,0 +1,7 @@
+family,profile,configuration,outcome
+A40,fp16,Qwen 7B FP16,validated
+A40,qwen7,Qwen 7B vLLM,validated
+A40,gpt-oss,GPT-OSS 20B,validated
+A40,devstral,Devstral 24B,startup_out_of_memory
+L40S,gpt-oss,GPT-OSS 20B,validated
+L40S,devstral,Devstral 24B,startup_out_of_memory

@@ -1,0 +1,9 @@
+issue,gpu_policy_j
+astropy__astropy-13033,27343.896999955177
+astropy__astropy-14539,9911.441999912262
+pylint-dev__pylint-4604,20939.868000030518
+pylint-dev__pylint-8898,11123.559000015259
+pytest-dev__pytest-7521,12668.84200000763
+pytest-dev__pytest-7571,12840.18499994278
+scikit-learn__scikit-learn-10844,5811.62700009346
+scikit-learn__scikit-learn-25747,21885.023000001907

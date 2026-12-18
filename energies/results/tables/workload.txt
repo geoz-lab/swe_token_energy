@@ -1,0 +1,4 @@
+Debugging & 9\% & 7\% & 0.5, 2, 8 & 4.80 \\
+New features & 11\% & 8\% & 2, 8, 40 & 1.15 \\
+Architecture and design & 6\% & 10\% & 8, 20, 80 & 0.67 \\
+Pull request review & 5\% & 10\% & 0.25, 2, 8 & 7.02 \\

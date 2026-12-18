@@ -1,6 +1,25 @@
+# From Tokens to Carbon
+
+**Electricity and Emissions Accounting for Agentic Software Engineering Workloads**
+
+[Data S1 and reproduction instructions](energies/) · [Data dictionary](energies/DATA_DICTIONARY.md) · [Figures](energies/results/figures/) · [Tables](energies/results/tables/) · [Citation](energies/CITATION.cff)
+
+The journal study pairs token measurements from ten endpoints with open-weight GPU measurements. The [offline analysis](energies/reproduce.py) fits energy models, simulates quarterly workload and annual capacity scenarios, and regenerates the figures and numerical tables on a CPU.
+
+| To inspect | Start here |
+|---|---|
+| 1,566 calls and 1,090 matched attempts | [Commercial usage and outcomes](energies/data/agents/) |
+| 1,600 serial requests on six GPU families | [Hardware summary](energies/results/gpu/configuration_summary.csv) |
+| Error by calibration issue | [H100 transfer results](energies/results/gpu/h100_transfer_models.csv) |
+| Conditional electricity and emissions | [Scenarios and sensitivity analyses](energies/results/simulation/) |
+
+## Earlier AGU study
+
+The material below uses a different workload, time unit and serving conversion. Use the [poster citation](AGU_Token/CITATION.cff) for this earlier study.
+
 ![AGU 2026 poster preview](AGU_Token/AGU26_Token_GeoZhang.png)
 
-# What Should We Count? Token Accounting for the Carbon Footprint of Agentic AI
+### What Should We Count? Token Accounting for the Carbon Footprint of Agentic AI
 
 [Editable AGU 2026 poster](AGU_Token/AGU26_Token_GeoZhang.pptx) · [Poster PDF](AGU_Token/AGU26_Token_GeoZhang.pdf) · [Numerical methods and source ledger](AGU_Token/numerical/README.md)
 
@@ -65,12 +84,12 @@ python3 AGU_Token/numerical/make_poster_figures.py
 python3 AGU_Token/numerical/make_high_load_figure.py
 ```
 
-The run scripts regenerate the large per-draw CSV files locally. Those deterministic intermediate files, virtual environments, credentials, and presentation build caches are excluded from the public repository. The compact summary CSVs, source ledgers, final figures, and editable poster are included. The original experiment requires cluster or API access to rerun; its relevant aggregated data, per-cell GPU measurements, and acquisition code are included.
+The run scripts regenerate the large per-draw CSV files locally. Those deterministic intermediate files, virtual environments, credentials, and presentation build caches are excluded from the public repository. The compact summary CSVs, source ledgers, final figures, and editable poster are included. The poster archive includes processed measurements and offline analysis scripts. Data collection and deployment scripts are excluded.
 
-## Status
+## Poster status
 
 This is an unfinished AGU 2026 research project and poster draft. The present results are suitable for inspecting the accounting method and sensitivities; a measured labor-substitution footprint requires accepted-task outcomes and provider or instrumented serving data on the same workload.
 
 ## License, citation, and archival deposit
 
-Project-authored source code is released under the [MIT License](LICENSE). Original research datasets, scientific text, and figure/poster content are released under [CC BY 4.0](LICENSE-DATA.md), with third-party material and marks excluded as described there. Citation metadata are in [CITATION.cff](CITATION.cff); no DOI has been assigned yet.
+Project-authored source code is released under the [MIT License](LICENSE). Original research datasets, scientific text, and figure/poster content are released under [CC BY 4.0](LICENSE-DATA.md), with third-party material and marks excluded as described there. Use the [Data S1 citation](energies/CITATION.cff) or the [earlier AGU citation](AGU_Token/CITATION.cff) for the materials used.

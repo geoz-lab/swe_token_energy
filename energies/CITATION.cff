@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Cite Data S1 with the paper and the revision used. The earlier poster has its own citation in AGU_Token."
+title: "From Tokens to Carbon: Electricity and Emissions Accounting for Agentic Software Engineering Workloads (Data S1)"
+type: dataset
+date-released: 2026-12-17
+authors:
+  - given-names: Ge
+    family-names: Zhang
+  - given-names: Jingru
+    family-names: Cheng
+  - given-names: Zitong
+    family-names: Huang
+  - given-names: Zhibo
+    family-names: Dai
+  - given-names: Huiyuan
+    family-names: Chen
+  - given-names: Anthony R.
+    family-names: Kovscek
+repository-code: "https://github.com/geoz-lab/swe_token_energy"
+url: "https://github.com/geoz-lab/swe_token_energy/tree/main/energies"

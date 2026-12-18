@@ -1,0 +1,10 @@
+{
+  "completed": 256,
+  "failed": 0,
+  "total_input_tokens": 2097152,
+  "total_output_tokens": 262144,
+  "num_prompts": 256,
+  "duration": 176.69766617496498,
+  "p50_ttft_ms": 22681.057282024994,
+  "window_seconds": 206.35455918312073
+}

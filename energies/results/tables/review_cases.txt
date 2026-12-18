@@ -1,0 +1,9 @@
+Reference & 13 & 8.34 & 2.51 \\
+Duration scaled & 23 & 16.80 & 4.92 \\
+Design proxy & 13 & 9.12 & 2.75 \\
+Review proxy & 13 & 16.57 & 5.14 \\
+Both proxies & 13 & 17.35 & 5.39 \\
+One further attempt & 17 & 9.90 & 2.98 \\
+Fixed PUE 1.09 & 13 & 6.52 & 1.96 \\
+Concurrency transfer & 13 & 1.74 & 0.52 \\
+Policy window transfer & 13 & 14.15 & 4.25 \\

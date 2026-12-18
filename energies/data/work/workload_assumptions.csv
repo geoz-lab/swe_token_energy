@@ -1,0 +1,9 @@
+profile,category,time_share,hours_min,hours_mode,hours_max,proxy_suite
+IC,Debugging,0.09,0.5,2,8,SWE-bench Verified
+IC,New features,0.11,2,8,40,SWE-bench Verified
+IC,Architecture and design,0.06,8,20,80,SWE-Lancer Diamond
+IC,Pull request review,0.05,0.25,2,8,SWE-Lancer Diamond
+Review-heavy,Debugging,0.07,0.5,2,8,SWE-bench Verified
+Review-heavy,New features,0.08,2,8,40,SWE-bench Verified
+Review-heavy,Architecture and design,0.10,8,20,80,SWE-Lancer Diamond
+Review-heavy,Pull request review,0.10,0.25,2,8,SWE-Lancer Diamond
