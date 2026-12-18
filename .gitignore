@@ -25,3 +25,20 @@ AGU_Token/numerical/model_outputs/*_draws.csv
 Overleaf/**/*.log
 *.out
 *.synctex.gz
+
+# Exclude local acquisition and deployment artifacts
+*.sbatch
+*.sif
+*.pem
+*.key
+*.p12
+*.log
+*.env
+*.env.*
+**/credentials*.json
+**/secrets*/
+**/slurm/
+**/sherlock*/
+**/*sherlock*
+submission/
+Manuscript/
